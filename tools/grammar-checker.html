@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="1plmQOYTd2_A3vv_8wCdJy8VOgf5n9KKLGQjeG1G_TY">
+<!-- Google tag (gtag.js) — GA4, preserved from ImagePDF Tools. Never remove. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JZN7KZRTVC');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="fth-base" content="../">
+<title>Grammar Checker — Free Online Grammar Checker | Free Tools Hub</title>
+<meta name="description" content="Check text for double spaces, repeated words and sentences starting with a lowercase letter.">
+<meta name="keywords" content="grammar checker, check grammar online, free grammar checker">
+<link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/grammar-checker.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Grammar Checker — Free Online Grammar Checker | Free Tools Hub">
+<meta property="og:description" content="Check text for double spaces, repeated words and sentences starting with a lowercase letter.">
+<meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/grammar-checker.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Grammar Checker — Free Online Grammar Checker | Free Tools Hub">
+<meta name="twitter:description" content="Check text for double spaces, repeated words and sentences starting with a lowercase letter.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Grammar Checker",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Check text for double spaces, repeated words and sentences starting with a lowercase letter."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{"@type": "Question", "name": "What does this checker find?", "acceptedAnswer": {"@type": "Answer", "text": "Double spaces, repeated words, sentences starting with a lowercase letter, a lowercase 'i', and missing spaces after full stops."}}, {"@type": "Question", "name": "Is it a full grammar checker?", "acceptedAnswer": {"@type": "Answer", "text": "No — it is a basic check. For deep grammar, use a full grammar tool."}}]
+}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="../index.html">Free <span>Tools Hub</span></a>
+    <div class="search-wrap">
+      <div class="searchbox"><span aria-hidden="true">🔍</span>
+        <input id="tool-search" type="text" placeholder="Search 1,540+ free tools… e.g. mortgage, BMI, age" autocomplete="off" aria-label="Search tools">
+      </div>
+      <ul class="suggestions" id="search-suggestions"></ul>
+    </div>
+    <div id="geo-switcher"></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Text &amp; Writing</a> &gt; Grammar Checker</p>
+    <h1>Grammar Checker</h1>
+    <p class="lede">Check text for double spaces, repeated words and sentences starting with a lowercase letter.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+
+    <section class="card" aria-label="Grammar Checker calculator">
+      <h2>Calculate</h2>
+      <div><label for="text">Your text</label><textarea id="text" data-field>I went to the store  and I bought milk. he was happy.</textarea></div>
+      <button class="btn" type="button" onclick="runTool()">Calculate</button>
+      <div class="result" id="result" role="status">
+        <div class="big" id="result-main"></div>
+        <div class="detail" id="result-detail"></div>
+      </div>
+      <p class="note" id="result-note"></p>
+    </section>
+
+    <section class="card">
+      <h2>How to use</h2>
+      <p>Paste your text, then press Calculate.</p>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>What does this checker find?</summary><p>Double spaces, repeated words, sentences starting with a lowercase letter, a lowercase &#x27;i&#x27;, and missing spaces after full stops.</p></details>
+<details><summary>Is it a full grammar checker?</summary><p>No — it is a basic check. For deep grammar, use a full grammar tool.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>Related tools</h2>
+      <div class="related"><a href="../tools/spell-checker.html">Spell Checker</a> <a href="../tools/text-analyzer.html">Text Analyzer</a> <a href="../tools/readability-checker.html">Readability Checker</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Free Tools Hub</strong> — 1,540+ free online tools. No sign-up, no login. Tools run in your browser.</p>
+    <p><a href="../index.html">All tools</a> · <a href="../index.html#categories">Categories</a> · <a href="../MASTER-LIST.md">Master list (1,540)</a></p>
+  </div>
+</footer>
+<script src="../geo.js"></script>
+<script src="../search.js"></script>
+<script>
+/* Tool logic: pure function for verification. inp = {fieldId: value}. */
+/*__CALC_START__*/
+function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
+function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
+function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
+function fmtDate(d){try{var loc='en-US'; if(typeof document!=='undefined'&&document.documentElement){loc=document.documentElement.getAttribute('data-locale')||'en-US';} var f=new Intl.DateTimeFormat(loc,{month:'2-digit',day:'2-digit',year:'numeric'}).formatToParts(d); var m=f.find(function(p){return p.type==='month';}).value, dd=f.find(function(p){return p.type==='day';}).value, y=f.find(function(p){return p.type==='year';}).value; if(loc.indexOf('en-US')===0) return m+'/'+dd+'/'+y; return dd+'/'+m+'/'+y;}catch(e){var mm=String(d.getMonth()+1).padStart(2,'0'), dd2=String(d.getDate()).padStart(2,'0'); return mm+'/'+dd2+'/'+d.getFullYear();}}
+function calcTool(inp){
+    var t = (inp.text || "");
+    if(!t) return null;
+    var issues = [];
+    var dbl = (t.match(/  +/g) || []).length;
+    if(dbl) issues.push(dbl + " double space" + (dbl > 1 ? "s" : ""));
+    var rep = (t.match(/\b(\w+)\s+\1\b/gi) || []).length;
+    if(rep) issues.push(rep + " repeated word" + (rep > 1 ? "s" : ""));
+    var parts = t.match(/[^.!?]+[.!?]/g) || [];
+    var low = 0;
+    parts.forEach(function(s){ var c = s.trim().charAt(0); if(c >= "a" && c <= "z") low++; });
+    if(low) issues.push(low + " sentence" + (low > 1 ? "s" : "") + " starting with a lowercase letter");
+    var loneI = (t.match(/\bi\b/g) || []).length;
+    if(loneI) issues.push(loneI + " lowercase 'i'");
+    var noSpace = (t.match(/[a-z]\.[A-Z]/g) || []).length;
+    if(noSpace) issues.push(noSpace + " missing space after a full stop");
+    var n = issues.length;
+    return {value: n, main: n === 0 ? "No issues found — looks good!" : "Found " + n + " possible grammar issue" + (n > 1 ? "s" : "") + ".",
+      detail: n === 0 ? "No double spaces, repeated words or lowercase sentence starts found." : "Issues found: " + issues.join("; ") + ".",
+      note: 'A basic check only — it cannot catch every grammar mistake. Read your text aloud to catch the rest.'};
+  }
+/*__CALC_END__*/
+function runTool(){
+  var inp = {};
+  document.querySelectorAll('[data-field]').forEach(function(el){
+    inp[el.id] = el.type === 'number' ? parseFloat(el.value) : el.value;
+  });
+  var out = calcTool(inp);
+  if(!out){ return; }
+  document.getElementById('result-main').textContent = out.main || '';
+  document.getElementById('result-detail').textContent = out.detail || '';
+  document.getElementById('result').classList.add('show');
+  var note = document.getElementById('result-note');
+  if(note && out.note) note.textContent = out.note;
+}
+</script>
+</body>
+</html>
