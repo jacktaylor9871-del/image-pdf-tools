@@ -13,17 +13,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="fth-base" content="../">
-<title>HSL to RGB Converter — Converter Tools — Free Online HSL to RGB Converter | Free Tools Hub</title>
-<meta name="description" content="Convert an HSL colour into RGB values. — Converter Tools.">
+<title>HSL to RGB Converter — Converter Tools — Free Online HSL to RGB Converter — Converter Tools | Free Tools Hub</title>
+<meta name="description" content="Convert an HSL colour into RGB values.">
 <meta name="keywords" content="hsl to rgb converter, hsl to rgb color converter">
 <link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/hsl-to-rgb-converter.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="HSL to RGB Converter — Converter Tools — Free Online HSL to RGB Converter | Free Tools Hub">
-<meta property="og:description" content="Convert an HSL colour into RGB values. — Converter Tools.">
+<meta property="og:title" content="HSL to RGB Converter — Converter Tools — Free Online HSL to RGB Converter — Converter Tools | Free Tools Hub">
+<meta property="og:description" content="Convert an HSL colour into RGB values.">
 <meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/hsl-to-rgb-converter.html">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="HSL to RGB Converter — Converter Tools — Free Online HSL to RGB Converter | Free Tools Hub">
-<meta name="twitter:description" content="Convert an HSL colour into RGB values. — Converter Tools.">
+<meta name="twitter:title" content="HSL to RGB Converter — Converter Tools — Free Online HSL to RGB Converter — Converter Tools | Free Tools Hub">
+<meta name="twitter:description" content="Convert an HSL colour into RGB values.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,7 +32,7 @@
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Any",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "description": "Convert an HSL colour into RGB values. — Converter Tools."
+  "description": "Convert an HSL colour into RGB values."
 }
 </script>
 <script type="application/ld+json">
@@ -61,8 +61,8 @@
   <div class="wrap">
     <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Converters</a> &gt; HSL to RGB Converter — Converter Tools</p>
     <h1>HSL to RGB Converter — Converter Tools</h1>
-    <p class="lede">Convert an HSL colour into RGB values. — Converter Tools.</p>
-    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+    <p class="lede">Convert an HSL colour into RGB values.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. Amounts are shown in your selected currency.</p>
 
     <section class="card" aria-label="HSL to RGB Converter — Converter Tools calculator">
       <h2>Calculate</h2>
@@ -89,7 +89,7 @@
 
     <section class="card">
       <h2>Related tools</h2>
-      <div class="related"><a href="../tools/hex-to-rgb-converter.html">HEX to RGB Converter</a> <a href="../tools/rgb-to-hex-converter.html">RGB to HEX Converter</a> <a href="../tools/meters-to-feet-converter.html">Meters to Feet Converter</a></div>
+      <div class="related"><a href="../tools/hex-to-rgb-converter.html">HEX to RGB Converter — Converter Tools</a> <a href="../tools/rgb-to-hex-converter.html">RGB to HEX Converter — Converter Tools</a> <a href="../tools/meters-to-feet-converter.html">Meters to Feet Converter</a></div>
     </section>
   </div>
 </main>
@@ -104,7 +104,7 @@
 <script>
 /* Tool logic: pure function for verification. inp = {fieldId: value}. */
 /*__CALC_START__*/
-function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtMoney(n){try{if(typeof window!=='undefined'&&window.FreeToolsGeo&&window.FreeToolsGeo.formatMoney){return window.FreeToolsGeo.formatMoney(n);}}catch(e){}return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
 function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
 function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}

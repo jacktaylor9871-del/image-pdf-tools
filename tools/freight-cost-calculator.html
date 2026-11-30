@@ -62,12 +62,12 @@
     <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">E-commerce</a> &gt; Freight Cost Calculator</p>
     <h1>Freight Cost Calculator</h1>
     <p class="lede">Work out a freight cost from weight, rate and handling — free, in your browser.</p>
-    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. Amounts are shown in your selected currency.</p>
 
     <section class="card" aria-label="Freight Cost Calculator calculator">
       <h2>Calculate</h2>
-      <div class="grid2"><div><label for="weight">Total weight (kg)</label><input id="weight" data-field type="number" value="100" step="1"></div><div><label for="rate">Rate per kg ($)</label><input id="rate" data-field type="number" value="2.5" step="0.1"></div></div>
-<div><label for="handling">Handling fee ($)</label><input id="handling" data-field type="number" value="50" step="1"></div>
+      <div class="grid2"><div><label for="weight">Total weight (kg)</label><input id="weight" data-field type="number" value="100" step="1"></div><div><label for="rate">Rate per kg (<span class="cur-sym">$</span>)</label><input id="rate" data-field type="number" value="2.5" step="0.1"></div></div>
+<div><label for="handling">Handling fee (<span class="cur-sym">$</span>)</label><input id="handling" data-field type="number" value="50" step="1"></div>
       <button class="btn" type="button" onclick="runTool()">Calculate</button>
       <div class="result" id="result" role="status">
         <div class="big" id="result-main"></div>
@@ -104,7 +104,7 @@
 <script>
 /* Tool logic: pure function for verification. inp = {fieldId: value}. */
 /*__CALC_START__*/
-function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtMoney(n){try{if(typeof window!=='undefined'&&window.FreeToolsGeo&&window.FreeToolsGeo.formatMoney){return window.FreeToolsGeo.formatMoney(n);}}catch(e){}return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
 function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
 function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}

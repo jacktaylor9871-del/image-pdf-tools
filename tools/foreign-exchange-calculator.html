@@ -62,7 +62,7 @@
     <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Finance</a> &gt; Foreign Exchange Calculator</p>
     <h1>Foreign Exchange Calculator</h1>
     <p class="lede">Convert foreign currency and see what you keep after the bank&#x27;s fee — live exchange rate, free, in your browser.</p>
-    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. Amounts are shown in your selected currency.</p>
 
     <section class="card" aria-label="Foreign Exchange Calculator calculator">
       <h2>Calculate</h2>
@@ -104,7 +104,7 @@
 <script>
 /* Tool logic: pure function for verification. inp = {fieldId: value}. */
 /*__CALC_START__*/
-function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtMoney(n){try{if(typeof window!=='undefined'&&window.FreeToolsGeo&&window.FreeToolsGeo.formatMoney){return window.FreeToolsGeo.formatMoney(n);}}catch(e){}return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
 function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
 function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
@@ -122,15 +122,33 @@ function loadLiveRate(){
   var f = FROM, t = TO;
   if (document.getElementById("from")) f = document.getElementById("from").value;
   if (document.getElementById("to")) t = document.getElementById("to").value;
-  var useErApi = (f === "AED" || t === "AED");
-  var url = useErApi ? "https://open.er-api.com/v6/latest/" + f
-                     : "https://api.frankfurter.app/latest?from=" + f + "&to=" + t;
-  fetch(url).then(function(r){ return r.json(); }).then(function(d){
-    var rt = null, dt = "";
-    if (d.rates && d.rates[t]) { rt = d.rates[t]; dt = d.date || ""; }
-    else if (d.conversion_rates && d.conversion_rates[t]) { rt = d.conversion_rates[t]; dt = String(d.time_last_update_utc || "").slice(5, 16); }
-    if (rt) { LIVE_RATE = rt; LIVE_DATE = dt; LIVE_SOURCE = useErApi ? "ExchangeRate-API" : "ECB reference rate via Frankfurter"; if (typeof runTool === "function") runTool(); }
-  }).catch(function(){});
+  /* Live rate chain: Frankfurter (new domain, ECB reference rates) first,
+   * then ExchangeRate-API live; only if both fail do we keep the clearly
+   * labelled indicative rate. AED pairs start at ExchangeRate-API because
+   * the ECB does not publish AED. */
+  var isAed = (f === "AED" || t === "AED");
+  var frankUrl = "https://api.frankfurter.dev/v1/latest?from=" + f + "&to=" + t;
+  var erUrl = "https://open.er-api.com/v6/latest/" + f;
+  function fetchRate(url){
+    return fetch(url).then(function(r){ if (!r.ok) throw new Error("http " + r.status); return r.json(); }).then(function(d){
+      var rt = null, dt = "";
+      if (d.rates && d.rates[t]) { rt = d.rates[t]; dt = d.date || ""; }
+      else if (d.conversion_rates && d.conversion_rates[t]) { rt = d.conversion_rates[t]; dt = String(d.time_last_update_utc || "").slice(5, 16); }
+      if (!rt) throw new Error("no rate");
+      return { rate: rt, date: dt };
+    });
+  }
+  function useLive(res, source){
+    LIVE_RATE = res.rate; LIVE_DATE = res.date; LIVE_SOURCE = source;
+    if (typeof runTool === "function") runTool();
+  }
+  if (isAed) {
+    fetchRate(erUrl).then(function(res){ useLive(res, "ExchangeRate-API"); }).catch(function(){});
+  } else {
+    fetchRate(frankUrl).then(function(res){ useLive(res, "ECB reference rate via Frankfurter"); }).catch(function(){
+      fetchRate(erUrl).then(function(res){ useLive(res, "ExchangeRate-API"); }).catch(function(){});
+    });
+  }
 }
 if (typeof document !== "undefined") {
   document.addEventListener("DOMContentLoaded", function(){
@@ -154,7 +172,7 @@ function calcTool(inp){
   return {value: net,
     main: fmtNum(amount) + " " + f + " = " + fmtNum(net) + " " + t + " after " + fee + "% fee",
     detail: fmtNum(amount) + " " + f + " converts to " + fmtNum(converted) + " " + t + " at 1 " + f + " = " + info.rate.toFixed(4) + " " + t + " · " + info.label + ". After the " + fee + "% fee you keep " + fmtNum(net) + " " + t + ".",
-    note: "Live rates are fetched in your browser from the European Central Bank via Frankfurter (api.frankfurter.app), free with no key. AED pairs use ExchangeRate-API, because the ECB does not publish AED. If the live rate cannot load, this page uses a clearly labelled indicative rate instead — never shown as a live rate."};
+    note: "Live rates are fetched in your browser from the European Central Bank via Frankfurter (api.frankfurter.dev), free with no key, with ExchangeRate-API as a live backup. AED pairs use ExchangeRate-API, because the ECB does not publish AED. If the live rate cannot load, this page uses a clearly labelled indicative rate instead — never shown as a live rate."};
 }
 
 /*__CALC_END__*/

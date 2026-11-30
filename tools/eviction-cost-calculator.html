@@ -62,12 +62,12 @@
     <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Real Estate</a> &gt; Eviction Cost Calculator</p>
     <h1>Eviction Cost Calculator</h1>
     <p class="lede">Add up the full cost of an eviction — legal fees, court and lost rent — free, in your browser.</p>
-    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. Amounts are shown in your selected currency.</p>
 
     <section class="card" aria-label="Eviction Cost Calculator calculator">
       <h2>Calculate</h2>
-      <div class="grid2"><div><label for="legal">Legal fees ($)</label><input id="legal" data-field type="number" value="800" step="50"></div><div><label for="court">Court costs ($)</label><input id="court" data-field type="number" value="300" step="50"></div></div>
-<div class="grid2"><div><label for="months">Months of rent lost</label><input id="months" data-field type="number" value="2" step="1"></div><div><label for="rent">Monthly rent ($)</label><input id="rent" data-field type="number" value="1500" step="50"></div></div>
+      <div class="grid2"><div><label for="legal">Legal fees (<span class="cur-sym">$</span>)</label><input id="legal" data-field type="number" value="800" step="50"></div><div><label for="court">Court costs (<span class="cur-sym">$</span>)</label><input id="court" data-field type="number" value="300" step="50"></div></div>
+<div class="grid2"><div><label for="months">Months of rent lost</label><input id="months" data-field type="number" value="2" step="1"></div><div><label for="rent">Monthly rent (<span class="cur-sym">$</span>)</label><input id="rent" data-field type="number" value="1500" step="50"></div></div>
       <button class="btn" type="button" onclick="runTool()">Calculate</button>
       <div class="result" id="result" role="status">
         <div class="big" id="result-main"></div>
@@ -104,7 +104,7 @@
 <script>
 /* Tool logic: pure function for verification. inp = {fieldId: value}. */
 /*__CALC_START__*/
-function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtMoney(n){try{if(typeof window!=='undefined'&&window.FreeToolsGeo&&window.FreeToolsGeo.formatMoney){return window.FreeToolsGeo.formatMoney(n);}}catch(e){}return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
 function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
 function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
