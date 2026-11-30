@@ -3,8 +3,9 @@
  * currency (USD fallback), units (US = imperial default, others metric),
  * date format (US MM/DD/YYYY, most others DD/MM/YYYY).
  * Manual switcher overrides auto-detection and is saved in localStorage.
- * Money is NEVER converted by an exchange rate here — amounts are shown
- * in the visitor's currency label with the USD amount kept visible as fallback.
+ * Money is NEVER converted by an exchange rate here — the visitor types
+ * amounts in their own currency, and every tool formats results in the
+ * selected currency via Intl.NumberFormat (formatMoney).
  */
 (function () {
   "use strict";
@@ -55,6 +56,8 @@
     els.forEach(function (el) { el.textContent = geo.country; });
     var cur = document.querySelectorAll("[data-geo-currency]");
     cur.forEach(function (el) { el.textContent = geo.currency; });
+    // Currency symbols in tool labels: <span class="cur-sym">$</span> shows the selected symbol.
+    document.querySelectorAll(".cur-sym").forEach(function (el) { el.textContent = geo.symbol; });
     // Unit toggle defaults: any select[data-units-toggle] gets the locale default.
     document.querySelectorAll("select[data-units-toggle]").forEach(function (sel) {
       if (!sel.dataset.userChanged) sel.value = geo.units;
@@ -80,6 +83,19 @@
     return dd + "/" + mm + "/" + yyyy;
   }
 
+  /* Format a money amount in the visitor's selected currency (same number —
+   * no exchange-rate conversion; the visitor types amounts in their own
+   * currency). Every tool page's fmtMoney() delegates here. */
+  function formatMoney(n) {
+    var amt = Number(n);
+    if (!isFinite(amt)) return "";
+    try {
+      return new Intl.NumberFormat(geo.locale || "en-US", { style: "currency", currency: geo.currency }).format(amt);
+    } catch (e) {
+      return (geo.symbol || "$") + amt.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+  }
+
   function buildSwitcher(host) {
     if (!host) return;
     var label = document.createElement("label");
@@ -98,12 +114,21 @@
       geo = { locale: sel.value, country: e.country, currency: e.currency, units: e.units, date: e.date, symbol: e.symbol };
       try { localStorage.setItem("fth-geo", JSON.stringify(geo)); } catch (err) {}
       applyGeo();
+      /* Re-run the visible tool so its amounts re-render in the new currency.
+       * Skip tools that speak (text-to-speech): re-running would replay audio. */
+      try {
+        var res = document.getElementById("result");
+        if (res && res.classList.contains("show") && typeof runTool === "function" &&
+            !(typeof calcTool === "function" && String(calcTool).indexOf("speechSynthesis") !== -1)) {
+          runTool();
+        }
+      } catch (err2) {}
     });
     label.appendChild(sel);
     host.appendChild(label);
   }
 
-  window.FreeToolsGeo = { geo: geo, formatDate: formatDate, applyGeo: applyGeo, locales: LOCALES };
+  window.FreeToolsGeo = { geo: geo, formatDate: formatDate, formatMoney: formatMoney, applyGeo: applyGeo, locales: LOCALES };
   document.addEventListener("DOMContentLoaded", function () {
     buildSwitcher(document.getElementById("geo-switcher"));
     applyGeo();
