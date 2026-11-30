@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="1plmQOYTd2_A3vv_8wCdJy8VOgf5n9KKLGQjeG1G_TY">
+<!-- Google tag (gtag.js) — GA4, preserved from ImagePDF Tools. Never remove. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JZN7KZRTVC');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="fth-base" content="../">
+<title>Coleman-Liau Calculator — Free Online Coleman-Liau Calculator | Free Tools Hub</title>
+<meta name="description" content="Find the Coleman-Liau index of your text — free, in your browser. Runs locally, nothing is uploaded.">
+<meta name="keywords" content="coleman liau calculator, coleman liau index, readability grade calculator">
+<link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/coleman-liau-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Coleman-Liau Calculator — Free Online Coleman-Liau Calculator | Free Tools Hub">
+<meta property="og:description" content="Find the Coleman-Liau index of your text — free, in your browser. Runs locally, nothing is uploaded.">
+<meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/coleman-liau-calculator.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Coleman-Liau Calculator — Free Online Coleman-Liau Calculator | Free Tools Hub">
+<meta name="twitter:description" content="Find the Coleman-Liau index of your text — free, in your browser. Runs locally, nothing is uploaded.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Coleman-Liau Calculator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Find the Coleman-Liau index of your text — free, in your browser. Runs locally, nothing is uploaded."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{"@type": "Question", "name": "How is Coleman-Liau different?", "acceptedAnswer": {"@type": "Answer", "text": "It counts letters instead of syllables, so there is no guessing how a word is spoken."}}, {"@type": "Question", "name": "What score should I aim for?", "acceptedAnswer": {"@type": "Answer", "text": "Grade 8 or below for a general audience."}}]
+}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="../index.html">Free <span>Tools Hub</span></a>
+    <div class="search-wrap">
+      <div class="searchbox"><span aria-hidden="true">🔍</span>
+        <input id="tool-search" type="text" placeholder="Search 1,540+ free tools… e.g. mortgage, BMI, age" autocomplete="off" aria-label="Search tools">
+      </div>
+      <ul class="suggestions" id="search-suggestions"></ul>
+    </div>
+    <div id="geo-switcher"></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Developer/SEO</a> &gt; Coleman-Liau Calculator</p>
+    <h1>Coleman-Liau Calculator</h1>
+    <p class="lede">Find the Coleman-Liau index of your text — free, in your browser. Runs locally, nothing is uploaded.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+
+    <section class="card" aria-label="Coleman-Liau Calculator calculator">
+      <h2>Calculate</h2>
+      <div><label for="text">Your text</label><textarea id="text" data-field>The quick brown fox jumps over the lazy dog. A journey of a thousand miles begins with one different step.</textarea></div>
+      <button class="btn" type="button" onclick="runTool()">Calculate</button>
+      <div class="result" id="result" role="status">
+        <div class="big" id="result-main"></div>
+        <div class="detail" id="result-detail"></div>
+      </div>
+      <p class="note" id="result-note"></p>
+    </section>
+
+    <section class="card">
+      <h2>How to use</h2>
+      <p>Paste your text, then press Calculate to get its Coleman-Liau index.</p>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>How is Coleman-Liau different?</summary><p>It counts letters instead of syllables, so there is no guessing how a word is spoken.</p></details>
+<details><summary>What score should I aim for?</summary><p>Grade 8 or below for a general audience.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>Related tools</h2>
+      <div class="related"><a href="../tools/readability-score-checker.html">Readability Score Checker</a> <a href="../tools/flesch-kincaid-calculator.html">Flesch-Kincaid Calculator</a> <a href="../tools/gunning-fog-calculator.html">Gunning Fog Calculator</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Free Tools Hub</strong> — 1,540+ free online tools. No sign-up, no login. Tools run in your browser.</p>
+    <p><a href="../index.html">All tools</a> · <a href="../index.html#categories">Categories</a> · <a href="../MASTER-LIST.md">Master list (1,540)</a></p>
+  </div>
+</footer>
+<script src="../geo.js"></script>
+<script src="../search.js"></script>
+<script>
+/* Tool logic: pure function for verification. inp = {fieldId: value}. */
+/*__CALC_START__*/
+function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
+function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
+function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
+function fmtDate(d){try{var loc='en-US'; if(typeof document!=='undefined'&&document.documentElement){loc=document.documentElement.getAttribute('data-locale')||'en-US';} var f=new Intl.DateTimeFormat(loc,{month:'2-digit',day:'2-digit',year:'numeric'}).formatToParts(d); var m=f.find(function(p){return p.type==='month';}).value, dd=f.find(function(p){return p.type==='day';}).value, y=f.find(function(p){return p.type==='year';}).value; if(loc.indexOf('en-US')===0) return m+'/'+dd+'/'+y; return dd+'/'+m+'/'+y;}catch(e){var mm=String(d.getMonth()+1).padStart(2,'0'), dd2=String(d.getDate()).padStart(2,'0'); return mm+'/'+dd2+'/'+d.getFullYear();}}
+
+function countWords(text){
+  var w = String(text || "").split(/\s+/).filter(function(x){ return x; });
+  return w.length;
+}
+function countSentences(text){
+  var s = String(text || "").replace(/^\s+|\s+$/g, "");
+  if(!s) return 0;
+  var parts = s.split(/[.!?]+/).filter(function(x){ return x.replace(/^\s+|\s+$/g, ""); });
+  return Math.max(1, parts.length);
+}
+function countSyllablesInWord(word){
+  var w = String(word || "").toLowerCase().replace(/[^a-z]/g, "");
+  if(!w) return 0;
+  if(w.length <= 3) return 1;
+  var v = w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/, "");
+  v = v.replace(/^y/, "");
+  var groups = v.match(/[aeiouy]{1,2}/g);
+  var n = groups ? groups.length : 0;
+  return Math.max(1, n);
+}
+function readStats(text){
+  var t = String(text || "");
+  var words = t.split(/\s+/).filter(function(x){ return x; });
+  var wordCount = words.length;
+  var sentences = countSentences(t);
+  var syllables = 0, letters = 0, complex = 0;
+  for(var i = 0; i < words.length; i++){
+    var w = words[i];
+    letters += w.replace(/[^A-Za-z]/g, "").length;
+    var syl = countSyllablesInWord(w);
+    syllables += syl;
+    if(syl >= 3) complex++;
+  }
+  return {words: wordCount, sentences: sentences, syllables: syllables, letters: letters, complex: complex};
+}
+function calcTool(inp){
+    var st = readStats(inp.text);
+    if(!st.words || !st.sentences) return null;
+    var L = st.letters / st.words * 100;
+    var S = st.sentences / st.words * 100;
+    var cl = 0.0588 * L - 0.296 * S - 15.8;
+    cl = Math.round(cl * 100) / 100;
+    return {value: cl, main: "Coleman-Liau index: " + cl.toFixed(2) + " (US school grade)",
+      detail: st.words + " words, " + st.letters + " letters, " + st.sentences + " sentences. Average word length " + (st.letters / st.words).toFixed(2) + " letters; index " + cl.toFixed(2) + " means about US grade " + Math.round(cl) + ".",
+      note: 'Coleman-Liau uses letters per 100 words instead of syllables, so it is easier to count exactly.'};
+  }
+/*__CALC_END__*/
+function runTool(){
+  var inp = {};
+  document.querySelectorAll('[data-field]').forEach(function(el){
+    inp[el.id] = el.type === 'number' ? parseFloat(el.value) : el.value;
+  });
+  var out = calcTool(inp);
+  if(!out){ return; }
+  document.getElementById('result-main').textContent = out.main || '';
+  document.getElementById('result-detail').textContent = out.detail || '';
+  document.getElementById('result').classList.add('show');
+  var note = document.getElementById('result-note');
+  if(note && out.note) note.textContent = out.note;
+}
+</script>
+</body>
+</html>

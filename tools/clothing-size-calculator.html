@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="1plmQOYTd2_A3vv_8wCdJy8VOgf5n9KKLGQjeG1G_TY">
+<!-- Google tag (gtag.js) — GA4, preserved from ImagePDF Tools. Never remove. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JZN7KZRTVC');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="fth-base" content="../">
+<title>Clothing Size Calculator — Free Online Clothing Size Calculator | Free Tools Hub</title>
+<meta name="description" content="Find your clothing size from your chest measurement — free, in your browser.">
+<meta name="keywords" content="clothing size calculator, shirt size calculator, what size am i, chest size to clothing size">
+<link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/clothing-size-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clothing Size Calculator — Free Online Clothing Size Calculator | Free Tools Hub">
+<meta property="og:description" content="Find your clothing size from your chest measurement — free, in your browser.">
+<meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/clothing-size-calculator.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Clothing Size Calculator — Free Online Clothing Size Calculator | Free Tools Hub">
+<meta name="twitter:description" content="Find your clothing size from your chest measurement — free, in your browser.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Clothing Size Calculator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Find your clothing size from your chest measurement — free, in your browser."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{"@type": "Question", "name": "How do I measure my chest?", "acceptedAnswer": {"@type": "Answer", "text": "Wrap a tape around the fullest part of your chest, level under your arms, breathing out naturally."}}, {"@type": "Question", "name": "Is this for men's or women's sizes?", "acceptedAnswer": {"@type": "Answer", "text": "Men's standard sizes. Women's sizes use bust, waist and hip measurements instead."}}]
+}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="../index.html">Free <span>Tools Hub</span></a>
+    <div class="search-wrap">
+      <div class="searchbox"><span aria-hidden="true">🔍</span>
+        <input id="tool-search" type="text" placeholder="Search 1,540+ free tools… e.g. mortgage, BMI, age" autocomplete="off" aria-label="Search tools">
+      </div>
+      <ul class="suggestions" id="search-suggestions"></ul>
+    </div>
+    <div id="geo-switcher"></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Health</a> &gt; Clothing Size Calculator</p>
+    <h1>Clothing Size Calculator</h1>
+    <p class="lede">Find your clothing size from your chest measurement — free, in your browser.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+
+    <section class="card" aria-label="Clothing Size Calculator calculator">
+      <h2>Calculate</h2>
+      <div><label for="chest">Chest (inches)</label><input id="chest" data-field type="number" value="42" step="1"></div>
+      <button class="btn" type="button" onclick="runTool()">Calculate</button>
+      <div class="result" id="result" role="status">
+        <div class="big" id="result-main"></div>
+        <div class="detail" id="result-detail"></div>
+      </div>
+      <p class="note" id="result-note"></p>
+    </section>
+
+    <section class="card">
+      <h2>How to use</h2>
+      <p>Enter your chest measurement in inches, then press Calculate.</p>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>How do I measure my chest?</summary><p>Wrap a tape around the fullest part of your chest, level under your arms, breathing out naturally.</p></details>
+<details><summary>Is this for men&#x27;s or women&#x27;s sizes?</summary><p>Men&#x27;s standard sizes. Women&#x27;s sizes use bust, waist and hip measurements instead.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>Related tools</h2>
+      <div class="related"><a href="../tools/shoe-size-calculator.html">Shoe Size Calculator</a> <a href="../tools/ring-size-calculator.html">Ring Size Calculator</a> <a href="../tools/hat-size-calculator.html">Hat Size Calculator</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Free Tools Hub</strong> — 1,540+ free online tools. No sign-up, no login. Tools run in your browser.</p>
+    <p><a href="../index.html">All tools</a> · <a href="../index.html#categories">Categories</a> · <a href="../MASTER-LIST.md">Master list (1,540)</a></p>
+  </div>
+</footer>
+<script src="../geo.js"></script>
+<script src="../search.js"></script>
+<script>
+/* Tool logic: pure function for verification. inp = {fieldId: value}. */
+/*__CALC_START__*/
+function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
+function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
+function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
+function fmtDate(d){try{var loc='en-US'; if(typeof document!=='undefined'&&document.documentElement){loc=document.documentElement.getAttribute('data-locale')||'en-US';} var f=new Intl.DateTimeFormat(loc,{month:'2-digit',day:'2-digit',year:'numeric'}).formatToParts(d); var m=f.find(function(p){return p.type==='month';}).value, dd=f.find(function(p){return p.type==='day';}).value, y=f.find(function(p){return p.type==='year';}).value; if(loc.indexOf('en-US')===0) return m+'/'+dd+'/'+y; return dd+'/'+m+'/'+y;}catch(e){var mm=String(d.getMonth()+1).padStart(2,'0'), dd2=String(d.getDate()).padStart(2,'0'); return mm+'/'+dd2+'/'+d.getFullYear();}}
+function calcTool(inp){
+    var c = inp.chest;
+    if(!(c > 0)) return null;
+    var size = c < 34 ? "XS" : c < 38 ? "S" : c < 42 ? "M" : c < 46 ? "L" : c < 50 ? "XL" : "XXL";
+    var range = {"XS": "30-33", "S": "34-37", "M": "38-41", "L": "42-45", "XL": "46-49", "XXL": "50+"}[size];
+    var name = {"XS": "Extra Small", "S": "Small", "M": "Medium", "L": "Large", "XL": "Extra Large", "XXL": "2X Large"}[size];
+    return {value: c, main: "A " + c + "-inch chest is size " + size + " (" + name + ")",
+      detail: "Size " + size + " covers chests of about " + range + " inches. This is a standard men's fit — slim and relaxed fits vary by a size.",
+      note: 'Clothing sizes vary by brand and country — use this as a starting point and check the brand chart.'};
+  }
+/*__CALC_END__*/
+function runTool(){
+  var inp = {};
+  document.querySelectorAll('[data-field]').forEach(function(el){
+    inp[el.id] = el.type === 'number' ? parseFloat(el.value) : el.value;
+  });
+  var out = calcTool(inp);
+  if(!out){ return; }
+  document.getElementById('result-main').textContent = out.main || '';
+  document.getElementById('result-detail').textContent = out.detail || '';
+  document.getElementById('result').classList.add('show');
+  var note = document.getElementById('result-note');
+  if(note && out.note) note.textContent = out.note;
+}
+</script>
+</body>
+</html>

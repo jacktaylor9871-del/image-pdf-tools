@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="1plmQOYTd2_A3vv_8wCdJy8VOgf5n9KKLGQjeG1G_TY">
+<!-- Google tag (gtag.js) — GA4, preserved from ImagePDF Tools. Never remove. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JZN7KZRTVC');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="fth-base" content="../">
+<title>Color Palette Generator — Free Online Color Palette Generator | Free Tools Hub</title>
+<meta name="description" content="Generate a matching 5-color palette from one base color — free, in your browser. Runs locally, nothing is uploaded.">
+<meta name="keywords" content="color palette generator, color scheme generator, matching colors generator">
+<link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/color-palette-generator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Color Palette Generator — Free Online Color Palette Generator | Free Tools Hub">
+<meta property="og:description" content="Generate a matching 5-color palette from one base color — free, in your browser. Runs locally, nothing is uploaded.">
+<meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/color-palette-generator.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Color Palette Generator — Free Online Color Palette Generator | Free Tools Hub">
+<meta name="twitter:description" content="Generate a matching 5-color palette from one base color — free, in your browser. Runs locally, nothing is uploaded.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Color Palette Generator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Generate a matching 5-color palette from one base color — free, in your browser. Runs locally, nothing is uploaded."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{"@type": "Question", "name": "What is a complementary palette?", "acceptedAnswer": {"@type": "Answer", "text": "A color plus its opposite on the color wheel — high contrast that still looks balanced."}}, {"@type": "Question", "name": "Can I use these hex codes in CSS?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — copy them straight into your stylesheet or design tool."}}]
+}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="../index.html">Free <span>Tools Hub</span></a>
+    <div class="search-wrap">
+      <div class="searchbox"><span aria-hidden="true">🔍</span>
+        <input id="tool-search" type="text" placeholder="Search 1,540+ free tools… e.g. mortgage, BMI, age" autocomplete="off" aria-label="Search tools">
+      </div>
+      <ul class="suggestions" id="search-suggestions"></ul>
+    </div>
+    <div id="geo-switcher"></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Developer/SEO</a> &gt; Color Palette Generator</p>
+    <h1>Color Palette Generator</h1>
+    <p class="lede">Generate a matching 5-color palette from one base color — free, in your browser. Runs locally, nothing is uploaded.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+
+    <section class="card" aria-label="Color Palette Generator calculator">
+      <h2>Calculate</h2>
+      <div class="grid2"><div><label for="hex">Base hex color</label><input id="hex" data-field type="text" value="#3366CC" step="any"></div><div><label for="type">Palette type</label><select id="type" data-field><option value="Complementary" selected>Complementary</option><option value="Analogous">Analogous</option><option value="Triadic">Triadic</option></select></div></div>
+      <button class="btn" type="button" onclick="runTool()">Calculate</button>
+      <div class="result" id="result" role="status">
+        <div class="big" id="result-main"></div>
+        <div class="detail" id="result-detail"></div>
+      </div>
+      <p class="note" id="result-note"></p>
+    </section>
+
+    <section class="card">
+      <h2>How to use</h2>
+      <p>Enter a base hex color and pick a palette type, then press Calculate.</p>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>What is a complementary palette?</summary><p>A color plus its opposite on the color wheel — high contrast that still looks balanced.</p></details>
+<details><summary>Can I use these hex codes in CSS?</summary><p>Yes — copy them straight into your stylesheet or design tool.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>Related tools</h2>
+      <div class="related"><a href="../tools/color-picker.html">Color Picker</a> <a href="../tools/hex-to-rgb-converter-developer-seo.html">HEX to RGB Converter</a> <a href="../tools/contrast-ratio-checker.html">Contrast Ratio Checker</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Free Tools Hub</strong> — 1,540+ free online tools. No sign-up, no login. Tools run in your browser.</p>
+    <p><a href="../index.html">All tools</a> · <a href="../index.html#categories">Categories</a> · <a href="../MASTER-LIST.md">Master list (1,540)</a></p>
+  </div>
+</footer>
+<script src="../geo.js"></script>
+<script src="../search.js"></script>
+<script>
+/* Tool logic: pure function for verification. inp = {fieldId: value}. */
+/*__CALC_START__*/
+function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
+function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
+function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
+function fmtDate(d){try{var loc='en-US'; if(typeof document!=='undefined'&&document.documentElement){loc=document.documentElement.getAttribute('data-locale')||'en-US';} var f=new Intl.DateTimeFormat(loc,{month:'2-digit',day:'2-digit',year:'numeric'}).formatToParts(d); var m=f.find(function(p){return p.type==='month';}).value, dd=f.find(function(p){return p.type==='day';}).value, y=f.find(function(p){return p.type==='year';}).value; if(loc.indexOf('en-US')===0) return m+'/'+dd+'/'+y; return dd+'/'+m+'/'+y;}catch(e){var mm=String(d.getMonth()+1).padStart(2,'0'), dd2=String(d.getDate()).padStart(2,'0'); return mm+'/'+dd2+'/'+d.getFullYear();}}
+
+function hexToRgb(hex){
+  var h = String(hex || "").replace(/^\s+|\s+$/g, "").replace(/^#/, "");
+  if(/^[0-9a-fA-F]{3}$/.test(h)) h = h.charAt(0) + h.charAt(0) + h.charAt(1) + h.charAt(1) + h.charAt(2) + h.charAt(2);
+  if(!/^[0-9a-fA-F]{6}$/.test(h)) return null;
+  return {r: parseInt(h.slice(0, 2), 16), g: parseInt(h.slice(2, 4), 16), b: parseInt(h.slice(4, 6), 16), hex: "#" + h.toUpperCase()};
+}
+function rgbToHsl(r, g, b){
+  r /= 255; g /= 255; b /= 255;
+  var max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 2, h = 0, s = 0;
+  if(max !== min){
+    var d = max - min;
+    s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+    if(max === r) h = ((g - b) / d + (g < b ? 6 : 0));
+    else if(max === g) h = (b - r) / d + 2;
+    else h = (r - g) / d + 4;
+    h *= 60;
+  }
+  return {h: Math.round(h), s: Math.round(s * 100), l: Math.round(l * 100)};
+}
+function hslToRgb(h, s, l){
+  h = ((h % 360) + 360) % 360; s /= 100; l /= 100;
+  var c = (1 - Math.abs(2 * l - 1)) * s;
+  var x = c * (1 - Math.abs(((h / 60) % 2) - 1));
+  var m = l - c / 2, r = 0, g = 0, b = 0;
+  if(h < 60){ r = c; g = x; }
+  else if(h < 120){ r = x; g = c; }
+  else if(h < 180){ g = c; b = x; }
+  else if(h < 240){ g = x; b = c; }
+  else if(h < 300){ r = x; b = c; }
+  else { r = c; b = x; }
+  return {r: Math.round((r + m) * 255), g: Math.round((g + m) * 255), b: Math.round((b + m) * 255)};
+}
+function rgbToHex(r, g, b){
+  function p(n){ var h = Math.round(n).toString(16); return h.length === 1 ? "0" + h : h; }
+  return ("#" + p(r) + p(g) + p(b)).toUpperCase();
+}
+function nearestColorName(r, g, b){
+  var names = [["Black",0,0,0],["White",255,255,255],["Red",255,0,0],["Lime",0,255,0],["Blue",0,0,255],["Yellow",255,255,0],["Cyan",0,255,255],["Magenta",255,0,255],["Silver",192,192,192],["Gray",128,128,128],["Maroon",128,0,0],["Olive",128,128,0],["Green",0,128,0],["Purple",128,0,128],["Teal",0,128,128],["Navy",0,0,128],["Orange",255,165,0],["Tomato",255,99,71],["OrangeRed",255,69,0],["Coral",255,127,80],["Salmon",250,128,114],["Gold",255,215,0],["Pink",255,192,203],["Brown",165,42,42],["SkyBlue",135,206,235],["SteelBlue",70,130,180],["Indigo",75,0,130],["Violet",238,130,238],["Crimson",220,20,60],["Chocolate",210,105,30]];
+  var best = null, bestD = 1e12;
+  for(var i = 0; i < names.length; i++){
+    var d = (r - names[i][1]) * (r - names[i][1]) + (g - names[i][2]) * (g - names[i][2]) + (b - names[i][3]) * (b - names[i][3]);
+    if(d < bestD){ bestD = d; best = names[i][0]; }
+  }
+  return best;
+}
+function calcTool(inp){
+    var c = hexToRgb(inp.hex);
+    if(!c) return null;
+    var hsl = rgbToHsl(c.r, c.g, c.b);
+    function fromHsl(h, s, l){ var x = hslToRgb(h, s, l); return rgbToHex(x.r, x.g, x.b); }
+    var base = c.hex, comp = fromHsl(hsl.h + 180, hsl.s, hsl.l);
+    var light = fromHsl(hsl.h, hsl.s, Math.min(90, hsl.l + 20));
+    var dark = fromHsl(hsl.h, hsl.s, Math.max(10, hsl.l - 20));
+    var compLight = fromHsl(hsl.h + 180, hsl.s, Math.min(90, hsl.l + 20));
+    var ana1 = fromHsl(hsl.h - 30, hsl.s, hsl.l), ana2 = fromHsl(hsl.h + 30, hsl.s, hsl.l);
+    var tri1 = fromHsl(hsl.h + 120, hsl.s, hsl.l), tri2 = fromHsl(hsl.h + 240, hsl.s, hsl.l);
+    var pal, label = inp.type || "Complementary";
+    if(label === "Analogous") pal = [base, ana1, ana2, light, dark];
+    else if(label === "Triadic") pal = [base, tri1, tri2, light, dark];
+    else pal = [base, comp, light, dark, compLight];
+    return {value: 5, main: label + " palette for " + base + ": " + pal.join(", "),
+      detail: "Five colors that work together: base " + pal[0] + ", " + pal[1] + ", light " + pal[2] + ", dark " + pal[3] + ", " + pal[4] + ". Copy the hex codes into your CSS.",
+      note: 'Colors are computed from the color wheel — complementary is opposite, analogous is next door, triadic is three equal steps.'};
+  }
+/*__CALC_END__*/
+function runTool(){
+  var inp = {};
+  document.querySelectorAll('[data-field]').forEach(function(el){
+    inp[el.id] = el.type === 'number' ? parseFloat(el.value) : el.value;
+  });
+  var out = calcTool(inp);
+  if(!out){ return; }
+  document.getElementById('result-main').textContent = out.main || '';
+  document.getElementById('result-detail').textContent = out.detail || '';
+  document.getElementById('result').classList.add('show');
+  var note = document.getElementById('result-note');
+  if(note && out.note) note.textContent = out.note;
+}
+</script>
+</body>
+</html>
