@@ -62,11 +62,11 @@
     <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Finance</a> &gt; Overtime Calculator</p>
     <h1>Overtime Calculator</h1>
     <p class="lede">Work out your overtime pay from your hourly wage and overtime hours.</p>
-    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. Amounts are shown in your selected currency.</p>
 
     <section class="card" aria-label="Overtime Calculator calculator">
       <h2>Calculate</h2>
-      <div class="grid2"><div><label for="hourly">Hourly wage ($)</label><input id="hourly" data-field type="number" value="20" step="1"></div><div><label for="hours">Overtime hours</label><input id="hours" data-field type="number" value="10" step="1"></div></div>
+      <div class="grid2"><div><label for="hourly">Hourly wage (<span class="cur-sym">$</span>)</label><input id="hourly" data-field type="number" value="20" step="1"></div><div><label for="hours">Overtime hours</label><input id="hours" data-field type="number" value="10" step="1"></div></div>
 <div><label for="mult">Overtime multiplier (e.g. 1.5)</label><input id="mult" data-field type="number" value="1.5" step="0.5"></div>
       <button class="btn" type="button" onclick="runTool()">Calculate</button>
       <div class="result" id="result" role="status">
@@ -104,7 +104,7 @@
 <script>
 /* Tool logic: pure function for verification. inp = {fieldId: value}. */
 /*__CALC_START__*/
-function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtMoney(n){try{if(typeof window!=='undefined'&&window.FreeToolsGeo&&window.FreeToolsGeo.formatMoney){return window.FreeToolsGeo.formatMoney(n);}}catch(e){}return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
 function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
 function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
