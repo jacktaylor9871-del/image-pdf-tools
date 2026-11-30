@@ -13,17 +13,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="fth-base" content="../">
-<title>Business Loan Calculator — Business Tools — Free Online Business Loan Calculator | Free Tools Hub</title>
-<meta name="description" content="Work out the monthly payment on a business loan — free, in your browser. — Business Tools.">
+<title>Business Loan Calculator — Business Tools — Free Online Business Loan Calculator — Business Tools | Free Tools Hub</title>
+<meta name="description" content="Work out the monthly payment on a business loan — free, in your browser.">
 <meta name="keywords" content="business loan calculator, small business loan payment calculator, business loan monthly payment">
 <link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/business-loan-calculator-business-freelancer.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Business Loan Calculator — Business Tools — Free Online Business Loan Calculator | Free Tools Hub">
-<meta property="og:description" content="Work out the monthly payment on a business loan — free, in your browser. — Business Tools.">
+<meta property="og:title" content="Business Loan Calculator — Business Tools — Free Online Business Loan Calculator — Business Tools | Free Tools Hub">
+<meta property="og:description" content="Work out the monthly payment on a business loan — free, in your browser.">
 <meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/business-loan-calculator-business-freelancer.html">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Business Loan Calculator — Business Tools — Free Online Business Loan Calculator | Free Tools Hub">
-<meta name="twitter:description" content="Work out the monthly payment on a business loan — free, in your browser. — Business Tools.">
+<meta name="twitter:title" content="Business Loan Calculator — Business Tools — Free Online Business Loan Calculator — Business Tools | Free Tools Hub">
+<meta name="twitter:description" content="Work out the monthly payment on a business loan — free, in your browser.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,7 +32,7 @@
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Any",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "description": "Work out the monthly payment on a business loan — free, in your browser. — Business Tools."
+  "description": "Work out the monthly payment on a business loan — free, in your browser."
 }
 </script>
 <script type="application/ld+json">
@@ -61,12 +61,12 @@
   <div class="wrap">
     <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Business/Freelancer</a> &gt; Business Loan Calculator — Business Tools</p>
     <h1>Business Loan Calculator — Business Tools</h1>
-    <p class="lede">Work out the monthly payment on a business loan — free, in your browser. — Business Tools.</p>
-    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+    <p class="lede">Work out the monthly payment on a business loan — free, in your browser.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. Amounts are shown in your selected currency.</p>
 
     <section class="card" aria-label="Business Loan Calculator — Business Tools calculator">
       <h2>Calculate</h2>
-      <div class="grid2"><div><label for="amount">Loan amount ($)</label><input id="amount" data-field type="number" value="50000" step="1000"></div><div><label for="rate">Annual interest rate (%)</label><input id="rate" data-field type="number" value="6" step="0.25"></div></div>
+      <div class="grid2"><div><label for="amount">Loan amount (<span class="cur-sym">$</span>)</label><input id="amount" data-field type="number" value="50000" step="1000"></div><div><label for="rate">Annual interest rate (%)</label><input id="rate" data-field type="number" value="6" step="0.25"></div></div>
 <div><label for="years">Term (years)</label><input id="years" data-field type="number" value="5" step="1"></div>
       <button class="btn" type="button" onclick="runTool()">Calculate</button>
       <div class="result" id="result" role="status">
@@ -104,7 +104,7 @@
 <script>
 /* Tool logic: pure function for verification. inp = {fieldId: value}. */
 /*__CALC_START__*/
-function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtMoney(n){try{if(typeof window!=='undefined'&&window.FreeToolsGeo&&window.FreeToolsGeo.formatMoney){return window.FreeToolsGeo.formatMoney(n);}}catch(e){}return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
 function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
 function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}

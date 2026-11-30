@@ -62,11 +62,11 @@
     <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Real Estate</a> &gt; 1031 Exchange Calculator</p>
     <h1>1031 Exchange Calculator</h1>
     <p class="lede">Work out the tax deferred by a 1031 like-kind exchange — free, in your browser.</p>
-    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. Amounts are shown in your selected currency.</p>
 
     <section class="card" aria-label="1031 Exchange Calculator calculator">
       <h2>Calculate</h2>
-      <div class="grid2"><div><label for="gain">Capital gain on the sale ($)</label><input id="gain" data-field type="number" value="100000" step="5000"></div><div><label for="rate">Capital gains tax rate (%)</label><input id="rate" data-field type="number" value="15" step="1"></div></div>
+      <div class="grid2"><div><label for="gain">Capital gain on the sale (<span class="cur-sym">$</span>)</label><input id="gain" data-field type="number" value="100000" step="5000"></div><div><label for="rate">Capital gains tax rate (%)</label><input id="rate" data-field type="number" value="15" step="1"></div></div>
       <button class="btn" type="button" onclick="runTool()">Calculate</button>
       <div class="result" id="result" role="status">
         <div class="big" id="result-main"></div>
@@ -103,7 +103,7 @@
 <script>
 /* Tool logic: pure function for verification. inp = {fieldId: value}. */
 /*__CALC_START__*/
-function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtMoney(n){try{if(typeof window!=='undefined'&&window.FreeToolsGeo&&window.FreeToolsGeo.formatMoney){return window.FreeToolsGeo.formatMoney(n);}}catch(e){}return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
 function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
 function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}

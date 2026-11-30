@@ -62,14 +62,14 @@
     <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Finance</a> &gt; Debt Avalanche Calculator</p>
     <h1>Debt Avalanche Calculator</h1>
     <p class="lede">Pay off debts highest-rate first — the avalanche method, with a clear finish date.</p>
-    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. Amounts are shown in your selected currency.</p>
 
     <section class="card" aria-label="Debt Avalanche Calculator calculator">
       <h2>Calculate</h2>
-      <div class="grid2"><div><label for="bal1">Debt 1 balance ($)</label><input id="bal1" data-field type="number" value="500" step="50"></div><div><label for="rate1">Debt 1 interest rate (%)</label><input id="rate1" data-field type="number" value="0" step="1"></div></div>
-<div class="grid2"><div><label for="min1">Debt 1 minimum payment ($)</label><input id="min1" data-field type="number" value="50" step="10"></div><div><label for="bal2">Debt 2 balance ($)</label><input id="bal2" data-field type="number" value="1000" step="50"></div></div>
-<div class="grid2"><div><label for="rate2">Debt 2 interest rate (%)</label><input id="rate2" data-field type="number" value="0" step="1"></div><div><label for="min2">Debt 2 minimum payment ($)</label><input id="min2" data-field type="number" value="50" step="10"></div></div>
-<div><label for="extra">Extra payment each month ($)</label><input id="extra" data-field type="number" value="100" step="10"></div>
+      <div class="grid2"><div><label for="bal1">Debt 1 balance (<span class="cur-sym">$</span>)</label><input id="bal1" data-field type="number" value="500" step="50"></div><div><label for="rate1">Debt 1 interest rate (%)</label><input id="rate1" data-field type="number" value="0" step="1"></div></div>
+<div class="grid2"><div><label for="min1">Debt 1 minimum payment (<span class="cur-sym">$</span>)</label><input id="min1" data-field type="number" value="50" step="10"></div><div><label for="bal2">Debt 2 balance (<span class="cur-sym">$</span>)</label><input id="bal2" data-field type="number" value="1000" step="50"></div></div>
+<div class="grid2"><div><label for="rate2">Debt 2 interest rate (%)</label><input id="rate2" data-field type="number" value="0" step="1"></div><div><label for="min2">Debt 2 minimum payment (<span class="cur-sym">$</span>)</label><input id="min2" data-field type="number" value="50" step="10"></div></div>
+<div><label for="extra">Extra payment each month (<span class="cur-sym">$</span>)</label><input id="extra" data-field type="number" value="100" step="10"></div>
       <button class="btn" type="button" onclick="runTool()">Calculate</button>
       <div class="result" id="result" role="status">
         <div class="big" id="result-main"></div>
@@ -106,7 +106,7 @@
 <script>
 /* Tool logic: pure function for verification. inp = {fieldId: value}. */
 /*__CALC_START__*/
-function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtMoney(n){try{if(typeof window!=='undefined'&&window.FreeToolsGeo&&window.FreeToolsGeo.formatMoney){return window.FreeToolsGeo.formatMoney(n);}}catch(e){}return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
 function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
 function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
