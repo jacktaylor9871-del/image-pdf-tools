@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="1plmQOYTd2_A3vv_8wCdJy8VOgf5n9KKLGQjeG1G_TY">
+<!-- Google tag (gtag.js) — GA4, preserved from ImagePDF Tools. Never remove. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JZN7KZRTVC');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="fth-base" content="../">
+<title>Vineyard Calculator — Free Online Vineyard Calculator | Free Tools Hub</title>
+<meta name="description" content="Work out how many vines fit in a hectare of vineyard — free, in your browser.">
+<meta name="keywords" content="vineyard calculator, vines per hectare, grape vine spacing calculator">
+<link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/vineyard-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vineyard Calculator — Free Online Vineyard Calculator | Free Tools Hub">
+<meta property="og:description" content="Work out how many vines fit in a hectare of vineyard — free, in your browser.">
+<meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/vineyard-calculator.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Vineyard Calculator — Free Online Vineyard Calculator | Free Tools Hub">
+<meta name="twitter:description" content="Work out how many vines fit in a hectare of vineyard — free, in your browser.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Vineyard Calculator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Work out how many vines fit in a hectare of vineyard — free, in your browser."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{"@type": "Question", "name": "How many vines per hectare?", "acceptedAnswer": {"@type": "Answer", "text": "About 2,500 to 4,000, depending on row and vine spacing."}}, {"@type": "Question", "name": "What spacing is best?", "acceptedAnswer": {"@type": "Answer", "text": "Common spacings are 2 to 3 metres between rows and 1 to 2 metres between vines."}}]
+}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="../index.html">Free <span>Tools Hub</span></a>
+    <div class="search-wrap">
+      <div class="searchbox"><span aria-hidden="true">🔍</span>
+        <input id="tool-search" type="text" placeholder="Search 1,540+ free tools… e.g. mortgage, BMI, age" autocomplete="off" aria-label="Search tools">
+      </div>
+      <ul class="suggestions" id="search-suggestions"></ul>
+    </div>
+    <div id="geo-switcher"></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Agriculture</a> &gt; Vineyard Calculator</p>
+    <h1>Vineyard Calculator</h1>
+    <p class="lede">Work out how many vines fit in a hectare of vineyard — free, in your browser.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+
+    <section class="card" aria-label="Vineyard Calculator calculator">
+      <h2>Calculate</h2>
+      <div class="grid2"><div><label for="row">Row spacing (metres)</label><input id="row" data-field type="number" value="2.5" step="0.1"></div><div><label for="vine">Vine spacing in the row (metres)</label><input id="vine" data-field type="number" value="1.5" step="0.1"></div></div>
+      <button class="btn" type="button" onclick="runTool()">Calculate</button>
+      <div class="result" id="result" role="status">
+        <div class="big" id="result-main"></div>
+        <div class="detail" id="result-detail"></div>
+      </div>
+      <p class="note" id="result-note"></p>
+    </section>
+
+    <section class="card">
+      <h2>How to use</h2>
+      <p>Enter the row spacing and the vine spacing, then press Calculate.</p>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>How many vines per hectare?</summary><p>About 2,500 to 4,000, depending on row and vine spacing.</p></details>
+<details><summary>What spacing is best?</summary><p>Common spacings are 2 to 3 metres between rows and 1 to 2 metres between vines.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>Related tools</h2>
+      <div class="related"><a href="../tools/orchard-calculator.html">Orchard Calculator</a> <a href="../tools/plant-spacing-calculator.html">Plant Spacing Calculator</a> <a href="../tools/row-spacing-calculator.html">Row Spacing Calculator</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Free Tools Hub</strong> — 1,540+ free online tools. No sign-up, no login. Tools run in your browser.</p>
+    <p><a href="../index.html">All tools</a> · <a href="../index.html#categories">Categories</a> · <a href="../MASTER-LIST.md">Master list (1,540)</a></p>
+  </div>
+</footer>
+<script src="../geo.js"></script>
+<script src="../search.js"></script>
+<script>
+/* Tool logic: pure function for verification. inp = {fieldId: value}. */
+/*__CALC_START__*/
+function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
+function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
+function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
+function fmtDate(d){try{var loc='en-US'; if(typeof document!=='undefined'&&document.documentElement){loc=document.documentElement.getAttribute('data-locale')||'en-US';} var f=new Intl.DateTimeFormat(loc,{month:'2-digit',day:'2-digit',year:'numeric'}).formatToParts(d); var m=f.find(function(p){return p.type==='month';}).value, dd=f.find(function(p){return p.type==='day';}).value, y=f.find(function(p){return p.type==='year';}).value; if(loc.indexOf('en-US')===0) return m+'/'+dd+'/'+y; return dd+'/'+m+'/'+y;}catch(e){var mm=String(d.getMonth()+1).padStart(2,'0'), dd2=String(d.getDate()).padStart(2,'0'); return mm+'/'+dd2+'/'+d.getFullYear();}}
+function calcTool(inp){
+    var r = inp.row, v = inp.vine;
+    if(!(r > 0) || !(v > 0)) return null;
+    var vines = 10000 / (r * v);
+    return {value: vines, main: "Vines per hectare: " + fmtNum(vines),
+      detail: "Each vine takes " + fmtNum(r * v) + " m² (" + r + " m × " + v + " m), so " + fmtNum(vines) + " vines fit in one hectare.",
+      note: "Wider rows suit machine harvesting; tighter spacing suits hand work and cooler climates."};
+  }
+/*__CALC_END__*/
+function runTool(){
+  var inp = {};
+  document.querySelectorAll('[data-field]').forEach(function(el){
+    inp[el.id] = el.type === 'number' ? parseFloat(el.value) : el.value;
+  });
+  var out = calcTool(inp);
+  if(!out){ return; }
+  document.getElementById('result-main').textContent = out.main || '';
+  document.getElementById('result-detail').textContent = out.detail || '';
+  document.getElementById('result').classList.add('show');
+  var note = document.getElementById('result-note');
+  if(note && out.note) note.textContent = out.note;
+}
+</script>
+</body>
+</html>

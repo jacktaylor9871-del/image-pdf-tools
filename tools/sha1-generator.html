@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="1plmQOYTd2_A3vv_8wCdJy8VOgf5n9KKLGQjeG1G_TY">
+<!-- Google tag (gtag.js) — GA4, preserved from ImagePDF Tools. Never remove. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JZN7KZRTVC');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="fth-base" content="../">
+<title>SHA1 Generator — Free Online SHA1 Generator | Free Tools Hub</title>
+<meta name="description" content="Generate the real SHA-1 hash of any text — free, in your browser. Runs locally, nothing is uploaded.">
+<meta name="keywords" content="sha1 generator, sha-1 hash generator, sha1 hash online">
+<link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/sha1-generator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SHA1 Generator — Free Online SHA1 Generator | Free Tools Hub">
+<meta property="og:description" content="Generate the real SHA-1 hash of any text — free, in your browser. Runs locally, nothing is uploaded.">
+<meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/sha1-generator.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SHA1 Generator — Free Online SHA1 Generator | Free Tools Hub">
+<meta name="twitter:description" content="Generate the real SHA-1 hash of any text — free, in your browser. Runs locally, nothing is uploaded.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "SHA1 Generator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Generate the real SHA-1 hash of any text — free, in your browser. Runs locally, nothing is uploaded."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{"@type": "Question", "name": "What is SHA-1 used for?", "acceptedAnswer": {"@type": "Answer", "text": "Old checksums and Git object IDs. New systems should use SHA-256 or SHA-512."}}, {"@type": "Question", "name": "Is SHA-1 safe for passwords?", "acceptedAnswer": {"@type": "Answer", "text": "No — it is broken and too fast. Use bcrypt or Argon2 for passwords."}}]
+}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="../index.html">Free <span>Tools Hub</span></a>
+    <div class="search-wrap">
+      <div class="searchbox"><span aria-hidden="true">🔍</span>
+        <input id="tool-search" type="text" placeholder="Search 1,540+ free tools… e.g. mortgage, BMI, age" autocomplete="off" aria-label="Search tools">
+      </div>
+      <ul class="suggestions" id="search-suggestions"></ul>
+    </div>
+    <div id="geo-switcher"></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Developer/SEO</a> &gt; SHA1 Generator</p>
+    <h1>SHA1 Generator</h1>
+    <p class="lede">Generate the real SHA-1 hash of any text — free, in your browser. Runs locally, nothing is uploaded.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+
+    <section class="card" aria-label="SHA1 Generator calculator">
+      <h2>Calculate</h2>
+      <div><label for="text">Text to hash</label><input id="text" data-field type="text" value="hello" step="any"></div>
+      <button class="btn" type="button" onclick="runTool()">Calculate</button>
+      <div class="result" id="result" role="status">
+        <div class="big" id="result-main"></div>
+        <div class="detail" id="result-detail"></div>
+      </div>
+      <p class="note" id="result-note"></p>
+    </section>
+
+    <section class="card">
+      <h2>How to use</h2>
+      <p>Type your text, then press Calculate to get its SHA-1 hash.</p>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>What is SHA-1 used for?</summary><p>Old checksums and Git object IDs. New systems should use SHA-256 or SHA-512.</p></details>
+<details><summary>Is SHA-1 safe for passwords?</summary><p>No — it is broken and too fast. Use bcrypt or Argon2 for passwords.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>Related tools</h2>
+      <div class="related"><a href="../tools/md5-generator.html">MD5 Generator</a> <a href="../tools/sha256-generator.html">SHA-256 Generator</a> <a href="../tools/hash-generator.html">Hash Generator</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Free Tools Hub</strong> — 1,540+ free online tools. No sign-up, no login. Tools run in your browser.</p>
+    <p><a href="../index.html">All tools</a> · <a href="../index.html#categories">Categories</a> · <a href="../MASTER-LIST.md">Master list (1,540)</a></p>
+  </div>
+</footer>
+<script src="../geo.js"></script>
+<script src="../search.js"></script>
+<script>
+/* Tool logic: pure function for verification. inp = {fieldId: value}. */
+/*__CALC_START__*/
+function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
+function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
+function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
+function fmtDate(d){try{var loc='en-US'; if(typeof document!=='undefined'&&document.documentElement){loc=document.documentElement.getAttribute('data-locale')||'en-US';} var f=new Intl.DateTimeFormat(loc,{month:'2-digit',day:'2-digit',year:'numeric'}).formatToParts(d); var m=f.find(function(p){return p.type==='month';}).value, dd=f.find(function(p){return p.type==='day';}).value, y=f.find(function(p){return p.type==='year';}).value; if(loc.indexOf('en-US')===0) return m+'/'+dd+'/'+y; return dd+'/'+m+'/'+y;}catch(e){var mm=String(d.getMonth()+1).padStart(2,'0'), dd2=String(d.getDate()).padStart(2,'0'); return mm+'/'+dd2+'/'+d.getFullYear();}}
+
+function utf8Bytes(s){
+  var u = unescape(encodeURIComponent(s));
+  var b = [];
+  for(var i = 0; i < u.length; i++) b.push(u.charCodeAt(i) & 0xff);
+  return b;
+}
+function hexOf(bytes){
+  var h = "";
+  for(var i = 0; i < bytes.length; i++){ var b = bytes[i]; h += (b < 16 ? "0" : "") + b.toString(16); }
+  return h;
+}
+
+function sha1Bytes(msg){
+  var H = [0x67452301, 0xefcdab89, 0x98badcfe, 0x10325476, 0xc3d2e1f0];
+  var bitLen = msg.length * 8;
+  var m = msg.slice();
+  m.push(0x80);
+  while(m.length % 64 !== 56) m.push(0);
+  var hi = Math.floor(bitLen / 0x100000000), lo = bitLen >>> 0;
+  m.push((hi >>> 24) & 0xff, (hi >>> 16) & 0xff, (hi >>> 8) & 0xff, hi & 0xff, (lo >>> 24) & 0xff, (lo >>> 16) & 0xff, (lo >>> 8) & 0xff, lo & 0xff);
+  function rotl(x, n){ return (x << n) | (x >>> (32 - n)); }
+  for(var off = 0; off < m.length; off += 64){
+    var w = [];
+    for(var i = 0; i < 16; i++) w[i] = ((m[off + i*4] << 24) | (m[off + i*4 + 1] << 16) | (m[off + i*4 + 2] << 8) | m[off + i*4 + 3]) | 0;
+    for(var t = 16; t < 80; t++) w[t] = rotl(w[t-3] ^ w[t-8] ^ w[t-14] ^ w[t-16], 1);
+    var a = H[0], b = H[1], c = H[2], d = H[3], e = H[4];
+    for(var t2 = 0; t2 < 80; t2++){
+      var f, k;
+      if(t2 < 20){ f = (b & c) | (~b & d); k = 0x5a827999; }
+      else if(t2 < 40){ f = b ^ c ^ d; k = 0x6ed9eba1; }
+      else if(t2 < 60){ f = (b & c) | (b & d) | (c & d); k = 0x8f1bbcdc; }
+      else { f = b ^ c ^ d; k = 0xca62c1d6; }
+      var tmp = (rotl(a, 5) + f + e + k + w[t2]) | 0;
+      e = d; d = c; c = rotl(b, 30); b = a; a = tmp;
+    }
+    H[0] = (H[0] + a) | 0; H[1] = (H[1] + b) | 0; H[2] = (H[2] + c) | 0; H[3] = (H[3] + d) | 0; H[4] = (H[4] + e) | 0;
+  }
+  var out = [];
+  for(var i2 = 0; i2 < 5; i2++) out.push((H[i2] >>> 24) & 0xff, (H[i2] >>> 16) & 0xff, (H[i2] >>> 8) & 0xff, H[i2] & 0xff);
+  return out;
+}
+function sha1hex(s){ return hexOf(sha1Bytes(utf8Bytes(s))); }
+function calcTool(inp){
+    var input = String(inp.text === undefined ? "" : inp.text);
+    var hash = sha1hex(input);
+    return {value: 40, main: 'SHA-1("' + input + '") = ' + hash,
+      detail: "SHA-1 is a 160-bit hash — 40 hex characters. The same text always gives the same hash.",
+      note: 'SHA-1 is broken for security — never use it for passwords. It is still used for old checksums and Git object IDs.'};
+  }
+/*__CALC_END__*/
+function runTool(){
+  var inp = {};
+  document.querySelectorAll('[data-field]').forEach(function(el){
+    inp[el.id] = el.type === 'number' ? parseFloat(el.value) : el.value;
+  });
+  var out = calcTool(inp);
+  if(!out){ return; }
+  document.getElementById('result-main').textContent = out.main || '';
+  document.getElementById('result-detail').textContent = out.detail || '';
+  document.getElementById('result').classList.add('show');
+  var note = document.getElementById('result-note');
+  if(note && out.note) note.textContent = out.note;
+}
+</script>
+</body>
+</html>

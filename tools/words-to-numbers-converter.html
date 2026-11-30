@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="1plmQOYTd2_A3vv_8wCdJy8VOgf5n9KKLGQjeG1G_TY">
+<!-- Google tag (gtag.js) — GA4, preserved from ImagePDF Tools. Never remove. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JZN7KZRTVC');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="fth-base" content="../">
+<title>Words to Numbers Converter — Free Online Words to Numbers Converter | Free Tools Hub</title>
+<meta name="description" content="Convert words into numbers — like forty-two into 42.">
+<meta name="keywords" content="words to numbers converter, convert words to numbers, write words as numbers">
+<link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/words-to-numbers-converter.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Words to Numbers Converter — Free Online Words to Numbers Converter | Free Tools Hub">
+<meta property="og:description" content="Convert words into numbers — like forty-two into 42.">
+<meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/words-to-numbers-converter.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Words to Numbers Converter — Free Online Words to Numbers Converter | Free Tools Hub">
+<meta name="twitter:description" content="Convert words into numbers — like forty-two into 42.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Words to Numbers Converter",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Convert words into numbers — like forty-two into 42."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{"@type": "Question", "name": "What numbers does it handle?", "acceptedAnswer": {"@type": "Answer", "text": "Words for numbers from zero to 999,999 — like 'one hundred' or 'two thousand five hundred'."}}, {"@type": "Question", "name": "Does it handle hyphens?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — 'forty-two' and 'forty two' both work."}}]
+}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="../index.html">Free <span>Tools Hub</span></a>
+    <div class="search-wrap">
+      <div class="searchbox"><span aria-hidden="true">🔍</span>
+        <input id="tool-search" type="text" placeholder="Search 1,540+ free tools… e.g. mortgage, BMI, age" autocomplete="off" aria-label="Search tools">
+      </div>
+      <ul class="suggestions" id="search-suggestions"></ul>
+    </div>
+    <div id="geo-switcher"></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Text &amp; Writing</a> &gt; Words to Numbers Converter</p>
+    <h1>Words to Numbers Converter</h1>
+    <p class="lede">Convert words into numbers — like forty-two into 42.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+
+    <section class="card" aria-label="Words to Numbers Converter calculator">
+      <h2>Calculate</h2>
+      <div><label for="text">Number in words</label><textarea id="text" data-field>forty-two</textarea></div>
+      <button class="btn" type="button" onclick="runTool()">Calculate</button>
+      <div class="result" id="result" role="status">
+        <div class="big" id="result-main"></div>
+        <div class="detail" id="result-detail"></div>
+      </div>
+      <p class="note" id="result-note"></p>
+    </section>
+
+    <section class="card">
+      <h2>How to use</h2>
+      <p>Type a number in words, then press Calculate.</p>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>What numbers does it handle?</summary><p>Words for numbers from zero to 999,999 — like &#x27;one hundred&#x27; or &#x27;two thousand five hundred&#x27;.</p></details>
+<details><summary>Does it handle hyphens?</summary><p>Yes — &#x27;forty-two&#x27; and &#x27;forty two&#x27; both work.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>Related tools</h2>
+      <div class="related"><a href="../tools/number-to-words-converter.html">Number to Words Converter</a> <a href="../tools/roman-numeral-converter.html">Roman Numeral Converter</a> <a href="../tools/morse-code-translator.html">Morse Code Translator</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Free Tools Hub</strong> — 1,540+ free online tools. No sign-up, no login. Tools run in your browser.</p>
+    <p><a href="../index.html">All tools</a> · <a href="../index.html#categories">Categories</a> · <a href="../MASTER-LIST.md">Master list (1,540)</a></p>
+  </div>
+</footer>
+<script src="../geo.js"></script>
+<script src="../search.js"></script>
+<script>
+/* Tool logic: pure function for verification. inp = {fieldId: value}. */
+/*__CALC_START__*/
+function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
+function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
+function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
+function fmtDate(d){try{var loc='en-US'; if(typeof document!=='undefined'&&document.documentElement){loc=document.documentElement.getAttribute('data-locale')||'en-US';} var f=new Intl.DateTimeFormat(loc,{month:'2-digit',day:'2-digit',year:'numeric'}).formatToParts(d); var m=f.find(function(p){return p.type==='month';}).value, dd=f.find(function(p){return p.type==='day';}).value, y=f.find(function(p){return p.type==='year';}).value; if(loc.indexOf('en-US')===0) return m+'/'+dd+'/'+y; return dd+'/'+m+'/'+y;}catch(e){var mm=String(d.getMonth()+1).padStart(2,'0'), dd2=String(d.getDate()).padStart(2,'0'); return mm+'/'+dd2+'/'+d.getFullYear();}}
+function calcTool(inp){
+    var t = (inp.text || "").toLowerCase().trim();
+    if(!t) return null;
+    var ones = {zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19};
+    var tens = {twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90};
+    var parts = t.replace(/-/g, " ").split(/\s+/);
+    var total = 0, current = 0;
+    for(var i = 0; i < parts.length; i++){
+      var w = parts[i];
+      if(ones[w] !== undefined) current += ones[w];
+      else if(tens[w] !== undefined) current += tens[w];
+      else if(w === "hundred") current *= 100;
+      else if(w === "thousand"){ total += current * 1000; current = 0; }
+      else return null;
+    }
+    total += current;
+    return {value: total, main: String(total),
+      detail: '"' + t + '" = ' + total + '.',
+      note: 'Works for numbers from zero to 999,999.'};
+  }
+/*__CALC_END__*/
+function runTool(){
+  var inp = {};
+  document.querySelectorAll('[data-field]').forEach(function(el){
+    inp[el.id] = el.type === 'number' ? parseFloat(el.value) : el.value;
+  });
+  var out = calcTool(inp);
+  if(!out){ return; }
+  document.getElementById('result-main').textContent = out.main || '';
+  document.getElementById('result-detail').textContent = out.detail || '';
+  document.getElementById('result').classList.add('show');
+  var note = document.getElementById('result-note');
+  if(note && out.note) note.textContent = out.note;
+}
+</script>
+</body>
+</html>
