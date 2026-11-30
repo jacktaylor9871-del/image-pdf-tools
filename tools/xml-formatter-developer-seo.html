@@ -13,17 +13,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="fth-base" content="../">
-<title>XML Formatter — Developer Tools — Free Online XML Formatter | Free Tools Hub</title>
-<meta name="description" content="Format XML into clean, indented code — free, in your browser. Runs locally, nothing is uploaded. — Developer Tools.">
+<title>XML Formatter — Developer Tools — Free Online XML Formatter — Developer Tools | Free Tools Hub</title>
+<meta name="description" content="Format XML into clean, indented code — free, in your browser. Runs locally, nothing is uploaded.">
 <meta name="keywords" content="xml formatter, format xml online, xml beautifier">
 <link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/xml-formatter-developer-seo.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="XML Formatter — Developer Tools — Free Online XML Formatter | Free Tools Hub">
-<meta property="og:description" content="Format XML into clean, indented code — free, in your browser. Runs locally, nothing is uploaded. — Developer Tools.">
+<meta property="og:title" content="XML Formatter — Developer Tools — Free Online XML Formatter — Developer Tools | Free Tools Hub">
+<meta property="og:description" content="Format XML into clean, indented code — free, in your browser. Runs locally, nothing is uploaded.">
 <meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/xml-formatter-developer-seo.html">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="XML Formatter — Developer Tools — Free Online XML Formatter | Free Tools Hub">
-<meta name="twitter:description" content="Format XML into clean, indented code — free, in your browser. Runs locally, nothing is uploaded. — Developer Tools.">
+<meta name="twitter:title" content="XML Formatter — Developer Tools — Free Online XML Formatter — Developer Tools | Free Tools Hub">
+<meta name="twitter:description" content="Format XML into clean, indented code — free, in your browser. Runs locally, nothing is uploaded.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,7 +32,7 @@
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Any",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "description": "Format XML into clean, indented code — free, in your browser. Runs locally, nothing is uploaded. — Developer Tools."
+  "description": "Format XML into clean, indented code — free, in your browser. Runs locally, nothing is uploaded."
 }
 </script>
 <script type="application/ld+json">
@@ -61,8 +61,8 @@
   <div class="wrap">
     <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Developer/SEO</a> &gt; XML Formatter — Developer Tools</p>
     <h1>XML Formatter — Developer Tools</h1>
-    <p class="lede">Format XML into clean, indented code — free, in your browser. Runs locally, nothing is uploaded. — Developer Tools.</p>
-    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+    <p class="lede">Format XML into clean, indented code — free, in your browser. Runs locally, nothing is uploaded.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. Amounts are shown in your selected currency.</p>
 
     <section class="card" aria-label="XML Formatter — Developer Tools calculator">
       <h2>Calculate</h2>
@@ -88,7 +88,7 @@
 
     <section class="card">
       <h2>Related tools</h2>
-      <div class="related"><a href="../tools/json-formatter-developer-seo.html">JSON Formatter</a> <a href="../tools/html-beautifier.html">HTML Beautifier</a> <a href="../tools/xml-to-json-converter.html">XML to JSON Converter</a></div>
+      <div class="related"><a href="../tools/json-formatter-developer-seo.html">JSON Formatter — Developer Tools</a> <a href="../tools/html-beautifier.html">HTML Beautifier</a> <a href="../tools/xml-to-json-converter.html">XML to JSON Converter</a></div>
     </section>
   </div>
 </main>
@@ -103,7 +103,7 @@
 <script>
 /* Tool logic: pure function for verification. inp = {fieldId: value}. */
 /*__CALC_START__*/
-function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtMoney(n){try{if(typeof window!=='undefined'&&window.FreeToolsGeo&&window.FreeToolsGeo.formatMoney){return window.FreeToolsGeo.formatMoney(n);}}catch(e){}return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
 function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
 function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}

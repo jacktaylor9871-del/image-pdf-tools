@@ -13,17 +13,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="fth-base" content="../">
-<title>VAT Calculator — Finance Tools — Free Online VAT Calculator | Free Tools Hub</title>
-<meta name="description" content="Work out the VAT on a price and the total including VAT. — Finance Tools.">
+<title>VAT Calculator — Finance Tools — Free Online VAT Calculator — Finance Tools | Free Tools Hub</title>
+<meta name="description" content="Work out the VAT on a price and the total including VAT.">
 <meta name="keywords" content="vat calculator, calculate vat, vat on price calculator">
 <link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/vat-calculator.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="VAT Calculator — Finance Tools — Free Online VAT Calculator | Free Tools Hub">
-<meta property="og:description" content="Work out the VAT on a price and the total including VAT. — Finance Tools.">
+<meta property="og:title" content="VAT Calculator — Finance Tools — Free Online VAT Calculator — Finance Tools | Free Tools Hub">
+<meta property="og:description" content="Work out the VAT on a price and the total including VAT.">
 <meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/vat-calculator.html">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="VAT Calculator — Finance Tools — Free Online VAT Calculator | Free Tools Hub">
-<meta name="twitter:description" content="Work out the VAT on a price and the total including VAT. — Finance Tools.">
+<meta name="twitter:title" content="VAT Calculator — Finance Tools — Free Online VAT Calculator — Finance Tools | Free Tools Hub">
+<meta name="twitter:description" content="Work out the VAT on a price and the total including VAT.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,7 +32,7 @@
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Any",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "description": "Work out the VAT on a price and the total including VAT. — Finance Tools."
+  "description": "Work out the VAT on a price and the total including VAT."
 }
 </script>
 <script type="application/ld+json">
@@ -61,12 +61,12 @@
   <div class="wrap">
     <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Finance</a> &gt; VAT Calculator — Finance Tools</p>
     <h1>VAT Calculator — Finance Tools</h1>
-    <p class="lede">Work out the VAT on a price and the total including VAT. — Finance Tools.</p>
-    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+    <p class="lede">Work out the VAT on a price and the total including VAT.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. Amounts are shown in your selected currency.</p>
 
     <section class="card" aria-label="VAT Calculator — Finance Tools calculator">
       <h2>Calculate</h2>
-      <div class="grid2"><div><label for="price">Price before VAT ($)</label><input id="price" data-field type="number" value="100" step="1"></div><div><label for="rate">VAT rate (%)</label><input id="rate" data-field type="number" value="20" step="1"></div></div>
+      <div class="grid2"><div><label for="price">Price before VAT (<span class="cur-sym">$</span>)</label><input id="price" data-field type="number" value="100" step="1"></div><div><label for="rate">VAT rate (%)</label><input id="rate" data-field type="number" value="20" step="1"></div></div>
       <button class="btn" type="button" onclick="runTool()">Calculate</button>
       <div class="result" id="result" role="status">
         <div class="big" id="result-main"></div>
@@ -88,7 +88,7 @@
 
     <section class="card">
       <h2>Related tools</h2>
-      <div class="related"><a href="../tools/gst-calculator.html">GST Calculator</a> <a href="../tools/sales-tax-calculator.html">Sales Tax Calculator</a> <a href="../tools/income-tax-calculator.html">Income Tax Calculator</a></div>
+      <div class="related"><a href="../tools/gst-calculator.html">GST Calculator</a> <a href="../tools/sales-tax-calculator.html">Sales Tax Calculator — Finance Tools</a> <a href="../tools/income-tax-calculator.html">Income Tax Calculator</a></div>
     </section>
   </div>
 </main>
@@ -103,7 +103,7 @@
 <script>
 /* Tool logic: pure function for verification. inp = {fieldId: value}. */
 /*__CALC_START__*/
-function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtMoney(n){try{if(typeof window!=='undefined'&&window.FreeToolsGeo&&window.FreeToolsGeo.formatMoney){return window.FreeToolsGeo.formatMoney(n);}}catch(e){}return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
 function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
 function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}

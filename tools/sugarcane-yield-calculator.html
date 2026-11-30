@@ -62,7 +62,7 @@
     <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Agriculture</a> &gt; Sugarcane Yield Calculator</p>
     <h1>Sugarcane Yield Calculator</h1>
     <p class="lede">Estimate your sugarcane harvest from field area and yield per hectare — free, in your browser.</p>
-    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. Amounts are shown in your selected currency.</p>
 
     <section class="card" aria-label="Sugarcane Yield Calculator calculator">
       <h2>Calculate</h2>
@@ -88,7 +88,7 @@
 
     <section class="card">
       <h2>Related tools</h2>
-      <div class="related"><a href="../tools/crop-yield-estimator.html">Crop Yield Estimator</a> <a href="../tools/farm-income-calculator.html">Farm Income Calculator</a> <a href="../tools/water-requirement-calculator-agriculture.html">Water Requirement Calculator</a></div>
+      <div class="related"><a href="../tools/crop-yield-estimator.html">Crop Yield Estimator</a> <a href="../tools/farm-income-calculator.html">Farm Income Calculator</a> <a href="../tools/water-requirement-calculator-agriculture.html">Water Requirement Calculator — Agriculture Tools</a></div>
     </section>
   </div>
 </main>
@@ -103,7 +103,7 @@
 <script>
 /* Tool logic: pure function for verification. inp = {fieldId: value}. */
 /*__CALC_START__*/
-function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtMoney(n){try{if(typeof window!=='undefined'&&window.FreeToolsGeo&&window.FreeToolsGeo.formatMoney){return window.FreeToolsGeo.formatMoney(n);}}catch(e){}return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
 function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
 function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
