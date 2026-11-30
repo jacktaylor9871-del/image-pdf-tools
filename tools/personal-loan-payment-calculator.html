@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="1plmQOYTd2_A3vv_8wCdJy8VOgf5n9KKLGQjeG1G_TY">
+<!-- Google tag (gtag.js) — GA4, preserved from ImagePDF Tools. Never remove. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JZN7KZRTVC');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="fth-base" content="../">
+<title>Personal Loan Payment Calculator — Free Online Personal Loan Payment Calculator | Free Tools Hub</title>
+<meta name="description" content="Work out the monthly payment on a personal loan.">
+<meta name="keywords" content="personal loan payment calculator, monthly personal loan payment, calculate personal loan payment">
+<link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/personal-loan-payment-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Personal Loan Payment Calculator — Free Online Personal Loan Payment Calculator | Free Tools Hub">
+<meta property="og:description" content="Work out the monthly payment on a personal loan.">
+<meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/personal-loan-payment-calculator.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Personal Loan Payment Calculator — Free Online Personal Loan Payment Calculator | Free Tools Hub">
+<meta name="twitter:description" content="Work out the monthly payment on a personal loan.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Personal Loan Payment Calculator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Work out the monthly payment on a personal loan."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{"@type": "Question", "name": "Does this include taxes and insurance?", "acceptedAnswer": {"@type": "Answer", "text": "No — this is the loan payment only."}}, {"@type": "Question", "name": "What if the rate is 0%?", "acceptedAnswer": {"@type": "Answer", "text": "Then the payment is just the loan amount divided by the number of months."}}]
+}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="../index.html">Free <span>Tools Hub</span></a>
+    <div class="search-wrap">
+      <div class="searchbox"><span aria-hidden="true">🔍</span>
+        <input id="tool-search" type="text" placeholder="Search 1,540+ free tools… e.g. mortgage, BMI, age" autocomplete="off" aria-label="Search tools">
+      </div>
+      <ul class="suggestions" id="search-suggestions"></ul>
+    </div>
+    <div id="geo-switcher"></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Finance</a> &gt; Personal Loan Payment Calculator</p>
+    <h1>Personal Loan Payment Calculator</h1>
+    <p class="lede">Work out the monthly payment on a personal loan.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+
+    <section class="card" aria-label="Personal Loan Payment Calculator calculator">
+      <h2>Calculate</h2>
+      <div class="grid2"><div><label for="amount">Loan amount ($)</label><input id="amount" data-field type="number" value="10000" step="500"></div><div><label for="rate">Interest rate (%)</label><input id="rate" data-field type="number" value="8" step="0.5"></div></div>
+<div><label for="years">Loan term (years)</label><input id="years" data-field type="number" value="3" step="1"></div>
+      <button class="btn" type="button" onclick="runTool()">Calculate</button>
+      <div class="result" id="result" role="status">
+        <div class="big" id="result-main"></div>
+        <div class="detail" id="result-detail"></div>
+      </div>
+      <p class="note" id="result-note"></p>
+    </section>
+
+    <section class="card">
+      <h2>How to use</h2>
+      <p>Enter the loan amount, interest rate and term, then press Calculate.</p>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>Does this include taxes and insurance?</summary><p>No — this is the loan payment only.</p></details>
+<details><summary>What if the rate is 0%?</summary><p>Then the payment is just the loan amount divided by the number of months.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>Related tools</h2>
+      <div class="related"><a href="../tools/personal-loan-calculator.html">Personal Loan Calculator</a> <a href="../tools/loan-calculator.html">Loan Calculator</a> <a href="../tools/mortgage-calculator.html">Mortgage Calculator</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Free Tools Hub</strong> — 1,540+ free online tools. No sign-up, no login. Tools run in your browser.</p>
+    <p><a href="../index.html">All tools</a> · <a href="../index.html#categories">Categories</a> · <a href="../MASTER-LIST.md">Master list (1,540)</a></p>
+  </div>
+</footer>
+<script src="../geo.js"></script>
+<script src="../search.js"></script>
+<script>
+/* Tool logic: pure function for verification. inp = {fieldId: value}. */
+/*__CALC_START__*/
+function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
+function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
+function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
+function fmtDate(d){try{var loc='en-US'; if(typeof document!=='undefined'&&document.documentElement){loc=document.documentElement.getAttribute('data-locale')||'en-US';} var f=new Intl.DateTimeFormat(loc,{month:'2-digit',day:'2-digit',year:'numeric'}).formatToParts(d); var m=f.find(function(p){return p.type==='month';}).value, dd=f.find(function(p){return p.type==='day';}).value, y=f.find(function(p){return p.type==='year';}).value; if(loc.indexOf('en-US')===0) return m+'/'+dd+'/'+y; return dd+'/'+m+'/'+y;}catch(e){var mm=String(d.getMonth()+1).padStart(2,'0'), dd2=String(d.getDate()).padStart(2,'0'); return mm+'/'+dd2+'/'+d.getFullYear();}}
+function calcTool(inp){
+        var P = inp.amount, annual = inp.rate, years = inp.years;
+        if(!(P > 0) || !(annual >= 0) || !(years > 0)) return null;
+        var r = annual / 100 / 12, n = years * 12;
+        var pmt = r === 0 ? P / n : P * r / (1 - Math.pow(1 + r, -n));
+        return {value: pmt, main: "Monthly payment: " + fmtMoney(pmt),
+          detail: "On a loan of " + fmtMoney(P) + " at " + annual + "% for " + years + " years, the monthly payment is " + fmtMoney(pmt) + ". Total paid: " + fmtMoney(pmt * n) + ".",
+          note: 'Estimate only — fees, taxes and insurance are not included.'};
+      }
+/*__CALC_END__*/
+function runTool(){
+  var inp = {};
+  document.querySelectorAll('[data-field]').forEach(function(el){
+    inp[el.id] = el.type === 'number' ? parseFloat(el.value) : el.value;
+  });
+  var out = calcTool(inp);
+  if(!out){ return; }
+  document.getElementById('result-main').textContent = out.main || '';
+  document.getElementById('result-detail').textContent = out.detail || '';
+  document.getElementById('result').classList.add('show');
+  var note = document.getElementById('result-note');
+  if(note && out.note) note.textContent = out.note;
+}
+</script>
+</body>
+</html>

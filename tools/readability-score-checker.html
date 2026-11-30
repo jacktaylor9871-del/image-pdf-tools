@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="1plmQOYTd2_A3vv_8wCdJy8VOgf5n9KKLGQjeG1G_TY">
+<!-- Google tag (gtag.js) — GA4, preserved from ImagePDF Tools. Never remove. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JZN7KZRTVC');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="fth-base" content="../">
+<title>Readability Score Checker — Free Online Readability Score Checker | Free Tools Hub</title>
+<meta name="description" content="Check how easy your text is to read — Flesch Reading Ease score — free, in your browser. Runs locally, nothing is uploaded.">
+<meta name="keywords" content="readability score checker, flesch reading ease, text readability checker">
+<link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/readability-score-checker.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Readability Score Checker — Free Online Readability Score Checker | Free Tools Hub">
+<meta property="og:description" content="Check how easy your text is to read — Flesch Reading Ease score — free, in your browser. Runs locally, nothing is uploaded.">
+<meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/readability-score-checker.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Readability Score Checker — Free Online Readability Score Checker | Free Tools Hub">
+<meta name="twitter:description" content="Check how easy your text is to read — Flesch Reading Ease score — free, in your browser. Runs locally, nothing is uploaded.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Readability Score Checker",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Check how easy your text is to read — Flesch Reading Ease score — free, in your browser. Runs locally, nothing is uploaded."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{"@type": "Question", "name": "What is a good readability score?", "acceptedAnswer": {"@type": "Answer", "text": "60 to 70 — plain English that most adults read easily."}}, {"@type": "Question", "name": "How is it calculated?", "acceptedAnswer": {"@type": "Answer", "text": "From average sentence length and average syllables per word — the Flesch formula."}}]
+}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="../index.html">Free <span>Tools Hub</span></a>
+    <div class="search-wrap">
+      <div class="searchbox"><span aria-hidden="true">🔍</span>
+        <input id="tool-search" type="text" placeholder="Search 1,540+ free tools… e.g. mortgage, BMI, age" autocomplete="off" aria-label="Search tools">
+      </div>
+      <ul class="suggestions" id="search-suggestions"></ul>
+    </div>
+    <div id="geo-switcher"></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Developer/SEO</a> &gt; Readability Score Checker</p>
+    <h1>Readability Score Checker</h1>
+    <p class="lede">Check how easy your text is to read — Flesch Reading Ease score — free, in your browser. Runs locally, nothing is uploaded.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+
+    <section class="card" aria-label="Readability Score Checker calculator">
+      <h2>Calculate</h2>
+      <div><label for="text">Your text</label><textarea id="text" data-field>The quick brown fox jumps over the lazy dog. A journey of a thousand miles begins with one different step.</textarea></div>
+      <button class="btn" type="button" onclick="runTool()">Calculate</button>
+      <div class="result" id="result" role="status">
+        <div class="big" id="result-main"></div>
+        <div class="detail" id="result-detail"></div>
+      </div>
+      <p class="note" id="result-note"></p>
+    </section>
+
+    <section class="card">
+      <h2>How to use</h2>
+      <p>Paste your text, then press Calculate to get its Flesch Reading Ease score.</p>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>What is a good readability score?</summary><p>60 to 70 — plain English that most adults read easily.</p></details>
+<details><summary>How is it calculated?</summary><p>From average sentence length and average syllables per word — the Flesch formula.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>Related tools</h2>
+      <div class="related"><a href="../tools/flesch-kincaid-calculator.html">Flesch-Kincaid Calculator</a> <a href="../tools/gunning-fog-calculator.html">Gunning Fog Calculator</a> <a href="../tools/word-count-checker.html">Word Count Checker</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Free Tools Hub</strong> — 1,540+ free online tools. No sign-up, no login. Tools run in your browser.</p>
+    <p><a href="../index.html">All tools</a> · <a href="../index.html#categories">Categories</a> · <a href="../MASTER-LIST.md">Master list (1,540)</a></p>
+  </div>
+</footer>
+<script src="../geo.js"></script>
+<script src="../search.js"></script>
+<script>
+/* Tool logic: pure function for verification. inp = {fieldId: value}. */
+/*__CALC_START__*/
+function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
+function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
+function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
+function fmtDate(d){try{var loc='en-US'; if(typeof document!=='undefined'&&document.documentElement){loc=document.documentElement.getAttribute('data-locale')||'en-US';} var f=new Intl.DateTimeFormat(loc,{month:'2-digit',day:'2-digit',year:'numeric'}).formatToParts(d); var m=f.find(function(p){return p.type==='month';}).value, dd=f.find(function(p){return p.type==='day';}).value, y=f.find(function(p){return p.type==='year';}).value; if(loc.indexOf('en-US')===0) return m+'/'+dd+'/'+y; return dd+'/'+m+'/'+y;}catch(e){var mm=String(d.getMonth()+1).padStart(2,'0'), dd2=String(d.getDate()).padStart(2,'0'); return mm+'/'+dd2+'/'+d.getFullYear();}}
+
+function countWords(text){
+  var w = String(text || "").split(/\s+/).filter(function(x){ return x; });
+  return w.length;
+}
+function countSentences(text){
+  var s = String(text || "").replace(/^\s+|\s+$/g, "");
+  if(!s) return 0;
+  var parts = s.split(/[.!?]+/).filter(function(x){ return x.replace(/^\s+|\s+$/g, ""); });
+  return Math.max(1, parts.length);
+}
+function countSyllablesInWord(word){
+  var w = String(word || "").toLowerCase().replace(/[^a-z]/g, "");
+  if(!w) return 0;
+  if(w.length <= 3) return 1;
+  var v = w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/, "");
+  v = v.replace(/^y/, "");
+  var groups = v.match(/[aeiouy]{1,2}/g);
+  var n = groups ? groups.length : 0;
+  return Math.max(1, n);
+}
+function readStats(text){
+  var t = String(text || "");
+  var words = t.split(/\s+/).filter(function(x){ return x; });
+  var wordCount = words.length;
+  var sentences = countSentences(t);
+  var syllables = 0, letters = 0, complex = 0;
+  for(var i = 0; i < words.length; i++){
+    var w = words[i];
+    letters += w.replace(/[^A-Za-z]/g, "").length;
+    var syl = countSyllablesInWord(w);
+    syllables += syl;
+    if(syl >= 3) complex++;
+  }
+  return {words: wordCount, sentences: sentences, syllables: syllables, letters: letters, complex: complex};
+}
+function calcTool(inp){
+    var st = readStats(inp.text);
+    if(!st.words || !st.sentences) return null;
+    var asl = st.words / st.sentences;
+    var asw = st.syllables / st.words;
+    var fre = 206.835 - 1.015 * asl - 84.6 * asw;
+    fre = Math.round(fre * 100) / 100;
+    var grade = fre >= 90 ? "Very easy — 5th grade" : fre >= 80 ? "Easy — 6th grade" : fre >= 70 ? "Fairly easy — 7th grade" : fre >= 60 ? "Plain English — 8th-9th grade" : fre >= 50 ? "Fairly difficult — 10th-12th grade" : fre >= 30 ? "Difficult — college" : "Very difficult — college graduate";
+    return {value: fre, main: "Flesch Reading Ease: " + fre.toFixed(2) + " — " + grade,
+      detail: st.words + " words, " + st.sentences + " sentences, " + st.syllables + " syllables. Average sentence " + asl.toFixed(1) + " words, average " + asw.toFixed(2) + " syllables per word.",
+      note: 'Syllable counting is approximate. Scores above 60 are plain English; aim for 60-70 for a general audience.'};
+  }
+/*__CALC_END__*/
+function runTool(){
+  var inp = {};
+  document.querySelectorAll('[data-field]').forEach(function(el){
+    inp[el.id] = el.type === 'number' ? parseFloat(el.value) : el.value;
+  });
+  var out = calcTool(inp);
+  if(!out){ return; }
+  document.getElementById('result-main').textContent = out.main || '';
+  document.getElementById('result-detail').textContent = out.detail || '';
+  document.getElementById('result').classList.add('show');
+  var note = document.getElementById('result-note');
+  if(note && out.note) note.textContent = out.note;
+}
+</script>
+</body>
+</html>

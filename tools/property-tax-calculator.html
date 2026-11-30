@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="1plmQOYTd2_A3vv_8wCdJy8VOgf5n9KKLGQjeG1G_TY">
+<!-- Google tag (gtag.js) — GA4, preserved from ImagePDF Tools. Never remove. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JZN7KZRTVC');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="fth-base" content="../">
+<title>Property Tax Calculator — Finance Tools — Free Online Property Tax Calculator | Free Tools Hub</title>
+<meta name="description" content="Work out the yearly property tax on a home from its value and the tax rate. — Finance Tools.">
+<meta name="keywords" content="property tax calculator, calculate property tax, home property tax calculator">
+<link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/property-tax-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Property Tax Calculator — Finance Tools — Free Online Property Tax Calculator | Free Tools Hub">
+<meta property="og:description" content="Work out the yearly property tax on a home from its value and the tax rate. — Finance Tools.">
+<meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/property-tax-calculator.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Property Tax Calculator — Finance Tools — Free Online Property Tax Calculator | Free Tools Hub">
+<meta name="twitter:description" content="Work out the yearly property tax on a home from its value and the tax rate. — Finance Tools.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Property Tax Calculator — Finance Tools",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Work out the yearly property tax on a home from its value and the tax rate. — Finance Tools."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{"@type": "Question", "name": "Where do I find my property tax rate?", "acceptedAnswer": {"@type": "Answer", "text": "Your county tax office publishes it — the US average is about 1% of home value a year."}}, {"@type": "Question", "name": "Is property tax part of my mortgage payment?", "acceptedAnswer": {"@type": "Answer", "text": "Often yes — lenders usually collect it monthly with the mortgage and pay it for you."}}]
+}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="../index.html">Free <span>Tools Hub</span></a>
+    <div class="search-wrap">
+      <div class="searchbox"><span aria-hidden="true">🔍</span>
+        <input id="tool-search" type="text" placeholder="Search 1,540+ free tools… e.g. mortgage, BMI, age" autocomplete="off" aria-label="Search tools">
+      </div>
+      <ul class="suggestions" id="search-suggestions"></ul>
+    </div>
+    <div id="geo-switcher"></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Finance</a> &gt; Property Tax Calculator — Finance Tools</p>
+    <h1>Property Tax Calculator — Finance Tools</h1>
+    <p class="lede">Work out the yearly property tax on a home from its value and the tax rate. — Finance Tools.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. USD is always shown as fallback.</p>
+
+    <section class="card" aria-label="Property Tax Calculator — Finance Tools calculator">
+      <h2>Calculate</h2>
+      <div class="grid2"><div><label for="value">Home value ($)</label><input id="value" data-field type="number" value="300000" step="10000"></div><div><label for="rate">Property tax rate (%)</label><input id="rate" data-field type="number" value="1.25" step="0.05"></div></div>
+      <button class="btn" type="button" onclick="runTool()">Calculate</button>
+      <div class="result" id="result" role="status">
+        <div class="big" id="result-main"></div>
+        <div class="detail" id="result-detail"></div>
+      </div>
+      <p class="note" id="result-note"></p>
+    </section>
+
+    <section class="card">
+      <h2>How to use</h2>
+      <p>Enter the home value and the tax rate, then press Calculate.</p>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>Where do I find my property tax rate?</summary><p>Your county tax office publishes it — the US average is about 1% of home value a year.</p></details>
+<details><summary>Is property tax part of my mortgage payment?</summary><p>Often yes — lenders usually collect it monthly with the mortgage and pay it for you.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>Related tools</h2>
+      <div class="related"><a href="../tools/property-tax-estimator.html">Property Tax Estimator</a> <a href="../tools/mortgage-calculator.html">Mortgage Calculator</a> <a href="../tools/home-loan-payment-calculator.html">Home Loan Payment Calculator</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Free Tools Hub</strong> — 1,540+ free online tools. No sign-up, no login. Tools run in your browser.</p>
+    <p><a href="../index.html">All tools</a> · <a href="../index.html#categories">Categories</a> · <a href="../MASTER-LIST.md">Master list (1,540)</a></p>
+  </div>
+</footer>
+<script src="../geo.js"></script>
+<script src="../search.js"></script>
+<script>
+/* Tool logic: pure function for verification. inp = {fieldId: value}. */
+/*__CALC_START__*/
+function fmtMoney(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtNum(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:2});}
+function parseDate(s){if(!s) return null; var p=String(s).split('-'); if(p.length!==3) return null; var d=new Date(+p[0],+p[1]-1,+p[2]); return isNaN(d)?null:d;}
+function addDays(d,n){var x=new Date(d); x.setDate(x.getDate()+n); return x;}
+function fmtDate(d){try{var loc='en-US'; if(typeof document!=='undefined'&&document.documentElement){loc=document.documentElement.getAttribute('data-locale')||'en-US';} var f=new Intl.DateTimeFormat(loc,{month:'2-digit',day:'2-digit',year:'numeric'}).formatToParts(d); var m=f.find(function(p){return p.type==='month';}).value, dd=f.find(function(p){return p.type==='day';}).value, y=f.find(function(p){return p.type==='year';}).value; if(loc.indexOf('en-US')===0) return m+'/'+dd+'/'+y; return dd+'/'+m+'/'+y;}catch(e){var mm=String(d.getMonth()+1).padStart(2,'0'), dd2=String(d.getDate()).padStart(2,'0'); return mm+'/'+dd2+'/'+d.getFullYear();}}
+function calcTool(inp){
+    var val = inp.value, rate = inp.rate;
+    if(!(val >= 0) || !(rate >= 0)) return null;
+    var tax = val * rate / 100;
+    return {value: tax, main: "Yearly property tax: " + fmtMoney(tax) + " (" + fmtMoney(tax / 12) + " a month)",
+      detail: "On a home worth " + fmtMoney(val) + " at a " + rate + "% rate, the yearly property tax is " + fmtMoney(tax) + " — about " + fmtMoney(tax / 12) + " a month.",
+      note: 'Estimate only — the rate varies by county and state, and the assessed value may differ from the market value.'};
+  }
+/*__CALC_END__*/
+function runTool(){
+  var inp = {};
+  document.querySelectorAll('[data-field]').forEach(function(el){
+    inp[el.id] = el.type === 'number' ? parseFloat(el.value) : el.value;
+  });
+  var out = calcTool(inp);
+  if(!out){ return; }
+  document.getElementById('result-main').textContent = out.main || '';
+  document.getElementById('result-detail').textContent = out.detail || '';
+  document.getElementById('result').classList.add('show');
+  var note = document.getElementById('result-note');
+  if(note && out.note) note.textContent = out.note;
+}
+</script>
+</body>
+</html>
