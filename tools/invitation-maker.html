@@ -1,0 +1,1292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <meta name="description" content="Free invitation maker — design wedding, birthday, engagement, anniversary, baby shower and housewarming invitations from 36 templates and 12 colour themes. No sign-up, no payment." />
+    <title>Invitation Maker — Free Wedding, Birthday &amp; Party Invitations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+    <!-- html2canvas is loaded on demand by the Download button (see the script at
+         the end of the page) so a slow or blocked CDN can never stall the page. -->
+    <style>
+      :root{
+        --bg:#f6f2ee;
+        --surface:#ffffff;
+        --surface-2:#fbf8f4;
+        --ink:#26202a;
+        --muted:#71636b;
+        --line:#e4d9d2;
+        --accent:#7c2231;
+        --accent-hover:#671b28;
+        --accent-ink:#ffffff;
+        --gold:#a87f24;
+        --focus:#b3546a;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#171319;
+          --surface:#211b24;
+          --surface-2:#1c171f;
+          --ink:#f3ecec;
+          --muted:#b3a3ab;
+          --line:#3a303c;
+          --accent:#a83a4c;
+          --accent-hover:#bc465a;
+          --accent-ink:#ffffff;
+          --gold:#d3ab4e;
+          --focus:#e08a9a;
+        }
+      }
+      *{ box-sizing:border-box; }
+      html{ scroll-behavior:smooth; }
+      body{
+        margin:0;
+        background:var(--bg);
+        color:var(--ink);
+        font-family:"Jost", system-ui, sans-serif;
+        font-size:16px;
+        line-height:1.5;
+      }
+      button, select, input, textarea{ font-family:inherit; }
+      button{ cursor:pointer; }
+      :focus-visible{ outline:2px solid var(--focus); outline-offset:2px; }
+
+      .wrap{ max-width:1180px; margin:0 auto; padding:26px 16px 72px; }
+
+      .page-head{ max-width:720px; margin-bottom:26px; }
+      .page-head h1{
+        font-family:"Playfair Display", Georgia, serif;
+        font-weight:700;
+        font-size:clamp(30px, 5vw, 42px);
+        line-height:1.12;
+        margin:0 0 8px;
+      }
+      .page-head p{ margin:0; color:var(--muted); font-size:17px; }
+
+      .layout{
+        display:grid;
+        grid-template-columns:minmax(0,1fr) 452px;
+        gap:30px;
+        align-items:start;
+      }
+      @media (max-width:960px){
+        .layout{ grid-template-columns:1fr; }
+        .preview-col{ order:-1; }
+      }
+      .preview-col{ position:sticky; top:18px; }
+      @media (max-width:960px){ .preview-col{ position:static; } }
+      .preview-cap{
+        display:flex; align-items:center; justify-content:space-between; gap:10px;
+        margin:0 2px 10px;
+        font-size:14px; color:var(--muted);
+      }
+      .preview-cap strong{ color:var(--ink); font-weight:600; }
+      .preview-cap .pc-dot{ color:var(--gold); padding:0 2px; }
+      @keyframes cardPulse{
+        0%{ box-shadow:0 0 0 0 color-mix(in srgb, var(--gold) 55%, transparent), 0 26px 55px rgba(35,8,16,.30); }
+        100%{ box-shadow:0 0 0 16px transparent, 0 26px 55px rgba(35,8,16,.30); }
+      }
+      .card.pulse{ animation:cardPulse .7s ease-out 1; }
+      @media (prefers-reduced-motion: reduce){
+        .card.pulse{ animation:none; }
+      }
+
+      /* ---------- Form ---------- */
+      .panel{
+        background:var(--surface);
+        border:1px solid var(--line);
+        border-radius:16px;
+        padding:22px;
+        margin-bottom:18px;
+      }
+      .panel h2{
+        font-family:"Playfair Display", Georgia, serif;
+        font-size:19px;
+        font-weight:600;
+        margin:0 0 14px;
+      }
+      .field{ margin-bottom:14px; }
+      .field:last-child{ margin-bottom:0; }
+      label{
+        display:block;
+        font-size:13.5px;
+        font-weight:600;
+        letter-spacing:.02em;
+        margin-bottom:6px;
+      }
+      input[type="text"], input[type="tel"], input[type="date"], input[type="time"], textarea{
+        width:100%;
+        min-height:46px;
+        padding:10px 12px;
+        border:1px solid var(--line);
+        border-radius:10px;
+        background:var(--surface-2);
+        color:var(--ink);
+        font-size:16px;
+      }
+      textarea{ min-height:74px; resize:vertical; }
+      input:focus, textarea:focus{ border-color:var(--focus); outline:none; box-shadow:0 0 0 3px color-mix(in srgb, var(--focus) 22%, transparent); }
+      .grid-2{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+      @media (max-width:520px){ .grid-2{ grid-template-columns:1fr; } }
+      .hint{ font-size:13px; color:var(--muted); margin-top:5px; }
+
+      .seg{
+        display:grid;
+        grid-template-columns:repeat(3, 1fr);
+        gap:8px;
+      }
+      @media (max-width:520px){ .seg{ grid-template-columns:repeat(2, 1fr); } }
+      .design-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+      @media (max-width:520px){ .design-grid{ grid-template-columns:repeat(2,1fr); } }
+      .design-card{
+        border:1.5px solid var(--line); border-radius:12px; background:var(--surface-2);
+        padding:12px 10px; text-align:center; color:var(--ink);
+      }
+      .design-card[aria-pressed="true"]{ border-color:var(--gold); background:color-mix(in srgb, var(--gold) 10%, var(--surface)); box-shadow:0 0 0 3px color-mix(in srgb, var(--gold) 22%, transparent); }
+      .design-card strong{ display:block; font-size:14.5px; margin-top:8px; }
+      .design-card span{ display:block; font-size:12.5px; color:var(--muted); margin-top:2px; line-height:1.35; }
+      .design-thumb{ height:52px; border-radius:8px; display:flex; align-items:center; justify-content:center; font-family:"Playfair Display",serif; font-size:20px; color:var(--card-accent,#a87f24); background:var(--thumb-bg,#fdfaf1); border:1px solid var(--line); }
+      .seg button{
+        min-height:48px;
+        padding:8px 6px;
+        border:1px solid var(--line);
+        border-radius:12px;
+        background:var(--surface-2);
+        color:var(--ink);
+        font-size:15px;
+        font-weight:500;
+      }
+      .seg button[aria-pressed="true"]{
+        background:var(--accent);
+        border-color:var(--accent);
+        color:var(--accent-ink);
+        font-weight:600;
+      }
+
+      .swatches{ display:flex; flex-wrap:wrap; gap:12px; }
+      .swatch{
+        width:52px; height:52px;
+        border-radius:50%;
+        border:2px solid var(--line);
+        padding:0;
+        position:relative;
+        flex:0 0 auto;
+      }
+      .swatch::after{
+        content:"";
+        position:absolute;
+        inset:auto 6px 6px auto;
+        width:14px; height:14px;
+        border-radius:50%;
+        background:var(--sw-accent);
+        border:1.5px solid rgba(255,255,255,.65);
+      }
+      .swatch[aria-pressed="true"]{ border-color:var(--gold); box-shadow:0 0 0 3px color-mix(in srgb, var(--gold) 35%, transparent); }
+      .swatch-name{ font-size:13.5px; color:var(--muted); margin-top:10px; min-height:20px; }
+
+      /* ---------- Invitation card ---------- */
+      .card{
+        --card-bg:#67182a;
+        --card-ink:#fdf3e3;
+        --card-soft:rgba(253,243,227,.78);
+        --card-accent:#d9b45c;
+        --card-on-accent:#2a1a05;
+        background:var(--card-bg);
+        color:var(--card-ink);
+        border-radius:12px;
+        padding:15px;
+        box-shadow:0 26px 55px rgba(35,8,16,.30);
+      }
+      .card[data-theme="maroon"], .guest[data-theme="maroon"]{ --card-bg:linear-gradient(165deg,#741c30,#521020); --card-ink:#fdf3e3; --card-soft:rgba(253,243,227,.78); --card-accent:#d9b45c; --card-on-accent:#2a1a05; }
+      .card[data-theme="ivory"], .guest[data-theme="ivory"]{ --card-bg:#fdfaf1; --card-ink:#3f2d20; --card-soft:#8a7360; --card-accent:#a87f24; --card-on-accent:#ffffff; }
+      .card[data-theme="emerald"], .guest[data-theme="emerald"]{ --card-bg:linear-gradient(165deg,#124736,#0a2d21); --card-ink:#f3ecd9; --card-soft:rgba(243,236,217,.75); --card-accent:#cfa14f; --card-on-accent:#241a04; }
+      .card[data-theme="midnight"], .guest[data-theme="midnight"]{ --card-bg:linear-gradient(165deg,#1e3453,#0f1e33); --card-ink:#eef2f7; --card-soft:rgba(238,242,247,.72); --card-accent:#ccd3dd; --card-on-accent:#131c28; }
+      .card[data-theme="blush"], .guest[data-theme="blush"]{ --card-bg:#fbe7ea; --card-ink:#5f2233; --card-soft:#a05a6b; --card-accent:#b0526b; --card-on-accent:#ffffff; }
+      .card[data-theme="peach"], .guest[data-theme="peach"]{ --card-bg:#fdeed3; --card-ink:#6b3410; --card-soft:#a06a3c; --card-accent:#c05f1e; --card-on-accent:#ffffff; }
+      .card[data-theme="lavender"], .guest[data-theme="lavender"]{ --card-bg:linear-gradient(165deg,#4b3a6b,#32254d); --card-ink:#f1ebfa; --card-soft:rgba(241,235,250,.75); --card-accent:#c9a86a; --card-on-accent:#241a05; }
+      .card[data-theme="sage"], .guest[data-theme="sage"]{ --card-bg:#eef2e4; --card-ink:#33402a; --card-soft:#6f7f5e; --card-accent:#7a8c4f; --card-on-accent:#ffffff; }
+      .card[data-theme="terracotta"], .guest[data-theme="terracotta"]{ --card-bg:linear-gradient(165deg,#9c4a2f,#74331e); --card-ink:#fdf0e6; --card-soft:rgba(253,240,230,.78); --card-accent:#e8c07a; --card-on-accent:#2a1805; }
+      .card[data-theme="charcoal"], .guest[data-theme="charcoal"]{ --card-bg:linear-gradient(165deg,#2b2b30,#17171a); --card-ink:#f4f1ea; --card-soft:rgba(244,241,234,.7); --card-accent:#d4af5e; --card-on-accent:#1d1805; }
+      .card[data-theme="sky"], .guest[data-theme="sky"]{ --card-bg:#e3f0f7; --card-ink:#1f4356; --card-soft:#5f8296; --card-accent:#2f7ea6; --card-on-accent:#ffffff; }
+      .card[data-theme="rosegold"], .guest[data-theme="rosegold"]{ --card-bg:linear-gradient(165deg,#fdf0ec,#f9ddd3); --card-ink:#6e3325; --card-soft:#a5715f; --card-accent:#b76e5a; --card-on-accent:#ffffff; }
+
+      /* Design variants — 3 layouts per occasion */
+      .card[data-design="botanical"] .card-frame{ border-style:double; border-width:4px; border-radius:18px; outline:none; padding-top:28px; }
+      .card[data-design="botanical"] .card-script{ font-size:34px; }
+      .card[data-design="botanical"] .card-divider i{ border-radius:50%; transform:none; width:7px; height:7px; }
+      .card[data-design="minimal"]{ padding:8px; }
+      .card[data-design="minimal"] .card-frame{ border:none; outline:none; padding:38px 28px 32px; text-align:left; }
+      .card[data-design="minimal"] .card-motif{ display:none; }
+      .card[data-design="minimal"] .card-script{ font-family:"Jost",sans-serif; font-size:13px; letter-spacing:.32em; text-transform:uppercase; font-weight:600; }
+      .card[data-design="minimal"] .card-eyebrow{ text-align:left; text-indent:0; }
+      .card[data-design="minimal"] .card-names{ font-size:clamp(32px,8vw,42px); }
+      .card[data-design="minimal"] .card-divider{ margin-left:0; margin-right:auto; }
+      .card[data-design="minimal"] .card-message{ margin-left:0; margin-right:auto; }
+      .card[data-design="minimal"] .card-badge{ border-radius:4px; }
+
+      .card[data-design="arch"]{ padding:10px; }
+      .card[data-design="arch"] .card-frame{
+        border-radius:230px 230px 8px 8px;
+        outline-offset:4px;
+        padding:62px 26px 30px;
+      }
+      .card[data-design="arch"] .card-script{ font-size:36px; }
+      .card[data-design="arch"] .card-names{ font-style:italic; }
+      .card[data-design="arch"] .card-divider{ max-width:190px; }
+
+      .card[data-design="confetti"] .card-frame{
+        border:3px dotted var(--card-accent);
+        outline:none;
+        border-radius:24px;
+        padding-top:30px;
+      }
+      .card[data-design="confetti"] .card-script{ font-size:38px; }
+      .card[data-design="confetti"] .card-eyebrow{ letter-spacing:.24em; text-indent:.24em; }
+      .card[data-design="confetti"] .card-names{ font-weight:700; }
+      .card[data-design="confetti"] .card-badge{ background:var(--card-accent); color:var(--card-on-accent); }
+      .card[data-design="confetti"] .card-divider i{ border-radius:50%; transform:none; }
+      .card[data-design="confetti"] .card-motif svg{ width:58px; height:58px; }
+
+      .card[data-design="vintage"] .card-frame{
+        border-width:1px;
+        outline-offset:9px;
+        position:relative;
+        padding-top:42px;
+      }
+      .card[data-design="vintage"] .card-frame::before,
+      .card[data-design="vintage"] .card-frame::after{
+        content:"✦";
+        position:absolute; top:12px;
+        color:var(--card-accent);
+        font-size:14px; line-height:1;
+      }
+      .card[data-design="vintage"] .card-frame::before{ left:13px; }
+      .card[data-design="vintage"] .card-frame::after{ right:13px; }
+      .card[data-design="vintage"] .card-script{
+        font-family:"Playfair Display", Georgia, serif;
+        font-style:italic;
+        font-size:23px;
+      }
+      .card[data-design="vintage"] .card-eyebrow{ letter-spacing:.5em; text-indent:.5em; }
+      .card[data-design="vintage"] .card-names{
+        text-transform:uppercase;
+        letter-spacing:.03em;
+        font-size:clamp(25px, 6.4vw, 33px);
+      }
+      .card[data-design="vintage"] .card-divider{ max-width:290px; }
+      .card[data-design="vintage"] .card-badge{ border-radius:2px; letter-spacing:.22em; }
+
+      .card-frame{
+        border:1.5px solid var(--card-accent);
+        outline:1px solid var(--card-accent);
+        outline-offset:5px;
+        border-radius:4px;
+        padding:34px 24px 28px;
+        text-align:center;
+        margin:6px;
+      }
+      .card-motif{ color:var(--card-accent); line-height:0; margin-bottom:14px; }
+      .card-motif svg{ width:52px; height:52px; }
+      .card-script{
+        font-family:"Great Vibes", cursive;
+        font-size:30px;
+        color:var(--card-accent);
+        line-height:1;
+        margin:0 0 4px;
+      }
+      .card-eyebrow{
+        margin:0 0 14px;
+        font-size:12px;
+        font-weight:600;
+        letter-spacing:.38em;
+        text-transform:uppercase;
+        color:var(--card-soft);
+        text-indent:.38em;
+      }
+      .card-names{
+        font-family:"Playfair Display", Georgia, serif;
+        font-weight:600;
+        font-size:clamp(29px, 7.4vw, 38px);
+        line-height:1.22;
+        margin:0;
+      }
+      .card-names .amp{
+        font-family:"Great Vibes", cursive;
+        font-weight:400;
+        color:var(--card-accent);
+        font-size:1.15em;
+        padding:0 .08em;
+      }
+      .card-badge{
+        display:inline-block;
+        margin-top:14px;
+        padding:5px 16px;
+        border:1px solid var(--card-accent);
+        border-radius:999px;
+        font-size:13.5px;
+        font-weight:600;
+        letter-spacing:.14em;
+        text-transform:uppercase;
+        color:var(--card-accent);
+      }
+      .card-badge[hidden]{ display:none; }
+      .card-divider{
+        display:flex; align-items:center; gap:10px;
+        max-width:230px; margin:22px auto 18px;
+      }
+      .card-divider span{ flex:1; height:1px; background:var(--card-accent); opacity:.65; }
+      .card-divider i{
+        width:8px; height:8px; flex:0 0 auto;
+        background:var(--card-accent);
+        transform:rotate(45deg);
+      }
+      .card-date{
+        font-family:"Playfair Display", Georgia, serif;
+        font-size:19px; font-weight:600;
+        margin:0;
+      }
+      .card-time{ margin:3px 0 0; color:var(--card-soft); font-size:15.5px; letter-spacing:.06em; }
+      .card-venue{
+        margin:18px 0 0;
+        font-size:16.5px; font-weight:600;
+        letter-spacing:.12em; text-transform:uppercase;
+      }
+      .card-city{ margin:2px 0 0; color:var(--card-soft); font-size:15px; }
+      .card-extra{ margin:8px 0 0; font-size:14.5px; font-style:italic; color:var(--card-soft); }
+      .card-message{
+        margin:18px auto 0;
+        max-width:320px;
+        font-family:"Playfair Display", Georgia, serif;
+        font-style:italic;
+        font-size:15.5px;
+        color:var(--card-soft);
+      }
+      .card-foot{
+        margin:20px 0 0;
+        font-size:13px;
+        letter-spacing:.08em;
+        color:var(--card-soft);
+      }
+      .card-foot strong{ color:var(--card-ink); font-weight:600; }
+      .ph{ opacity:.55; font-style:italic; }
+
+      /* ---------- Share / actions ---------- */
+      .actions{ margin-top:18px; display:grid; gap:10px; }
+      .btn{
+        min-height:50px;
+        padding:12px 18px;
+        border-radius:12px;
+        border:1px solid var(--line);
+        background:var(--surface);
+        color:var(--ink);
+        font-size:16px;
+        font-weight:600;
+        display:flex; align-items:center; justify-content:center; gap:9px;
+        text-decoration:none;
+      }
+      .btn svg{ width:19px; height:19px; flex:0 0 auto; }
+      .btn-primary{ background:var(--accent); border-color:var(--accent); color:var(--accent-ink); }
+      .btn-primary:hover{ background:var(--accent-hover); }
+      .btn-gold{ background:var(--gold); border-color:var(--gold); color:#fff; }
+      .actions-note{ font-size:13.5px; color:var(--muted); text-align:center; margin:2px 0 0; }
+
+      /* ---------- Guest view ---------- */
+      .guest{
+        position:fixed; inset:0;
+        overflow-y:auto;
+        z-index:40;
+        padding:30px 16px 48px;
+        background:#521020;
+        color:var(--card-ink, #fdf3e3);
+      }
+      .guest[data-theme="maroon"]{ background:linear-gradient(165deg,#741c30,#430d1a); }
+      .guest[data-theme="ivory"]{ background:#f3ead8; }
+      .guest[data-theme="emerald"]{ background:linear-gradient(165deg,#124736,#07231a); }
+      .guest[data-theme="midnight"]{ background:linear-gradient(165deg,#1e3453,#0a1626); }
+      .guest[data-theme="blush"]{ background:#f6d3da; }
+      .guest[data-theme="peach"]{ background:#f7dfba; }
+      .guest[data-theme="lavender"]{ background:linear-gradient(165deg,#4b3a6b,#241836); }
+      .guest[data-theme="sage"]{ background:#dfe6cf; }
+      .guest[data-theme="terracotta"]{ background:linear-gradient(165deg,#9c4a2f,#5e2812); }
+      .guest[data-theme="charcoal"]{ background:linear-gradient(165deg,#2b2b30,#0e0e10); }
+      .guest[data-theme="sky"]{ background:#cfe4ef; }
+      .guest[data-theme="rosegold"]{ background:#f6d9cd; }
+      .guest-hero{ text-align:center; margin:6px 0 20px; }
+      .guest-hero .gh-script{ font-family:"Great Vibes",cursive; font-size:clamp(38px,9vw,52px); line-height:1.1; color:var(--card-accent); margin:0; }
+      .guest-hero .gh-sub{ margin:6px auto 0; max-width:340px; font-size:15.5px; color:var(--card-soft); }
+      .guest-hero .gh-rule{ width:64px; height:1px; background:var(--card-accent); margin:14px auto 0; opacity:.7; }
+      .guest-details{ display:grid; grid-template-columns:repeat(3,1fr); gap:9px; margin-top:20px; }
+      @media (max-width:480px){ .guest-details{ grid-template-columns:1fr; } }
+      .gd-box{ border:1px solid var(--card-accent); border-radius:12px; padding:12px 10px; text-align:center; background:color-mix(in srgb, var(--card-ink) 9%, transparent); }
+      .gd-box svg{ width:20px; height:20px; color:var(--card-accent); }
+      .gd-lab{ font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--card-soft); margin-top:6px; }
+      .gd-val{ font-size:14.5px; font-weight:600; color:var(--card-ink); margin-top:3px; line-height:1.35; }
+      .guest-note{ margin-top:20px; text-align:center; font-size:14px; color:var(--card-soft); font-style:italic; }
+      .guest-cta{ margin-top:22px; border:1px dashed var(--card-accent); border-radius:14px; padding:16px; text-align:center; }
+      .guest-cta p{ margin:0 0 10px; font-size:14.5px; color:var(--card-soft); }
+      .guest[hidden]{ display:none; }
+      .guest-inner{ max-width:452px; margin:0 auto; }
+      .guest .card{ box-shadow:0 30px 70px rgba(0,0,0,.35); }
+      .countdown{
+        display:grid; grid-template-columns:repeat(4,1fr); gap:9px;
+        margin-top:20px;
+      }
+      .cd-box{
+        border:1px solid var(--card-accent);
+        border-radius:12px;
+        padding:10px 4px 8px;
+        text-align:center;
+        color:var(--card-ink);
+        background:color-mix(in srgb, var(--card-ink) 9%, transparent);
+      }
+      .cd-num{ font-family:"Playfair Display", Georgia, serif; font-size:25px; font-weight:700; line-height:1; }
+      .cd-lab{ font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--card-soft); margin-top:5px; }
+      .cd-done{
+        margin-top:20px; text-align:center;
+        font-family:"Great Vibes", cursive;
+        font-size:32px; color:var(--card-accent);
+      }
+      .guest-actions{ display:grid; gap:10px; margin-top:20px; }
+      .gbtn{
+        min-height:52px;
+        border-radius:12px;
+        font-size:16px; font-weight:600;
+        display:flex; align-items:center; justify-content:center; gap:9px;
+        text-decoration:none;
+        border:1px solid var(--card-accent);
+        color:var(--card-accent);
+        background:transparent;
+        padding:12px 16px;
+      }
+      .gbtn svg{ width:19px; height:19px; }
+      .gbtn-solid{ background:var(--card-accent); color:var(--card-on-accent); }
+      .guest-top{
+        display:flex; justify-content:flex-start; margin-bottom:16px;
+      }
+      .guest-back{
+        min-height:44px;
+        padding:9px 16px;
+        border-radius:999px;
+        border:1px solid var(--card-accent);
+        background:transparent;
+        color:var(--card-accent);
+        font-size:15px; font-weight:600;
+      }
+
+      .toast{
+        position:fixed; left:50%; bottom:22px;
+        transform:translateX(-50%) translateY(20px);
+        background:#241d20; color:#fdf6ee;
+        padding:12px 20px; border-radius:999px;
+        font-size:15px; font-weight:500;
+        opacity:0; pointer-events:none;
+        transition:opacity .25s, transform .25s;
+        z-index:60; max-width:calc(100vw - 32px); text-align:center;
+        box-shadow:0 12px 30px rgba(0,0,0,.3);
+      }
+      .toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
+      @media (prefers-reduced-motion: reduce){
+        html{ scroll-behavior:auto; }
+        .toast{ transition:none; }
+      }
+    </style>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-JZN7KZRTVC');
+</script>
+</head>
+  <body>
+<a href="https://jacktaylor9871-del.github.io/image-pdf-tools/" style="display:inline-block;margin:14px 16px 0;padding:9px 16px;background:#2563eb;color:#fff;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px;">&#8592; All tools</a>
+    <div class="wrap" id="builder">
+      <header class="page-head">
+        <h1>Invitation Maker</h1>
+        <p>Design an invitation for a wedding, birthday, engagement, anniversary, baby shower or housewarming — pick from 36 templates and 12 colour themes, watch it change as you type, then send it to your guests as a picture or a ready-to-send message. 100% free — no sign-up, no payment.</p>
+      </header>
+
+      <div class="layout">
+        <div class="form-col">
+          <section class="panel" aria-labelledby="h-occasion">
+            <h2 id="h-occasion">Occasion</h2>
+            <div class="seg" role="group" aria-label="Choose the occasion">
+              <button type="button" data-type="wedding" aria-pressed="true">Wedding</button>
+              <button type="button" data-type="birthday" aria-pressed="false">Birthday</button>
+              <button type="button" data-type="engagement" aria-pressed="false">Engagement</button>
+              <button type="button" data-type="anniversary" aria-pressed="false">Anniversary</button>
+              <button type="button" data-type="babyshower" aria-pressed="false">Baby Shower</button>
+              <button type="button" data-type="housewarming" aria-pressed="false">Housewarming</button>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="h-design">
+            <h2 id="h-design">Card design — 6 styles for every occasion</h2>
+            <div class="design-grid" role="group" aria-label="Choose a card design">
+              <button type="button" class="design-card" data-design="royal" aria-pressed="true">
+                <span class="design-thumb" style="--thumb-bg:#521020; --card-accent:#d9b45c; color:#d9b45c">Aa</span>
+                <strong>Royal Frame</strong><span>Classic double border, formal &amp; grand</span>
+              </button>
+              <button type="button" class="design-card" data-design="botanical" aria-pressed="false">
+                <span class="design-thumb" style="--thumb-bg:#eef2e4; --card-accent:#7a8c4f; color:#7a8c4f">❦</span>
+                <strong>Botanical</strong><span>Soft double-line frame, fresh &amp; romantic</span>
+              </button>
+              <button type="button" class="design-card" data-design="minimal" aria-pressed="false">
+                <span class="design-thumb" style="--thumb-bg:#ffffff; --card-accent:#26202a; color:#26202a">Aa</span>
+                <strong>Minimal Modern</strong><span>Clean, left-aligned, no fuss</span>
+              </button>
+              <button type="button" class="design-card" data-design="arch" aria-pressed="false">
+                <span class="design-thumb" style="--thumb-bg:#fdfaf1; --card-accent:#a87f24; color:#a87f24; border-radius:26px 26px 6px 6px">Aa</span>
+                <strong>Arch Elegance</strong><span>Tall arched frame, soft &amp; graceful</span>
+              </button>
+              <button type="button" class="design-card" data-design="confetti" aria-pressed="false">
+                <span class="design-thumb" style="--thumb-bg:#fbe7ea; --card-accent:#b0526b; color:#b0526b; border-style:dotted; border-width:2px">✶</span>
+                <strong>Party Confetti</strong><span>Dotted frame, bright &amp; playful</span>
+              </button>
+              <button type="button" class="design-card" data-design="vintage" aria-pressed="false">
+                <span class="design-thumb" style="--thumb-bg:#f3ead8; --card-accent:#8a6d2f; color:#8a6d2f">❧</span>
+                <strong>Vintage Ornate</strong><span>Old-world corners, timeless charm</span>
+              </button>
+            </div>
+            <p class="hint" style="margin-top:10px">6 occasions × 6 designs = 36 templates — and every design combines with all 12 colour themes below, so there are 432 looks to choose from.</p>
+          </section>
+
+          <section class="panel" aria-labelledby="h-names">
+            <h2 id="h-names">Names &amp; details</h2>
+            <div class="field">
+              <label for="f-name1" id="lab-name1">Groom's full name</label>
+              <input type="text" id="f-name1" data-key="name1" autocomplete="off" />
+            </div>
+            <div class="field" id="row-name2">
+              <label for="f-name2" id="lab-name2">Bride's full name</label>
+              <input type="text" id="f-name2" data-key="name2" autocomplete="off" />
+            </div>
+            <div class="field" id="row-age" hidden>
+              <label for="f-age">Age they are turning</label>
+              <input type="text" id="f-age" data-key="age" inputmode="numeric" autocomplete="off" placeholder="e.g. 21" />
+            </div>
+            <div class="field" id="row-years" hidden>
+              <label for="f-years">Years together</label>
+              <input type="text" id="f-years" data-key="years" inputmode="numeric" autocomplete="off" placeholder="e.g. 25" />
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="h-when">
+            <h2 id="h-when">Date, time &amp; place</h2>
+            <div class="grid-2">
+              <div class="field">
+                <label for="f-date">Date</label>
+                <input type="date" id="f-date" data-key="date" />
+              </div>
+              <div class="field">
+                <label for="f-time">Time</label>
+                <input type="time" id="f-time" data-key="time" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-venue">Venue</label>
+              <input type="text" id="f-venue" data-key="venue" autocomplete="off" placeholder="e.g. The Grand Orchid Lawns" />
+            </div>
+            <div class="field">
+              <label for="f-city">City / address</label>
+              <input type="text" id="f-city" data-key="city" autocomplete="off" placeholder="e.g. Jaipur, Rajasthan" />
+            </div>
+            <div class="field">
+              <label for="f-extra">Extra line <span style="font-weight:400; color:var(--muted)">(optional)</span></label>
+              <input type="text" id="f-extra" data-key="extra" autocomplete="off" placeholder="e.g. Reception the next day, same venue" />
+              <p class="hint">Handy for a second function — sangeet, reception, dinner.</p>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="h-msg">
+            <h2 id="h-msg">Message &amp; RSVP</h2>
+            <div class="field">
+              <label for="f-message">A line for your guests</label>
+              <textarea id="f-message" data-key="message"></textarea>
+            </div>
+            <div class="field">
+              <label for="f-host">Hosted by</label>
+              <input type="text" id="f-host" data-key="host" autocomplete="off" placeholder="e.g. Sharma &amp; Verma Families" />
+            </div>
+            <div class="grid-2">
+              <div class="field">
+                <label for="f-rsvp">RSVP contact name</label>
+                <input type="text" id="f-rsvp" data-key="rsvp" autocomplete="off" />
+              </div>
+              <div class="field">
+                <label for="f-phone">RSVP phone</label>
+                <input type="tel" id="f-phone" data-key="phone" autocomplete="off" />
+              </div>
+            </div>
+          </section>
+
+          <section class="panel" aria-labelledby="h-theme">
+            <h2 id="h-theme">Theme</h2>
+            <div class="swatches" role="group" aria-label="Choose a colour theme">
+              <button type="button" class="swatch" data-theme="maroon" aria-pressed="true" aria-label="Royal Maroon theme" style="background:linear-gradient(150deg,#741c30,#521020); --sw-accent:#d9b45c"></button>
+              <button type="button" class="swatch" data-theme="ivory" aria-pressed="false" aria-label="Ivory and Gold theme" style="background:#fdfaf1; --sw-accent:#a87f24"></button>
+              <button type="button" class="swatch" data-theme="emerald" aria-pressed="false" aria-label="Emerald Garden theme" style="background:linear-gradient(150deg,#124736,#0a2d21); --sw-accent:#cfa14f"></button>
+              <button type="button" class="swatch" data-theme="midnight" aria-pressed="false" aria-label="Midnight Blue theme" style="background:linear-gradient(150deg,#1e3453,#0f1e33); --sw-accent:#ccd3dd"></button>
+              <button type="button" class="swatch" data-theme="blush" aria-pressed="false" aria-label="Blush Rose theme" style="background:#fbe7ea; --sw-accent:#b0526b"></button>
+              <button type="button" class="swatch" data-theme="peach" aria-pressed="false" aria-label="Peach Sunset theme" style="background:#fdeed3; --sw-accent:#c05f1e"></button>
+              <button type="button" class="swatch" data-theme="lavender" aria-pressed="false" aria-label="Lavender Dusk theme" style="background:linear-gradient(150deg,#4b3a6b,#32254d); --sw-accent:#c9a86a"></button>
+              <button type="button" class="swatch" data-theme="sage" aria-pressed="false" aria-label="Sage Garden theme" style="background:#eef2e4; --sw-accent:#7a8c4f"></button>
+              <button type="button" class="swatch" data-theme="terracotta" aria-pressed="false" aria-label="Terracotta theme" style="background:linear-gradient(150deg,#9c4a2f,#74331e); --sw-accent:#e8c07a"></button>
+              <button type="button" class="swatch" data-theme="charcoal" aria-pressed="false" aria-label="Charcoal and Gold theme" style="background:linear-gradient(150deg,#2b2b30,#17171a); --sw-accent:#d4af5e"></button>
+              <button type="button" class="swatch" data-theme="sky" aria-pressed="false" aria-label="Sky Blue theme" style="background:#e3f0f7; --sw-accent:#2f7ea6"></button>
+              <button type="button" class="swatch" data-theme="rosegold" aria-pressed="false" aria-label="Rose Gold theme" style="background:linear-gradient(150deg,#fdf0ec,#f9ddd3); --sw-accent:#b76e5a"></button>
+            </div>
+            <p class="swatch-name" id="swatchName">Royal Maroon</p>
+          </section>
+        </div>
+
+        <div class="preview-col">
+          <p class="preview-cap" id="previewCap" role="status">Your card:<span><strong id="capDesign">Royal Frame</strong><span class="pc-dot">·</span><strong id="capTheme">Royal Maroon</strong></span></p>
+          <div class="card" id="cardMain" data-theme="maroon" data-design="royal">
+            <div class="card-frame">
+              <div class="card-motif" data-role="motif"></div>
+              <p class="card-script" data-role="script">You are invited</p>
+              <p class="card-eyebrow" data-role="eyebrow"></p>
+              <h2 class="card-names" data-role="names"></h2>
+              <span class="card-badge" data-role="badge" hidden></span>
+              <div class="card-divider"><span></span><i></i><span></span></div>
+              <p class="card-date" data-role="date"></p>
+              <p class="card-time" data-role="time"></p>
+              <p class="card-venue" data-role="venue"></p>
+              <p class="card-city" data-role="city"></p>
+              <p class="card-extra" data-role="extra"></p>
+              <p class="card-message" data-role="message"></p>
+              <p class="card-foot" data-role="foot"></p>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="button" class="btn btn-primary" id="btnGuest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+              See the guest page
+            </button>
+            <button type="button" class="btn btn-gold" id="btnDownload">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/></svg>
+              Download invitation image
+            </button>
+            <button type="button" class="btn" id="btnCopy">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy message for WhatsApp
+            </button>
+            <p class="actions-note">The image and the message carry every detail — forward either one to your guests.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Guest view: what a guest sees when they open the invitation -->
+    <section class="guest" id="guestView" data-theme="maroon" hidden aria-label="Invitation">
+      <div class="guest-inner" id="guestInner">
+        <div class="guest-top">
+          <button type="button" class="guest-back" id="btnBack">← Back to editor</button>
+        </div>
+        <div class="guest-hero">
+          <p class="gh-script" id="guestHeroScript">You&rsquo;re Invited</p>
+          <p class="gh-sub" id="guestHeroSub">A special celebration is coming up — here is everything you need to know.</p>
+          <div class="gh-rule"></div>
+        </div>
+        <div class="card" id="cardGuest" data-theme="maroon" data-design="royal">
+          <div class="card-frame">
+            <div class="card-motif" data-role="motif"></div>
+            <p class="card-script" data-role="script">You are invited</p>
+            <p class="card-eyebrow" data-role="eyebrow"></p>
+            <h2 class="card-names" data-role="names"></h2>
+            <span class="card-badge" data-role="badge" hidden></span>
+            <div class="card-divider"><span></span><i></i><span></span></div>
+            <p class="card-date" data-role="date"></p>
+            <p class="card-time" data-role="time"></p>
+            <p class="card-venue" data-role="venue"></p>
+            <p class="card-city" data-role="city"></p>
+            <p class="card-extra" data-role="extra"></p>
+            <p class="card-message" data-role="message"></p>
+            <p class="card-foot" data-role="foot"></p>
+          </div>
+        </div>
+
+        <div class="countdown" id="countdown" hidden>
+          <div class="cd-box"><div class="cd-num" id="cdD">–</div><div class="cd-lab">Days</div></div>
+          <div class="cd-box"><div class="cd-num" id="cdH">–</div><div class="cd-lab">Hours</div></div>
+          <div class="cd-box"><div class="cd-num" id="cdM">–</div><div class="cd-lab">Minutes</div></div>
+          <div class="cd-box"><div class="cd-num" id="cdS">–</div><div class="cd-lab">Seconds</div></div>
+        </div>
+        <p class="cd-done" id="cdDone" hidden>The big day is here!</p>
+
+        <div class="guest-details" id="guestDetails">
+          <div class="gd-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg>
+            <div class="gd-lab">When</div><div class="gd-val" id="gdWhen">—</div>
+          </div>
+          <div class="gd-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+            <div class="gd-lab">Time</div><div class="gd-val" id="gdTime">—</div>
+          </div>
+          <div class="gd-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            <div class="gd-lab">Where</div><div class="gd-val" id="gdWhere">—</div>
+          </div>
+        </div>
+
+        <p class="guest-note" id="guestNote"></p>
+
+        <div class="guest-actions">
+          <a class="gbtn gbtn-solid" id="btnCal" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4"/><path d="M16 3v4"/></svg>
+            Add to my calendar
+          </a>
+          <a class="gbtn" id="btnMap" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            Get directions to the venue
+          </a>
+        </div>
+        <div class="guest-cta">
+          <p>Planning your own celebration? Design a beautiful invitation like this one in minutes.</p>
+          <button type="button" class="gbtn gbtn-solid" id="btnMakeOwn" style="width:100%">Make your own invitation — free</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script>
+      (function(){
+        "use strict";
+
+        var THEME_NAMES = {
+          maroon:"Royal Maroon", ivory:"Ivory & Gold", emerald:"Emerald Garden",
+          midnight:"Midnight Blue", blush:"Blush Rose", peach:"Peach Sunset",
+          lavender:"Lavender Dusk", sage:"Sage Garden", terracotta:"Terracotta",
+          charcoal:"Charcoal & Gold", sky:"Sky Blue", rosegold:"Rose Gold"
+        };
+        var DESIGN_NAMES = { royal:"Royal Frame", botanical:"Botanical", minimal:"Minimal Modern", arch:"Arch Elegance", confetti:"Party Confetti", vintage:"Vintage Ornate" };
+
+        var MOTIFS = {
+          wedding: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="19" cy="29" r="10.5"/><circle cx="29" cy="29" r="10.5"/><path d="M24 4l3.2 4L24 12l-3.2-4L24 4Z" fill="currentColor" stroke="none"/></svg>',
+          engagement: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="24" cy="30" r="11"/><path d="M24 5l5.5 6.5L24 18l-5.5-6.5L24 5Z"/><path d="M18.5 11.5h11"/></svg>',
+          birthday: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><ellipse cx="14" cy="14" rx="6" ry="7.5"/><ellipse cx="34" cy="14" rx="6" ry="7.5"/><ellipse cx="24" cy="10" rx="6" ry="7.5"/><path d="M14 21.5c0 5-3 6 0 10"/><path d="M34 21.5c0 5-3 6 0 10"/><path d="M24 17.5c0 6 3 7 1 13"/><path d="M13 33h22"/><path d="M15 38h18"/></svg>',
+          anniversary: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M24 40C13 32 8.5 25.5 8.5 18.8 8.5 13.6 12.4 10 16.6 10c3 0 5.7 1.7 7.4 4.4C25.7 11.7 28.4 10 31.4 10c4.2 0 8.1 3.6 8.1 8.8 0 6.7-4.5 13.2-15.5 21.2Z"/></svg>',
+          babyshower: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="24" cy="15" r="4.5"/><path d="M24 19.5c-5 2-8 6-8 11a8 8 0 0 0 16 0c0-5-3-9-8-11Z"/><path d="M10 38c4-2 8 2 12 0s8 2 12 0"/><path d="M38 8l1.2 2.8L42 12l-2.8 1.2L38 16l-1.2-2.8L34 12l2.8-1.2L38 8Z" fill="currentColor" stroke="none"/></svg>',
+          housewarming: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 24 24 9l17 15"/><path d="M12 21v19h24V21"/><path d="M20 40V29h8v11"/><path d="M24 4v3"/></svg>'
+        };
+
+        var TYPES = {
+          wedding: {
+            eyebrow: "The Wedding Of",
+            label1: "Groom's full name", label2: "Bride's full name",
+            showSecond: true, showAge: false, showYears: false,
+            verb: "are getting married",
+            title: function(s){ return namesShort(s) + "'s Wedding"; },
+            defMsg: "Together with their families, they request the honour of your presence as they exchange vows and begin their forever."
+          },
+          birthday: {
+            eyebrow: "Birthday Celebration",
+            label1: "Birthday star's full name", label2: "",
+            showSecond: false, showAge: true, showYears: false,
+            verb: "is celebrating a birthday",
+            title: function(s){ return (s.name1 || "Birthday") + "'s Birthday"; },
+            defMsg: "Cake, music and good company — come and celebrate with us. Your presence is the best gift of all."
+          },
+          engagement: {
+            eyebrow: "The Engagement Of",
+            label1: "Partner one's full name", label2: "Partner two's full name",
+            showSecond: true, showAge: false, showYears: false,
+            verb: "are getting engaged",
+            title: function(s){ return namesShort(s) + "'s Engagement"; },
+            defMsg: "Two families, one new beginning. Please join us as the rings are exchanged and the celebrations begin."
+          },
+          anniversary: {
+            eyebrow: "Anniversary Celebration",
+            label1: "Partner one's full name", label2: "Partner two's full name",
+            showSecond: true, showAge: false, showYears: true,
+            verb: "are celebrating their anniversary",
+            title: function(s){ return namesShort(s) + "'s Anniversary"; },
+            defMsg: "Years of love, laughter and togetherness — join us as we celebrate a beautiful journey and the many miles still to go."
+          },
+          babyshower: {
+            eyebrow: "Baby Shower",
+            label1: "Mom-to-be's full name", label2: "",
+            showSecond: false, showAge: false, showYears: false,
+            verb: "is having a baby shower",
+            title: function(s){ return (s.name1 || "Baby Shower") + "'s Baby Shower"; },
+            defMsg: "A little one is on the way! Join us for games, giggles and sweet treats as we shower the mom-to-be with love."
+          },
+          housewarming: {
+            eyebrow: "Housewarming Party",
+            label1: "Host family's name", label2: "",
+            showSecond: false, showAge: false, showYears: false,
+            verb: "are hosting a housewarming",
+            title: function(s){ return (s.name1 || "Our") + " Housewarming"; },
+            defMsg: "We've moved into our new home and can't wait to fill it with familiar faces. Come, bless the house and stay for dinner."
+          }
+        };
+
+        var state = {
+          type: "wedding",
+          name1: "Aarav Sharma",
+          name2: "Priya Verma",
+          age: "",
+          years: "",
+          date: "",
+          time: "19:00",
+          venue: "The Grand Orchid Lawns",
+          city: "Jaipur, Rajasthan",
+          extra: "",
+          message: "",
+          host: "Sharma & Verma Families",
+          rsvp: "Ramesh Sharma",
+          phone: "+91 98765 43210",
+          theme: "maroon",
+          design: "royal"
+        };
+        state.message = TYPES.wedding.defMsg;
+
+        // Default date: 45 days from today, so the countdown always has somewhere to point.
+        var dflt = new Date();
+        dflt.setDate(dflt.getDate() + 45);
+        state.date = dflt.getFullYear() + "-" + String(dflt.getMonth() + 1).padStart(2, "0") + "-" + String(dflt.getDate()).padStart(2, "0");
+
+        function esc(s){
+          return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+            return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c];
+          });
+        }
+        function namesShort(s){
+          var a = (s.name1 || "").trim().split(" ")[0];
+          var b = (s.name2 || "").trim().split(" ")[0];
+          if (a && b) return a + " & " + b;
+          return a || b || "Our Celebration";
+        }
+        function ordinal(n){
+          var num = parseInt(n, 10);
+          if (!num || num < 1) return String(n || "");
+          var sfx = ["th","st","nd","rd"], v = num % 100;
+          return num + (sfx[(v - 20) % 10] || sfx[v] || sfx[0]);
+        }
+        function fmtDate(ds){
+          if (!ds) return "";
+          var d = new Date(ds + "T00:00:00");
+          if (isNaN(d)) return "";
+          return d.toLocaleDateString("en-GB", { weekday:"long", day:"numeric", month:"long", year:"numeric" });
+        }
+        function fmtTime(t){
+          if (!t) return "";
+          var parts = t.split(":");
+          var h = parseInt(parts[0], 10), m = parseInt(parts[1] || "0", 10);
+          if (isNaN(h)) return "";
+          var ap = h >= 12 ? "PM" : "AM";
+          h = h % 12 || 12;
+          return h + ":" + String(m).padStart(2, "0") + " " + ap;
+        }
+        function targetDate(){
+          if (!state.date) return null;
+          var d = new Date(state.date + "T" + (state.time || "19:00") + ":00");
+          return isNaN(d) ? null : d;
+        }
+
+        function renderCard(root){
+          if (!root) return;
+          var t = TYPES[state.type];
+          function q(role){ return root.querySelector('[data-role="' + role + '"]'); }
+
+          q("motif").innerHTML = MOTIFS[state.type];
+          q("eyebrow").textContent = t.eyebrow;
+
+          var namesEl = q("names");
+          var n1 = state.name1.trim(), n2 = state.name2.trim();
+          if (t.showSecond) {
+            var left = n1 ? esc(n1) : '<span class="ph">Partner One</span>';
+            var right = n2 ? esc(n2) : '<span class="ph">Partner Two</span>';
+            namesEl.innerHTML = left + ' <span class="amp">&amp;</span> ' + right;
+          } else {
+            var ph = state.type === "babyshower" ? "The Mom-to-Be" : (state.type === "housewarming" ? "The Host Family" : "The Birthday Star");
+            namesEl.innerHTML = n1 ? esc(n1) : '<span class="ph">' + ph + "</span>";
+          }
+
+          var badge = q("badge");
+          var badgeText = "";
+          if (state.type === "birthday" && state.age.trim()) badgeText = "Turning " + state.age.trim();
+          if (state.type === "anniversary" && state.years.trim()) badgeText = ordinal(state.years.trim()) + " Anniversary";
+          badge.hidden = !badgeText;
+          badge.textContent = badgeText;
+
+          var dateTxt = fmtDate(state.date);
+          q("date").innerHTML = dateTxt ? esc(dateTxt) : '<span class="ph">Your date here</span>';
+          var timeTxt = fmtTime(state.time);
+          q("time").textContent = timeTxt ? timeTxt + " onwards" : "";
+          q("venue").innerHTML = state.venue.trim() ? esc(state.venue.trim()) : '<span class="ph">Venue name</span>';
+          q("city").textContent = state.city.trim();
+          q("extra").textContent = state.extra.trim();
+          q("message").textContent = state.message.trim();
+
+          var footBits = [];
+          if (state.host.trim()) footBits.push("Hosted by <strong>" + esc(state.host.trim()) + "</strong>");
+          var rsvpBits = [];
+          if (state.rsvp.trim()) rsvpBits.push(esc(state.rsvp.trim()));
+          if (state.phone.trim()) rsvpBits.push(esc(state.phone.trim()));
+          if (rsvpBits.length) footBits.push("RSVP: " + rsvpBits.join(" · "));
+          q("foot").innerHTML = footBits.join("&nbsp;&nbsp;|&nbsp;&nbsp;");
+        }
+
+        var cardMain = document.getElementById("cardMain");
+        var cardGuest = document.getElementById("cardGuest");
+        var guestView = document.getElementById("guestView");
+
+        function renderAll(){
+          renderCard(cardMain);
+          renderCard(cardGuest);
+          updateGuestLinks();
+          updateGuestDetails();
+        }
+
+        function updateGuestDetails(){
+          var whenEl = document.getElementById("gdWhen");
+          if (!whenEl) return;
+          document.getElementById("gdWhen").textContent = fmtDate(state.date) || "Date to be announced";
+          var tm = fmtTime(state.time);
+          document.getElementById("gdTime").textContent = tm ? tm + " onwards" : "Time to be announced";
+          document.getElementById("gdWhere").textContent = [state.venue.trim(), state.city.trim()].filter(Boolean).join(", ") || "Venue to be announced";
+          var heroSub = {
+            wedding: "Two hearts, one celebration — here is everything you need to know.",
+            birthday: "Cake, music and a very special guest of honour — here are the details.",
+            engagement: "The rings are ready and the families are gathering — here are the details.",
+            anniversary: "A love story worth celebrating again — here are the details.",
+            babyshower: "A little one is on the way — come and shower the mom-to-be with love.",
+            housewarming: "A new home, a fresh start — come and bless it with your presence."
+          };
+          document.getElementById("guestHeroSub").textContent = heroSub[state.type] || heroSub.wedding;
+          var noteBits = [];
+          if (state.extra.trim()) noteBits.push(state.extra.trim());
+          if (state.rsvp.trim() || state.phone.trim()) noteBits.push("Questions? RSVP to " + [state.rsvp.trim(), state.phone.trim()].filter(Boolean).join(" · "));
+          document.getElementById("guestNote").textContent = noteBits.join("  ·  ");
+        }
+
+        function applyTheme(){
+          cardMain.setAttribute("data-theme", state.theme);
+          cardGuest.setAttribute("data-theme", state.theme);
+          guestView.setAttribute("data-theme", state.theme);
+          document.querySelectorAll(".swatch").forEach(function(b){
+            b.setAttribute("aria-pressed", b.getAttribute("data-theme") === state.theme ? "true" : "false");
+          });
+          document.getElementById("swatchName").textContent = THEME_NAMES[state.theme] || "";
+          var capT = document.getElementById("capTheme");
+          if (capT) capT.textContent = THEME_NAMES[state.theme] || "";
+        }
+
+        function applyDesign(){
+          if (!DESIGN_NAMES[state.design]) state.design = "royal";
+          cardMain.setAttribute("data-design", state.design);
+          cardGuest.setAttribute("data-design", state.design);
+          document.querySelectorAll(".design-card").forEach(function(b){
+            b.setAttribute("aria-pressed", b.getAttribute("data-design") === state.design ? "true" : "false");
+          });
+          var capD = document.getElementById("capDesign");
+          if (capD) capD.textContent = DESIGN_NAMES[state.design] || "";
+        }
+
+        /* ---------- Make template picks impossible to miss ----------
+           On a phone the preview card sits at the top of the page while the
+           design and theme pickers are far below it, so a tap used to change
+           a card the guest could not see. Now every pick names itself in a
+           toast, pulses the card, and scrolls the card into view when it is
+           off-screen. */
+        function cardInView(){
+          var r = cardMain.getBoundingClientRect();
+          var vh = window.innerHeight || document.documentElement.clientHeight;
+          return r.bottom > 0 && r.top < vh;
+        }
+        function showCardFeedback(msg){
+          toast(msg);
+          cardMain.classList.remove("pulse");
+          void cardMain.offsetWidth;
+          cardMain.classList.add("pulse");
+          if (!cardInView()) {
+            var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            cardMain.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+          }
+        }
+
+        function applyType(){
+          var t = TYPES[state.type];
+          document.querySelectorAll(".seg button").forEach(function(b){
+            b.setAttribute("aria-pressed", b.getAttribute("data-type") === state.type ? "true" : "false");
+          });
+          document.getElementById("lab-name1").textContent = t.label1;
+          document.getElementById("lab-name2").textContent = t.label2 || "";
+          document.getElementById("row-name2").hidden = !t.showSecond;
+          document.getElementById("row-age").hidden = !t.showAge;
+          document.getElementById("row-years").hidden = !t.showYears;
+        }
+
+        /* ---------- Form wiring ---------- */
+        document.querySelectorAll("[data-key]").forEach(function(input){
+          var key = input.getAttribute("data-key");
+          if (state[key] != null && input.value !== state[key]) input.value = state[key];
+          input.addEventListener("input", function(){
+            state[key] = input.value;
+            renderAll();
+          });
+        });
+        // Sync message textarea with the wedding default.
+        document.getElementById("f-message").value = state.message;
+
+        document.querySelectorAll(".seg button").forEach(function(b){
+          b.addEventListener("click", function(){
+            var prevMsg = TYPES[state.type].defMsg;
+            state.type = b.getAttribute("data-type");
+            if (state.message.trim() === prevMsg.trim() || !state.message.trim()) {
+              state.message = TYPES[state.type].defMsg;
+              document.getElementById("f-message").value = state.message;
+            }
+            applyType();
+            renderAll();
+            showCardFeedback("Occasion set — your card above shows the new template.");
+          });
+        });
+
+        document.querySelectorAll(".swatch").forEach(function(b){
+          b.addEventListener("click", function(){
+            state.theme = b.getAttribute("data-theme");
+            applyTheme();
+            showCardFeedback("Theme applied: " + (THEME_NAMES[state.theme] || "") + " — see your card.");
+          });
+        });
+
+        document.querySelectorAll(".design-card").forEach(function(b){
+          b.addEventListener("click", function(){
+            state.design = b.getAttribute("data-design");
+            applyDesign();
+            showCardFeedback("Design applied: " + (DESIGN_NAMES[state.design] || "") + " — see your card.");
+          });
+        });
+
+        /* ---------- Toast ---------- */
+        var toastEl = document.getElementById("toast");
+        var toastTimer = null;
+        function toast(msg){
+          toastEl.textContent = msg;
+          toastEl.classList.add("show");
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 3200);
+        }
+
+        /* ---------- Share: copy message ---------- */
+        function shareMessage(){
+          var t = TYPES[state.type];
+          var lines = [];
+          lines.push("*You are cordially invited*");
+          lines.push("");
+          if (t.showSecond) {
+            lines.push("*" + (state.name1.trim() || "Partner One") + " & " + (state.name2.trim() || "Partner Two") + "*");
+          } else {
+            var fb = state.type === "babyshower" ? "The Mom-to-Be" : (state.type === "housewarming" ? "The Host Family" : "The Birthday Star");
+            lines.push("*" + (state.name1.trim() || fb) + "*");
+          }
+          lines.push(t.eyebrow.replace(/^The /, "").toLowerCase() === "wedding of" ? "are getting married" : t.verb);
+          if (state.type === "birthday" && state.age.trim()) lines.push("Turning " + state.age.trim());
+          if (state.type === "anniversary" && state.years.trim()) lines.push("Celebrating " + ordinal(state.years.trim()) + " anniversary");
+          lines.push("");
+          var dt = fmtDate(state.date), tm = fmtTime(state.time);
+          if (dt) lines.push("Date: " + dt);
+          if (tm) lines.push("Time: " + tm + " onwards");
+          if (state.venue.trim()) lines.push("Venue: " + state.venue.trim() + (state.city.trim() ? ", " + state.city.trim() : ""));
+          if (state.extra.trim()) lines.push(state.extra.trim());
+          if (state.message.trim()) { lines.push(""); lines.push(state.message.trim()); }
+          lines.push("");
+          if (state.host.trim()) lines.push("Hosted by: " + state.host.trim());
+          var r = [];
+          if (state.rsvp.trim()) r.push(state.rsvp.trim());
+          if (state.phone.trim()) r.push(state.phone.trim());
+          if (r.length) lines.push("RSVP: " + r.join(" — "));
+          return lines.join("\n");
+        }
+
+        document.getElementById("btnCopy").addEventListener("click", function(){
+          var text = shareMessage();
+          function done(){ toast("Message copied — paste it into WhatsApp and send it to your guests."); }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
+          } else { fallbackCopy(text); done(); }
+        });
+        function fallbackCopy(text){
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed"; ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); } catch (e) {}
+          document.body.removeChild(ta);
+        }
+
+        /* ---------- Share: download image ----------
+           html2canvas is fetched only when the button is tapped, from the
+           first CDN that answers — the page itself never waits on it. */
+        var h2cPromise = null;
+        function loadHtml2Canvas(){
+          if (typeof window.html2canvas === "function") return Promise.resolve(window.html2canvas);
+          if (h2cPromise) return h2cPromise;
+          var urls = [
+            "https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js",
+            "https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js",
+            "https://unpkg.com/html2canvas@1.4.1/dist/html2canvas.min.js"
+          ];
+          h2cPromise = new Promise(function(resolve, reject){
+            (function attempt(i){
+              if (i >= urls.length) { reject(new Error("html2canvas failed to load")); return; }
+              var s = document.createElement("script");
+              s.src = urls[i];
+              s.async = true;
+              s.onload = function(){
+                if (typeof window.html2canvas === "function") resolve(window.html2canvas);
+                else attempt(i + 1);
+              };
+              s.onerror = function(){ attempt(i + 1); };
+              document.head.appendChild(s);
+            })(0);
+          });
+          h2cPromise.catch(function(){ h2cPromise = null; });
+          return h2cPromise;
+        }
+
+        document.getElementById("btnDownload").addEventListener("click", function(){
+          toast("Making your invitation image…");
+          loadHtml2Canvas().then(function(h2c){
+            return h2c(cardMain, { scale: 2, backgroundColor: null, logging: false });
+          }).then(function(canvas){
+            canvas.toBlob(function(blob){
+              if (!blob) { toast("Could not make the image — try a screenshot of the card."); return; }
+              var a = document.createElement("a");
+              a.href = URL.createObjectURL(blob);
+              a.download = "invitation.png";
+              document.body.appendChild(a);
+              a.click();
+              document.body.removeChild(a);
+              setTimeout(function(){ URL.revokeObjectURL(a.href); }, 4000);
+              toast("Invitation image downloaded — send it to your guests.");
+            }, "image/png");
+          }).catch(function(){
+            toast("The image maker needs an internet connection once — or take a screenshot of the card.");
+          });
+        });
+
+        /* ---------- Guest view ---------- */
+        var cdTimer = null;
+        function updateGuestLinks(){
+          var s = targetDate();
+          var cal = document.getElementById("btnCal");
+          var map = document.getElementById("btnMap");
+          if (s) {
+            var e = new Date(s.getTime() + 3 * 60 * 60 * 1000);
+            function f(d){ return d.toISOString().replace(/[-:]/g, "").split(".")[0] + "Z"; }
+            var text = TYPES[state.type].title(state);
+            var details = state.message.trim() + (state.rsvp.trim() || state.phone.trim() ? "\nRSVP: " + [state.rsvp.trim(), state.phone.trim()].filter(Boolean).join(" — ") : "");
+            var loc = [state.venue.trim(), state.city.trim()].filter(Boolean).join(", ");
+            cal.href = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(text) +
+              "&dates=" + f(s) + "/" + f(e) +
+              "&details=" + encodeURIComponent(details) +
+              "&location=" + encodeURIComponent(loc);
+            cal.style.display = "";
+          } else {
+            cal.style.display = "none";
+          }
+          var q = [state.venue.trim(), state.city.trim()].filter(Boolean).join(", ");
+          if (q) {
+            map.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+            map.style.display = "";
+          } else {
+            map.style.display = "none";
+          }
+        }
+
+        function tickCountdown(){
+          var s = targetDate();
+          var cd = document.getElementById("countdown");
+          var done = document.getElementById("cdDone");
+          if (!s) { cd.hidden = true; done.hidden = true; return; }
+          var diff = s.getTime() - Date.now();
+          if (diff <= 0) {
+            cd.hidden = true;
+            done.hidden = false;
+            done.textContent = state.type === "birthday" ? "Today is the day — happy birthday!"
+              : state.type === "babyshower" ? "Today is the baby shower!"
+              : state.type === "housewarming" ? "Welcome home — today is the day!"
+              : "The big day is here!";
+            return;
+          }
+          cd.hidden = false; done.hidden = true;
+          var sec = Math.floor(diff / 1000);
+          document.getElementById("cdD").textContent = Math.floor(sec / 86400);
+          document.getElementById("cdH").textContent = Math.floor(sec % 86400 / 3600);
+          document.getElementById("cdM").textContent = Math.floor(sec % 3600 / 60);
+          document.getElementById("cdS").textContent = sec % 60;
+        }
+
+        var fromLink = false;
+        function enterGuest(){
+          renderAll();
+          guestView.hidden = false;
+          document.getElementById("builder").style.display = "none";
+          document.getElementById("btnBack").textContent = fromLink ? "← Make it yours" : "← Back to editor";
+          guestView.scrollTop = 0;
+          window.scrollTo(0, 0);
+          tickCountdown();
+          clearInterval(cdTimer);
+          cdTimer = setInterval(tickCountdown, 1000);
+        }
+        function exitGuest(){
+          guestView.hidden = true;
+          document.getElementById("builder").style.display = "";
+          clearInterval(cdTimer);
+          if (fromLink && window.history && history.replaceState) {
+            history.replaceState(null, "", window.location.pathname + window.location.search);
+          }
+          window.scrollTo(0, 0);
+        }
+        document.getElementById("btnGuest").addEventListener("click", enterGuest);
+        document.getElementById("btnBack").addEventListener("click", exitGuest);
+        document.getElementById("btnMakeOwn").addEventListener("click", exitGuest);
+
+        /* ---------- Open as a guest page when the invitation travels in the link ---------- */
+        function decodeLink(){
+          var h = window.location.hash || "";
+          if (h.indexOf("#i=") !== 0) return false;
+          try {
+            var b64 = h.slice(3).replace(/-/g, "+").replace(/_/g, "/");
+            while (b64.length % 4) b64 += "=";
+            var json = decodeURIComponent(escape(window.atob(b64)));
+            var data = JSON.parse(json);
+            if (data && typeof data === "object") {
+              Object.keys(state).forEach(function(k){
+                if (typeof data[k] === "string") state[k] = data[k];
+              });
+              if (!TYPES[state.type]) state.type = "wedding";
+              if (!THEME_NAMES[state.theme]) state.theme = "maroon";
+              return true;
+            }
+          } catch (e) {}
+          return false;
+        }
+
+        /* ---------- Init ---------- */
+        var linked = decodeLink();
+        applyType();
+        applyTheme();
+        applyDesign();
+        // Reflect (possibly linked) state back into the form.
+        document.querySelectorAll("[data-key]").forEach(function(input){
+          input.value = state[input.getAttribute("data-key")] || "";
+        });
+        renderAll();
+        if (linked) { fromLink = true; enterGuest(); }
+      })();
+    </script>
+  </body>
+</html>
