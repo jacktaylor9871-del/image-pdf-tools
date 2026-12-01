@@ -162,6 +162,8 @@ table.inv-table .r{text-align:right}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 .hint{font-size:12.5px;color:var(--muted);margin-top:6px}
 .kbd{font-family:"JetBrains Mono",monospace;font-size:12px;background:var(--surface2);padding:2px 6px;border-radius:6px;border:1px solid var(--line)}
+.country-note{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13.5px;margin-bottom:14px}
+.country-note b{color:var(--ink)}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
@@ -178,37 +180,48 @@ gtag('config', 'G-JZN7KZRTVC');
   <header class="topbar">
     <div>
       <h1>Invoice Generator <span>Pro</span></h1>
-      <p>Chhote business ke liye branded invoice — details bharo, live preview dekho, ek click me PDF download karo. Client book aur invoice history isi page par rehte hain.</p>
+      <p>Branded invoices for freelancers and small businesses in the US, UK, Canada &amp; Australia — fill in the details, watch the live preview, and download a polished PDF in one click. Correct local tax, currency, date and address formats for each country.</p>
     </div>
     <div class="price-pill"><div><strong>100% Free</strong><small>all features unlocked</small></div><span style="font-size:22px">◆</span><div><small style="opacity:1;font-size:12px;max-width:150px">Free for now — no payment,<br>no sign-up needed.</small></div></div>
   </header>
 
   <div class="stats">
     <div class="stat"><span>Invoices saved</span><b id="statCount">0</b></div>
-    <div class="stat"><span>Billed · saved invoices</span><b id="statBilled">₹0</b></div>
-    <div class="stat"><span>Paid · saved</span><b id="statPaid" style="color:var(--accent)">₹0</b></div>
-    <div class="stat"><span id="statDueLabel">Outstanding · saved</span><b id="statDue" style="color:var(--amber)">₹0</b></div>
+    <div class="stat"><span>Billed · saved invoices</span><b id="statBilled">$0</b></div>
+    <div class="stat"><span>Paid · saved</span><b id="statPaid" style="color:var(--accent)">$0</b></div>
+    <div class="stat"><span id="statDueLabel">Outstanding · saved</span><b id="statDue" style="color:var(--amber)">$0</b></div>
   </div>
 
   <div class="layout">
     <!-- LEFT: FORM -->
     <div style="display:flex;flex-direction:column;gap:18px">
       <section class="panel">
-        <div class="panel-head"><div><h2>1 · Your business (branding)</h2><p>Ye details har invoice ke top par dikhengi</p></div></div>
+        <div class="panel-head"><div><h2>1 · Your business (branding)</h2><p>These details appear at the top of every invoice</p></div></div>
         <div class="panel-body">
+          <div class="field">
+            <label for="bizCountry">Country</label>
+            <select id="bizCountry">
+              <option value="US" selected>United States — USD ($)</option>
+              <option value="UK">United Kingdom — GBP (£)</option>
+              <option value="CA">Canada — CAD (C$)</option>
+              <option value="AU">Australia — AUD (A$)</option>
+            </select>
+          </div>
+          <div class="country-note" id="countryNote">🇺🇸 <b>United States:</b> USD, Sales Tax, dates as MM/DD/YYYY, addresses as City, ST ZIP.</div>
           <div class="grid2">
-            <div class="field"><label>Business name</label><input id="bizName" value="Aarav Studio"></div>
-            <div class="field"><label>Tagline</label><input id="bizTag" value="Design · Print · Branding"></div>
+            <div class="field"><label>Business name</label><input id="bizName" value="Summit Design Studio"></div>
+            <div class="field"><label>Tagline</label><input id="bizTag" value="Branding · Web · Print"></div>
           </div>
           <div class="grid2">
-            <div class="field"><label>Email</label><input id="bizEmail" value="hello@aaravstudio.in"></div>
-            <div class="field"><label>Phone</label><input id="bizPhone" value="+91 98765 43210"></div>
+            <div class="field"><label>Email</label><input id="bizEmail" value="hello@summitdesignstudio.com"></div>
+            <div class="field"><label>Phone</label><input id="bizPhone" value="+1 (512) 555-0147"></div>
           </div>
-          <div class="field"><label>Address</label><textarea id="bizAddr">Shop 12, MG Road
-Indore, MP 452001</textarea></div>
+          <div class="field"><label>Address</label><textarea id="bizAddr">456 Congress Ave, Suite 210
+Austin, TX 78701
+United States</textarea><p class="hint" id="bizAddrHint">Format: Street address, City, ST ZIP Code</p></div>
           <div class="grid2">
-            <div class="field"><label>Tax / GST ID</label><input id="bizTax" value="23ABCDE1234F1Z5"></div>
-            <div class="field"><label>Logo initials</label><input id="bizLogo" value="AS" maxlength="3"></div>
+            <div class="field"><label id="bizTaxLabel">Tax ID (EIN)</label><input id="bizTax" value="47-2091853"></div>
+            <div class="field"><label>Logo initials</label><input id="bizLogo" value="SD" maxlength="3"></div>
           </div>
           <label>Brand colour</label>
           <div class="swatches" id="swatches">
@@ -232,19 +245,20 @@ Indore, MP 452001</textarea></div>
       </section>
 
       <section class="panel">
-        <div class="panel-head"><div><h2>2 · Client</h2><p>Saved client chuno ya naya bharo</p></div><span class="badge badge-sent" id="clientCountBadge">2 saved</span></div>
+        <div class="panel-head"><div><h2>2 · Client</h2><p>Pick a saved client or enter a new one</p></div><span class="badge badge-sent" id="clientCountBadge">4 saved</span></div>
         <div class="panel-body">
-          <div class="field"><label>Saved clients se chuno</label><select id="clientSelect"><option value="">— Naya client —</option></select></div>
+          <div class="field"><label>Choose from saved clients</label><select id="clientSelect"><option value="">— New client —</option></select></div>
           <div class="grid2">
-            <div class="field"><label>Client name *</label><input id="cliName" value="Bloom Café"></div>
-            <div class="field"><label>Contact person</label><input id="cliPerson" value="Priya Mehta"></div>
+            <div class="field"><label>Client name *</label><input id="cliName" value="Bluebird Coffee Co."></div>
+            <div class="field"><label>Contact person</label><input id="cliPerson" value="Sarah Mitchell"></div>
           </div>
           <div class="grid2">
-            <div class="field"><label>Email</label><input id="cliEmail" value="priya@bloomcafe.in"></div>
-            <div class="field"><label>Phone</label><input id="cliPhone" value="+91 98220 11111"></div>
+            <div class="field"><label>Email</label><input id="cliEmail" value="sarah@bluebirdcoffee.com"></div>
+            <div class="field"><label>Phone</label><input id="cliPhone" value="+1 (512) 555-0193"></div>
           </div>
-          <div class="field"><label>Billing address</label><textarea id="cliAddr">45, Koregaon Park
-Pune, MH 411001</textarea></div>
+          <div class="field"><label>Billing address</label><textarea id="cliAddr">1200 E 6th Street
+Austin, TX 78702
+United States</textarea><p class="hint" id="cliAddrHint">Format: Street address, City, ST ZIP Code</p></div>
           <div class="actions">
             <button class="btn btn-ghost btn-sm" id="saveClientBtn" type="button">＋ Save client to book</button>
             <button class="btn btn-ghost btn-sm" id="clearClientBtn" type="button">Clear client</button>
@@ -252,30 +266,30 @@ Pune, MH 411001</textarea></div>
           <div class="divider"></div>
           <p class="section-title">Client book</p>
           <div class="client-list" id="clientList"></div>
-          <p class="hint">Client book is session ke liye hai — page band karne par reset ho jata hai. Permanent record baad me server version se aayega.</p>
+          <p class="hint">The client book is kept for this session only and resets when you close the page. A server-backed Pro version would be needed for permanent records.</p>
         </div>
       </section>
 
       <section class="panel">
-        <div class="panel-head"><div><h2>3 · Invoice details &amp; items</h2><p>Amount apne aap calculate hota hai</p></div></div>
+        <div class="panel-head"><div><h2>3 · Invoice details &amp; items</h2><p>Amounts calculate automatically</p></div></div>
         <div class="panel-body">
           <div class="grid3">
             <div class="field"><label>Invoice no. (auto)</label><input id="invNo" value="INV-1001"></div>
             <div class="field"><label>Issue date</label><input id="invDate" type="date"></div>
-            <div class="field"><label>Payment terms</label><select id="payTerms"><option value="">Custom due date</option><option value="0">Due on receipt</option><option value="7">Net 7 days</option><option value="15" selected>Net 15 days</option><option value="30">Net 30 days</option><option value="45">Net 45 days</option></select></div>
+            <div class="field"><label>Payment terms</label><select id="payTerms"><option value="">Custom due date</option><option value="0">Due on receipt</option><option value="7">Net 7 days</option><option value="15">Net 15 days</option><option value="30" selected>Net 30 days</option><option value="45">Net 45 days</option></select></div>
           </div>
           <div class="grid3">
             <div class="field"><label>Due date</label><input id="invDue" type="date"></div>
-            <div class="field"><label>Currency</label><select id="invCurrency"><option value="USD">USD — $</option><option value="INR" selected>INR — ₹</option><option value="GBP">GBP — £</option><option value="EUR">EUR — €</option><option value="AUD">AUD — A$</option><option value="CAD">CAD — C$</option><option value="AED">AED</option></select></div>
+            <div class="field"><label>Currency</label><select id="invCurrency"><option value="USD" selected>USD — $</option><option value="GBP">GBP — £</option><option value="CAD">CAD — C$</option><option value="AUD">AUD — A$</option><option value="EUR">EUR — €</option></select></div>
             <div class="field"><label>Status</label><select id="invStatus"><option value="Draft">Draft</option><option value="Sent" selected>Sent</option><option value="Paid">Paid</option></select></div>
           </div>
-          <p class="hint" style="margin:-2px 0 12px">Due date nikal jaane par unpaid invoice apne aap <b>Overdue</b> dikhega — status haath se badalna nahi padega. “New invoice” dabane par invoice number bhi apne aap agla number le lega.</p>
+          <p class="hint" style="margin:-2px 0 12px">Once the due date passes, an unpaid invoice automatically shows as <b>Overdue</b> — no manual status change needed. Pressing “New invoice” also moves the invoice number to the next one automatically. Currency follows the country selected above; you can override it here if you bill a foreign client.</p>
           <div class="grid3">
-            <div class="field"><label>Tax preset</label><select id="taxPreset"><option value="custom">Custom rate</option><option value="none">No tax — 0%</option><option value="gst5">GST — 5%</option><option value="gst12">GST — 12%</option><option value="gst18" selected>GST — 18%</option><option value="gst28">GST — 28%</option><option value="vat5">VAT — 5%</option><option value="vat20">VAT — 20% (UK)</option></select></div>
-            <div class="field"><label>Tax rate %</label><input id="taxRate" type="number" value="18" min="0" max="100" step="0.5"></div>
-            <div class="field"><label>Tax label</label><input id="taxName" value="GST"></div>
+            <div class="field"><label>Tax preset</label><select id="taxPreset"></select></div>
+            <div class="field"><label>Tax rate %</label><input id="taxRate" type="number" value="8.25" min="0" max="100" step="0.01"></div>
+            <div class="field"><label>Tax label</label><input id="taxName" value="Sales Tax"></div>
           </div>
-          <p class="hint" style="margin:-2px 0 4px">GST chunne par invoice par CGST + SGST ka alag-alag hisaab dikhega.</p>
+          <p class="hint" style="margin:-2px 0 4px" id="taxHint">United States: Sales Tax varies by state and city (0%–10.25%). The 8.25% default is a common combined rate — set the exact rate that applies to your sale.</p>
 
           <p class="section-title">Items</p>
           <div id="items"></div>
@@ -287,10 +301,10 @@ Pune, MH 411001</textarea></div>
             <div class="field"><label>Shipping / extra</label><input id="shipping" type="number" value="0" min="0"></div>
             <div class="field"><label>Amount paid</label><input id="paidAmt" type="number" value="0" min="0"></div>
           </div>
-          <div class="field"><label>Notes / payment details</label><textarea id="invNotes">Payment: UPI / Bank transfer
-Bank: HDFC · A/c 50200012345678 · IFSC HDFC0001234
+          <div class="field"><label>Notes / payment details</label><textarea id="invNotes">Payment by ACH transfer, wire or card.
+Bank: First National Bank · Routing 111000025 · Account ••••4821
 Thank you for your business!</textarea></div>
-          <div class="field"><label>Terms (footer line)</label><input id="invTerms" value="Payment due within 15 days. Late payment may attract 2% monthly charge."></div>
+          <div class="field"><label>Terms (footer line)</label><input id="invTerms" value="Payment due within 30 days. A late fee of 1.5% per month may apply to overdue balances."></div>
         </div>
       </section>
     </div>
@@ -309,10 +323,10 @@ Thank you for your business!</textarea></div>
       <div class="invoice-paper tpl-modern" id="paper" style="--brand:#0f766e">
         <div class="inv-top">
           <div class="brand">
-            <div class="logo-box" id="pLogo" style="background:#0f766e">AS</div>
+            <div class="logo-box" id="pLogo" style="background:#0f766e">SD</div>
             <div>
-              <div style="font-size:20px;font-weight:900;line-height:1.1" id="pBizName">Aarav Studio</div>
-              <div style="color:#666;font-size:13px" id="pBizTag">Design · Print · Branding</div>
+              <div style="font-size:20px;font-weight:900;line-height:1.1" id="pBizName">Summit Design Studio</div>
+              <div style="color:#666;font-size:13px" id="pBizTag">Branding · Web · Print</div>
               <div style="color:#666;font-size:13px;white-space:pre-line;margin-top:6px" id="pBizAddr"></div>
               <div style="color:#666;font-size:13px" id="pBizContact"></div>
               <div style="color:#666;font-size:13px" id="pBizTax"></div>
@@ -332,21 +346,19 @@ Thank you for your business!</textarea></div>
 
         <div class="parties">
           <div><h4>Bill to</h4><p><strong id="pCliName" style="font-size:16px"></strong><br><span id="pCliPerson"></span><br><span id="pCliAddr"></span><br><span id="pCliContact"></span></p></div>
-          <div style="text-align:right"><h4>Amount due</h4><div style="font-size:30px;font-weight:900;line-height:1" id="pDueBig">₹0</div><div style="color:#666;font-size:13px;margin-top:4px" id="pDueNote"></div></div>
+          <div style="text-align:right"><h4>Amount due</h4><div style="font-size:30px;font-weight:900;line-height:1" id="pDueBig">$0</div><div style="color:#666;font-size:13px;margin-top:4px" id="pDueNote"></div></div>
         </div>
 
         <table class="inv-table"><thead><tr><th style="width:52%">Description</th><th class="r">Qty</th><th class="r">Rate</th><th class="r">Amount</th></tr></thead><tbody id="pItems"></tbody></table>
 
         <div class="totals">
-          <div><span>Subtotal</span><b id="pSub">₹0</b></div>
-          <div id="pDiscRow"><span>Discount</span><b id="pDisc">− ₹0</b></div>
-          <div id="pTaxRow"><span id="pTaxLabel">Tax (18%)</span><b id="pTax">₹0</b></div>
-          <div id="pCgstRow" style="display:none"><span id="pCgstLabel">CGST (9%)</span><b id="pCgst">₹0</b></div>
-          <div id="pSgstRow" style="display:none"><span id="pSgstLabel">SGST (9%)</span><b id="pSgst">₹0</b></div>
-          <div id="pShipRow"><span>Shipping</span><b id="pShip">₹0</b></div>
-          <div class="grand"><span>Total</span><span id="pTotal">₹0</span></div>
-          <div><span>Paid</span><b id="pPaid">₹0</b></div>
-          <div style="border:0;font-weight:900"><span>Balance due</span><span id="pBalance">₹0</span></div>
+          <div><span>Subtotal</span><b id="pSub">$0</b></div>
+          <div id="pDiscRow"><span>Discount</span><b id="pDisc">− $0</b></div>
+          <div id="pTaxRow"><span id="pTaxLabel">Sales Tax (8.25%)</span><b id="pTax">$0</b></div>
+          <div id="pShipRow"><span>Shipping</span><b id="pShip">$0</b></div>
+          <div class="grand"><span>Total</span><span id="pTotal">$0</span></div>
+          <div><span>Paid</span><b id="pPaid">$0</b></div>
+          <div style="border:0;font-weight:900"><span>Balance due</span><span id="pBalance">$0</span></div>
         </div>
         <div style="clear:both"></div>
         <div class="words" id="pWords"></div>
@@ -355,17 +367,17 @@ Thank you for your business!</textarea></div>
       </div>
 
       <section class="panel invHistory">
-        <div class="panel-head"><div><h2>Invoice history</h2><p>Is session me save kiye gaye invoices — kisi par bhi tap karke wapas load karo</p></div></div>
+        <div class="panel-head"><div><h2>Invoice history</h2><p>Invoices saved in this session — tap any row to load it back</p></div></div>
         <div class="panel-body" id="historyBody"></div>
       </section>
 
       <div class="pro">
         <div>
           <h3>100% free — for now</h3>
-          <p style="margin:0;opacity:.85">Ye tool abhi poori tarah free hai — saare 5 templates, PDF download, auto invoice number, GST/VAT presets aur client book, bina payment ke. Jab views aane lagenge, tab Pro plans aayenge.</p>
+          <p style="margin:0;opacity:.85">This tool is completely free for now — all 5 templates, PDF download, auto invoice numbers, country tax presets (US Sales Tax, UK VAT, Canada GST/HST, Australia GST) and the client book, with no payment. Paid plans may return once views start coming in.</p>
           <ul>
-            <li><b>Free:</b> All 5 templates, PDF download, auto invoice number, GST/VAT presets, client book</li>
-            <li><b>Note:</b> Client book aur invoice history is session ke liye hain — page band karne par reset ho jate hain.</li>
+            <li><b>Free:</b> All 5 templates, PDF download, auto invoice numbers, country tax presets, client book</li>
+            <li><b>Note:</b> The client book and invoice history are for this session only — they reset when the page is closed. Permanent records need a server version later.</li>
           </ul>
         </div>
         <div class="price-card">
@@ -373,47 +385,47 @@ Thank you for your business!</textarea></div>
           <div class="big" style="margin:10px 0 2px">$0</div>
           <div style="opacity:.8">All features unlocked</div>
           <div style="margin:16px 0;height:1px;background:currentColor;opacity:.15"></div>
-          <div style="text-align:left;font-size:14px;line-height:1.9">✓ Unlimited invoices<br>✓ Unlimited clients<br>✓ All templates + logo<br>✓ PDF download included</div>
+          <div style="text-align:left;font-size:14px;line-height:1.9">&#10003; Unlimited invoices<br>&#10003; Unlimited clients<br>&#10003; All templates + logo<br>&#10003; PDF download included</div>
         </div>
-      </div>
     </div>
   </div>
 
-  <p style="text-align:center;color:var(--muted);font-size:13px;margin-top:22px">Tip: PDF hamesha A4 width par banta hai — phone ho ya desktop, layout ek jaisa rahega. Due date nikalte hi unpaid invoice apne aap Overdue ho jata hai. &nbsp;·&nbsp; Shortcut: <span class="kbd">Ctrl</span> + <span class="kbd">S</span> se invoice history me save hota hai.</p>
+  <p style="text-align:center;color:var(--muted);font-size:13px;margin-top:22px">Tip: The PDF is always rendered at A4 width, so the layout looks identical on phone and desktop. Unpaid invoices flip to Overdue automatically once the due date passes. &nbsp;·&nbsp; Shortcut: <span class="kbd">Ctrl</span> + <span class="kbd">S</span> saves to invoice history.</p>
 </div>
 <div class="toast" id="toast"></div>
 
 <script>
 var brandColor = '#0f766e';
 var clients = [
-  {name:'Bloom Café', person:'Priya Mehta', email:'priya@bloomcafe.in', phone:'+91 98220 11111', addr:'45, Koregaon Park\nPune, MH 411001'},
-  {name:'TechNest Solutions', person:'Rahul Verma', email:'rahul@technest.in', phone:'+91 98110 22222', addr:'3rd Floor, Cyber Park\nGurugram, HR 122002'}
+  {name:'Bluebird Coffee Co.', person:'Sarah Mitchell', email:'sarah@bluebirdcoffee.com', phone:'+1 (512) 555-0193', addr:'1200 E 6th Street\nAustin, TX 78702\nUnited States'},
+  {name:'Harbour & Finch Ltd', person:'James Whitfield', email:'james@harbourfinch.co.uk', phone:'+44 20 7946 0821', addr:'21 Clerkenwell Green\nLondon EC1R 0DP\nUnited Kingdom'},
+  {name:'Northwind Outfitters', person:'Emily Tremblay', email:'emily@northwindoutfitters.ca', phone:'+1 (416) 555-0138', addr:'88 Queen Street West\nToronto, ON M5H 2N2\nCanada'},
+  {name:'Coastal Realty Group', person:"Liam O'Connor", email:'liam@coastalrealty.com.au', phone:'+61 2 5550 1473', addr:'14 Martin Place\nSydney NSW 2000\nAustralia'}
 ];
 var invHistory = [];
 
 function $(id){ return document.getElementById(id); }
 function num(id){ var v = parseFloat($(id).value); return isNaN(v)?0:v; }
-var LOCALES={USD:'en-US',GBP:'en-GB',INR:'en-IN',EUR:'de-DE',AUD:'en-AU',CAD:'en-CA',AED:'en-AE'};
+var LOCALES={USD:'en-US',GBP:'en-GB',CAD:'en-CA',AUD:'en-AU',EUR:'en-IE'};
 function fmtCur(n, cur){
   try{ return new Intl.NumberFormat(LOCALES[cur]||'en-US',{style:'currency',currency:cur,maximumFractionDigits:2}).format(n); }
   catch(e){ return cur+' '+n.toFixed(2); }
 }
 function fmt(n){ return fmtCur(n, $('invCurrency').value); }
-function fmtDate(v){ if(!v) return '—'; var d=new Date(v+'T00:00:00'); return d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}); }
+/* Tier 1 date formats: US = MM/DD/YYYY · UK & Australia = DD/MM/YYYY · Canada = YYYY-MM-DD */
+function fmtDate(v){
+  if(!v) return '—';
+  var p=v.split('-'); if(p.length!==3) return v;
+  var y=p[0], m=p[1], d=p[2];
+  var c=$('bizCountry') ? $('bizCountry').value : 'US';
+  if(c==='US') return m+'/'+d+'/'+y;
+  if(c==='CA') return y+'-'+m+'-'+d;
+  return d+'/'+m+'/'+y; /* UK, AU */
+}
 function showToast(msg){ var t=$('toast'); t.textContent=msg; t.classList.add('show'); setTimeout(function(){t.classList.remove('show')},3400); }
 function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
 
-// Number to words (simple, for total)
-function inWords(n){
-  var ones=['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen'];
-  var tens=['','','Twenty','Thirty','Forty','Fifty','Sixty','Seventy','Eighty','Ninety'];
-  function two(x){ return x<20?ones[x]:tens[Math.floor(x/10)]+(x%10?' '+ones[x%10]:''); }
-  function three(x){ var h=Math.floor(x/100), r=x%100; return (h?ones[h]+' Hundred'+(r?' ':''):'')+(r?two(r):''); }
-  n=Math.round(n); if(n===0) return 'Zero';
-  var parts=[]; var cr=Math.floor(n/10000000); n%=10000000; var lk=Math.floor(n/100000); n%=100000; var th=Math.floor(n/1000); var rest=n%1000;
-  if(cr) parts.push(three(cr)+' Crore'); if(lk) parts.push(two(lk)+' Lakh'); if(th) parts.push(two(th)+' Thousand'); if(rest) parts.push(three(rest));
-  return parts.join(' ');
-}
+/* Number to words (Western system — thousand / million) */
 function inWordsWest(n){
   var ones=['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen'];
   var tens=['','','Twenty','Thirty','Forty','Fifty','Sixty','Seventy','Eighty','Ninety'];
@@ -426,9 +438,8 @@ function inWordsWest(n){
 }
 function wordsFor(n){
   var cur=$('invCurrency').value;
-  var units={INR:'Rupees',USD:'Dollars',GBP:'Pounds',EUR:'Euros',AUD:'Dollars',CAD:'Dollars',AED:'Dirhams'};
-  var w = cur==='INR' ? inWords(n) : inWordsWest(n);
-  return w+' '+(units[cur]||cur);
+  var units={USD:'US Dollars',GBP:'Pounds Sterling',CAD:'Canadian Dollars',AUD:'Australian Dollars',EUR:'Euros'};
+  return inWordsWest(n)+' '+(units[cur]||cur);
 }
 /* Overdue + auto-number helpers */
 function effStatus(status, due, balance){
@@ -451,7 +462,107 @@ function nextInvNo(){
   var cur=/(\d+)\s*$/.exec($('invNo').value||''); if(cur) max=Math.max(max, parseInt(cur[1],10));
   return 'INV-'+(max+1);
 }
-var TAX_PRESETS={ none:{rate:0,name:'Tax'}, gst5:{rate:5,name:'GST'}, gst12:{rate:12,name:'GST'}, gst18:{rate:18,name:'GST'}, gst28:{rate:28,name:'GST'}, vat5:{rate:5,name:'VAT'}, vat20:{rate:20,name:'VAT'} };
+
+/* ---- Tier 1 country profiles ---- */
+var COUNTRY_PROFILES={
+  US:{ name:'United States', flag:'🇺🇸', currency:'USD',
+    taxIdLabel:'Tax ID (EIN)', taxIdPlaceholder:'e.g. 47-2091853',
+    addrFormat:'Street address, City, ST ZIP Code',
+    note:'USD, Sales Tax, dates as MM/DD/YYYY, addresses as City, ST ZIP.',
+    taxHint:'United States: Sales Tax varies by state and city (0%–10.25%). The 8.25% default is a common combined rate — set the exact rate that applies to your sale.',
+    defaultPreset:'us825',
+    notes:'Payment by ACH transfer, wire or card.\nBank: First National Bank · Routing 111000025 · Account ••••4821\nThank you for your business!' },
+  UK:{ name:'United Kingdom', flag:'🇬🇧', currency:'GBP',
+    taxIdLabel:'VAT Number', taxIdPlaceholder:'e.g. GB 842 1157 90',
+    addrFormat:'Street address, Town/City, Postcode',
+    note:'GBP, VAT at the standard 20% rate, dates as DD/MM/YYYY, UK postcode addresses.',
+    taxHint:'United Kingdom: VAT standard rate is 20%. A reduced 5% rate applies to some goods and services, and some supplies are zero-rated (0%).',
+    defaultPreset:'vat20',
+    notes:'Payment by bank transfer (Faster Payments).\nSort Code: 04-06-08 · Account ••••7392\nPlease quote the invoice number as your payment reference. Thank you!' },
+  CA:{ name:'Canada', flag:'🇨🇦', currency:'CAD',
+    taxIdLabel:'GST/HST Number', taxIdPlaceholder:'e.g. 123456789 RT0001',
+    addrFormat:'Street address, City, Province Postal Code',
+    note:'CAD, federal GST 5% plus provincial HST where it applies, dates as YYYY-MM-DD, addresses as City, Province Postal Code.',
+    taxHint:'Canada: GST is 5% federally. HST replaces GST+PST in participating provinces — 13% in Ontario, 15% in Nova Scotia, New Brunswick, Newfoundland & Labrador and PEI. Other provinces add PST/QST separately.',
+    defaultPreset:'hst13',
+    notes:'Payment by Interac e-Transfer or EFT.\nSend e-Transfers to the email address above and quote the invoice number. Thank you for your business!' },
+  AU:{ name:'Australia', flag:'🇦🇺', currency:'AUD',
+    taxIdLabel:'ABN', taxIdPlaceholder:'e.g. 51 824 753 556',
+    addrFormat:'Street address, Suburb/City, State Postcode',
+    note:'AUD, GST at a flat 10%, dates as DD/MM/YYYY, addresses as City, State Postcode.',
+    taxHint:'Australia: GST is a flat 10% on most goods and services. Some supplies are GST-free (0%), such as basic food, health and education.',
+    defaultPreset:'gst10',
+    notes:'Payment by bank transfer or PayID.\nBSB: 062-184 · Account ••••5510\nPlease use the invoice number as your payment reference. Thank you!' }
+};
+var TAX_PRESETS_BY_COUNTRY={
+  US:[
+    {v:'none', label:'No tax — 0%', rate:0, name:'Sales Tax'},
+    {v:'us6', label:'Sales Tax — 6%', rate:6, name:'Sales Tax'},
+    {v:'us7', label:'Sales Tax — 7%', rate:7, name:'Sales Tax'},
+    {v:'us825', label:'Sales Tax — 8.25%', rate:8.25, name:'Sales Tax'},
+    {v:'us1025', label:'Sales Tax — 10.25%', rate:10.25, name:'Sales Tax'}
+  ],
+  UK:[
+    {v:'vat20', label:'VAT — 20% (standard)', rate:20, name:'VAT'},
+    {v:'vat5', label:'VAT — 5% (reduced)', rate:5, name:'VAT'},
+    {v:'vat0', label:'VAT — 0% (zero-rated)', rate:0, name:'VAT'},
+    {v:'none', label:'No tax — 0%', rate:0, name:'VAT'}
+  ],
+  CA:[
+    {v:'gst5', label:'GST only — 5%', rate:5, name:'GST'},
+    {v:'hst13', label:'HST (Ontario) — 13%', rate:13, name:'HST'},
+    {v:'hst15', label:'HST (Atlantic) — 15%', rate:15, name:'HST'},
+    {v:'gstpst12', label:'GST + PST (BC) — 12%', rate:12, name:'GST + PST'},
+    {v:'none', label:'No tax — 0%', rate:0, name:'GST/HST'}
+  ],
+  AU:[
+    {v:'gst10', label:'GST — 10%', rate:10, name:'GST'},
+    {v:'gst0', label:'GST-free — 0%', rate:0, name:'GST'},
+    {v:'none', label:'No tax — 0%', rate:0, name:'GST'}
+  ]
+};
+function allDefaultNotes(){
+  return Object.keys(COUNTRY_PROFILES).map(function(k){ return COUNTRY_PROFILES[k].notes; });
+}
+function buildTaxPresets(country, keepValue){
+  var sel=$('taxPreset'); var prev=keepValue?sel.value:null;
+  sel.innerHTML='';
+  (TAX_PRESETS_BY_COUNTRY[country]||TAX_PRESETS_BY_COUNTRY.US).forEach(function(p){
+    var o=document.createElement('option'); o.value=p.v; o.textContent=p.label; sel.appendChild(o);
+  });
+  var c=document.createElement('option'); c.value='custom'; c.textContent='Custom rate'; sel.appendChild(c);
+  if(prev && sel.querySelector('option[value="'+prev+'"]')) sel.value=prev;
+}
+function findPreset(country, v){
+  var list=TAX_PRESETS_BY_COUNTRY[country]||[];
+  for(var i=0;i<list.length;i++){ if(list[i].v===v) return list[i]; }
+  return null;
+}
+function syncCountryUI(country){
+  var p=COUNTRY_PROFILES[country]; if(!p) return;
+  $('bizTaxLabel').textContent=p.taxIdLabel;
+  $('bizTax').placeholder=p.taxIdPlaceholder;
+  $('bizAddrHint').textContent='Format: '+p.addrFormat;
+  $('cliAddrHint').textContent='Format: '+p.addrFormat;
+  $('countryNote').innerHTML=p.flag+' <b>'+p.name+':</b> '+esc(p.note);
+  $('taxHint').textContent=p.taxHint;
+}
+function applyCountry(country, opts){
+  opts=opts||{};
+  var p=COUNTRY_PROFILES[country]; if(!p) return;
+  syncCountryUI(country);
+  buildTaxPresets(country);
+  if(!opts.keepCurrency) $('invCurrency').value=p.currency;
+  if(!opts.keepTax){
+    var preset=findPreset(country, p.defaultPreset) || (TAX_PRESETS_BY_COUNTRY[country]||[])[0];
+    if(preset){ $('taxPreset').value=preset.v; $('taxRate').value=preset.rate; $('taxName').value=preset.name; }
+  }
+  if(!opts.keepNotes){
+    var curNotes=$('invNotes').value;
+    if(!curNotes.trim() || allDefaultNotes().indexOf(curNotes)>=0) $('invNotes').value=p.notes;
+  }
+  render();
+}
 function applyTerms(){
   var days=parseInt($('payTerms').value,10); if(isNaN(days)) return;
   var base=$('invDate').value?new Date($('invDate').value+'T00:00:00'):new Date();
@@ -497,19 +608,19 @@ function calc(){
 /* Clients UI */
 function renderClients(){
   var sel=$('clientSelect'); var cur=sel.value;
-  sel.innerHTML='<option value="">— Naya client —</option>';
+  sel.innerHTML='<option value="">— New client —</option>';
   clients.forEach(function(c,i){ var o=document.createElement('option'); o.value=i; o.textContent=c.name+(c.person?' · '+c.person:''); sel.appendChild(o); });
   if(cur!=='' && clients[cur]) sel.value=cur;
   $('clientCountBadge').textContent=clients.length+' saved';
   var list=$('clientList'); list.innerHTML='';
-  if(!clients.length){ list.innerHTML='<div class="empty">Abhi koi client saved nahi hai. Upar details bhar ke “Save client” dabao.</div>'; return; }
+  if(!clients.length){ list.innerHTML='<div class="empty">No clients saved yet. Fill in the details above and press “Save client”.</div>'; return; }
   clients.forEach(function(c,i){
     var d=document.createElement('div'); d.className='client-card';
     d.innerHTML='<div><b>'+esc(c.name)+'</b><span>'+esc(c.person||'')+(c.email?' · '+esc(c.email):'')+'</span></div>';
     var b=document.createElement('button'); b.className='btn btn-primary btn-sm'; b.textContent='Use'; b.type='button';
     b.onclick=function(){ loadClient(i); };
     var del=document.createElement('button'); del.className='btn btn-ghost btn-sm'; del.textContent='✕'; del.type='button';
-    del.onclick=function(){ clients.splice(i,1); renderClients(); showToast('Client hata diya gaya'); };
+    del.onclick=function(){ clients.splice(i,1); renderClients(); showToast('Client removed'); };
     var acts=document.createElement('div'); acts.style.display='flex'; acts.style.gap='6px'; acts.appendChild(b); acts.appendChild(del);
     d.appendChild(acts); list.appendChild(d);
   });
@@ -524,13 +635,13 @@ function loadClient(i){
 function renderHistory(){
   var body=$('historyBody');
   updateStats();
-  if(!invHistory.length){ body.innerHTML='<div class="empty">Abhi koi invoice save nahi hua. Upar “Save invoice” dabane par yahan list banegi — client, amount aur status ke saath.</div>'; return; }
+  if(!invHistory.length){ body.innerHTML='<div class="empty">No invoices saved yet. Press “Save invoice” above and your list will appear here — with client, amount and status.</div>'; return; }
   var html='<div style="overflow-x:auto"><table class="hist-table"><thead><tr><th>Invoice</th><th>Client</th><th>Date</th><th>Status</th><th style="text-align:right">Amount</th><th></th></tr></thead><tbody>';
   invHistory.forEach(function(h,i){
     var hs=effStatus(h.status, h.due, h.balance!=null?h.balance:h.total);
     var bc=hs==='Paid'?'badge-paid':hs==='Sent'?'badge-sent':hs==='Overdue'?'badge-overdue':'badge-draft';
     var late = hs==='Overdue' ? ' <span style="color:#b91c1c;font-size:12px;font-weight:700">'+daysLate(h.due)+'d late</span>' : '';
-    html+='<tr><td data-l="Invoice"><b>'+esc(h.no)+'</b></td><td data-l="Client">'+esc(h.client)+'</td><td data-l="Date">'+esc(h.date)+'</td><td data-l="Status"><span class="badge '+bc+'">'+esc(hs)+'</span>'+late+'</td><td data-l="Amount" style="text-align:right"><b>'+fmtCur(h.total, h.currency||'INR')+'</b></td><td><button class="btn btn-ghost btn-sm" type="button" data-load="'+i+'">Load</button></td></tr>';
+    html+='<tr><td data-l="Invoice"><b>'+esc(h.no)+'</b></td><td data-l="Client">'+esc(h.client)+'</td><td data-l="Date">'+esc(h.date)+'</td><td data-l="Status"><span class="badge '+bc+'">'+esc(hs)+'</span>'+late+'</td><td data-l="Amount" style="text-align:right"><b>'+fmtCur(h.total, h.currency||'USD')+'</b></td><td><button class="btn btn-ghost btn-sm" type="button" data-load="'+i+'">Load</button></td></tr>';
   });
   html+='</tbody></table></div>';
   body.innerHTML=html;
@@ -538,32 +649,39 @@ function renderHistory(){
 }
 function snapshot(){
   var c=calc();
-  return { no:$('invNo').value, date:$('invDate').value, due:$('invDue').value, currency:$('invCurrency').value, status:$('invStatus').value,
+  return { no:$('invNo').value, date:fmtDate($('invDate').value), due:$('invDue').value, currency:$('invCurrency').value, status:$('invStatus').value,
     client:$('cliName').value, total:c.total, paid:c.paid, balance:c.balance, data: collectForm() };
 }
 function collectForm(){
   var o={};
-  ['bizName','bizTag','bizEmail','bizPhone','bizAddr','bizTax','bizLogo','cliName','cliPerson','cliEmail','cliPhone','cliAddr','invNo','invDate','invDue','invCurrency','invStatus','payTerms','taxPreset','taxRate','taxName','discPct','shipping','paidAmt','invNotes','invTerms'].forEach(function(id){ o[id]=$(id).value; });
+  ['bizCountry','bizName','bizTag','bizEmail','bizPhone','bizAddr','bizTax','bizLogo','cliName','cliPerson','cliEmail','cliPhone','cliAddr','invNo','invDate','invDue','invCurrency','invStatus','payTerms','taxPreset','taxRate','taxName','discPct','shipping','paidAmt','invNotes','invTerms'].forEach(function(id){ o[id]=$(id).value; });
   o.items=getItems(); o.brand=brandColor; o.tpl=$('paper').className;
   return o;
 }
 function applyForm(o){
+  if(o.bizCountry && COUNTRY_PROFILES[o.bizCountry]){
+    $('bizCountry').value=o.bizCountry;
+    syncCountryUI(o.bizCountry);
+    buildTaxPresets(o.bizCountry);
+  }
   Object.keys(o).forEach(function(k){ if($(k) && typeof o[k]==='string') $(k).value=o[k]; });
   if(o.brand){ brandColor=o.brand; document.querySelectorAll('.swatch').forEach(function(s){ s.classList.toggle('active', s.getAttribute('data-color')===brandColor); }); }
+  if(o.tpl){ $('paper').className=o.tpl; var tplName=o.tpl.replace('invoice-paper ',''); document.querySelectorAll('.tmpl').forEach(function(t){ t.classList.toggle('active', t.getAttribute('data-tpl')===tplName); }); }
   $('items').innerHTML=''; (o.items&&o.items.length?o.items:[{desc:'',qty:1,rate:0}]).forEach(function(i){ addItem(i.desc,i.qty,i.rate); });
   render();
 }
-function loadInvoice(i){ var h=invHistory[i]; if(!h) return; applyForm(h.data); window.scrollTo({top:0,behavior:'smooth'}); showToast(h.no+' load ho gaya'); }
+function loadInvoice(i){ var h=invHistory[i]; if(!h) return; applyForm(h.data); window.scrollTo({top:0,behavior:'smooth'}); showToast(h.no+' loaded'); }
 
 /* Render preview */
 function render(){
   var c=calc();
+  var taxIdLabel=(COUNTRY_PROFILES[$('bizCountry').value]||COUNTRY_PROFILES.US).taxIdLabel;
   $('pLogo').textContent=($('bizLogo').value||'—').toUpperCase(); $('pLogo').style.background=brandColor;
   $('pBizName').textContent=$('bizName').value||'Your Business';
   $('pBizTag').textContent=$('bizTag').value||'';
   $('pBizAddr').textContent=$('bizAddr').value||'';
   $('pBizContact').textContent=[$('bizEmail').value,$('bizPhone').value].filter(Boolean).join(' · ');
-  $('pBizTax').textContent=$('bizTax').value?('Tax ID: '+$('bizTax').value):'';
+  $('pBizTax').textContent=$('bizTax').value?(taxIdLabel+': '+$('bizTax').value):'';
   $('paper').style.setProperty('--brand', brandColor);
   $('pTitle').style.color=brandColor;
   $('pInvNo').textContent=$('invNo').value||'—';
@@ -579,7 +697,7 @@ function render(){
   $('pDueBig').textContent=fmt(c.balance);
   $('pDueNote').textContent=c.paid>0?('Total '+fmt(c.total)+' · Paid '+fmt(c.paid)):'Total '+fmt(c.total);
   var tb=$('pItems'); tb.innerHTML='';
-  if(!c.items.length){ tb.innerHTML='<tr><td colspan="4" style="color:#999;text-align:center;padding:20px">Items add karo — yahan list dikhegi</td></tr>'; }
+  if(!c.items.length){ tb.innerHTML='<tr><td colspan="4" style="color:#999;text-align:center;padding:20px">Add items — they will appear here</td></tr>'; }
   c.items.forEach(function(i){
     var tr=document.createElement('tr');
     tr.innerHTML='<td>'+esc(i.desc)+'</td><td class="r">'+i.qty+'</td><td class="r">'+fmt(i.rate)+'</td><td class="r"><b>'+fmt(i.amt)+'</b></td>';
@@ -588,22 +706,19 @@ function render(){
   $('pSub').textContent=fmt(c.sub);
   $('pDiscRow').style.display=c.disc>0?'flex':'none'; $('pDisc').textContent='− '+fmt(c.disc);
   var tName=($('taxName').value||'Tax').trim()||'Tax'; var tRate=num('taxRate');
-  var isGst = tName.toUpperCase()==='GST' && tRate>0;
-  $('pTaxRow').style.display=isGst?'none':'flex';
+  $('pTaxRow').style.display='flex';
   $('pTaxLabel').textContent=tName+' ('+tRate+'%)'; $('pTax').textContent=fmt(c.tax);
-  $('pCgstRow').style.display=isGst?'flex':'none'; $('pSgstRow').style.display=isGst?'flex':'none';
-  if(isGst){ var half=tRate/2; $('pCgstLabel').textContent='CGST ('+half+'%)'; $('pSgstLabel').textContent='SGST ('+half+'%)'; $('pCgst').textContent=fmt(c.tax/2); $('pSgst').textContent=fmt(c.tax/2); }
   $('pShipRow').style.display=c.ship>0?'flex':'none'; $('pShip').textContent=fmt(c.ship);
   $('pTotal').textContent=fmt(c.total); $('pPaid').textContent=fmt(c.paid); $('pBalance').textContent=fmt(c.balance);
   $('pWords').textContent=c.total>0?('Amount in words: '+wordsFor(c.total)+' only'):'';
   $('pNotes').textContent=$('invNotes').value||'';
   $('pTerms').textContent=$('invTerms').value||'';
-  renderHistoryStatsOnly(c);
+  updateStats();
 }
 function updateStats(){
   // Stats count ONLY saved invoices in the currently selected currency — the live invoice joins them when you press "Save invoice".
   var cur=$('invCurrency').value;
-  var list=invHistory.filter(function(h){ return (h.currency||'INR')===cur; });
+  var list=invHistory.filter(function(h){ return (h.currency||'USD')===cur; });
   var billed=list.reduce(function(s,h){return s+h.total},0);
   var paidSum=list.filter(function(h){return h.status==='Paid'}).reduce(function(s,h){return s+h.total},0);
   var overdue=list.filter(function(h){ return effStatus(h.status, h.due, h.balance!=null?h.balance:h.total)==='Overdue'; }).length;
@@ -614,19 +729,20 @@ function updateStats(){
   $('statDueLabel').textContent = overdue>0 ? ('Outstanding · '+overdue+' overdue') : 'Outstanding · saved';
   $('statDueLabel').style.color = overdue>0 ? '#b91c1c' : '';
 }
-function renderHistoryStatsOnly(c){ updateStats(); }
 
 /* Events */
-['bizName','bizTag','bizEmail','bizPhone','bizAddr','bizTax','bizLogo','cliName','cliPerson','cliEmail','cliPhone','cliAddr','invNo','invDate','invDue','invCurrency','invStatus','payTerms','taxPreset','taxRate','taxName','discPct','shipping','paidAmt','invNotes','invTerms'].forEach(function(id){
+['bizName','bizTag','bizEmail','bizPhone','bizAddr','bizTax','bizLogo','cliName','cliPerson','cliEmail','cliPhone','cliAddr','invNo','invDate','invDue','invCurrency','invStatus','discPct','shipping','paidAmt','invNotes','invTerms'].forEach(function(id){
   $(id).addEventListener('input', render); $(id).addEventListener('change', render);
 });
+$('bizCountry').addEventListener('change', function(){ applyCountry(this.value); showToast(COUNTRY_PROFILES[this.value].name+' selected — currency, tax, dates and address format updated'); });
 $('taxPreset').addEventListener('change', function(){
-  var p=TAX_PRESETS[this.value];
+  var p=findPreset($('bizCountry').value, this.value);
   if(p){ $('taxRate').value=p.rate; $('taxName').value=p.name; render(); }
 });
-$('taxRate').addEventListener('input', function(){ $('taxPreset').value='custom'; });
+$('taxRate').addEventListener('input', function(){ $('taxPreset').value='custom'; render(); });
+$('taxName').addEventListener('input', render);
 $('payTerms').addEventListener('change', applyTerms);
-$('invDate').addEventListener('change', function(){ if($('payTerms').value!=='') applyTerms(); });
+$('invDate').addEventListener('change', function(){ if($('payTerms').value!=='') applyTerms(); else render(); });
 $('swatches').addEventListener('click', function(e){
   var b=e.target.closest('.swatch'); if(!b) return;
   brandColor=b.getAttribute('data-color');
@@ -640,29 +756,29 @@ $('templates').addEventListener('click', function(e){
 $('addItemBtn').onclick=function(){ addItem('',1,0); render(); var rows=document.querySelectorAll('#items .it-desc'); rows[rows.length-1].focus(); };
 $('clientSelect').onchange=function(){ if(this.value!=='') loadClient(parseInt(this.value)); };
 $('saveClientBtn').onclick=function(){
-  var name=$('cliName').value.trim(); if(!name){ showToast('Pehle client ka naam bharo'); return; }
+  var name=$('cliName').value.trim(); if(!name){ showToast('Enter the client name first'); return; }
   clients.push({name:name, person:$('cliPerson').value.trim(), email:$('cliEmail').value.trim(), phone:$('cliPhone').value.trim(), addr:$('cliAddr').value});
-  renderClients(); showToast(name+' client book me save ho gaya ('+clients.length+' clients)');
+  renderClients(); showToast(name+' saved to the client book ('+clients.length+' clients)');
 };
 $('clearClientBtn').onclick=function(){ ['cliName','cliPerson','cliEmail','cliPhone','cliAddr'].forEach(function(id){$(id).value=''}); $('clientSelect').value=''; render(); };
 $('saveInvBtn').onclick=function(){
   var s=snapshot();
   var idx=invHistory.findIndex(function(h){return h.no===s.no});
   if(idx>=0) invHistory[idx]=s; else invHistory.push(s);
-  renderHistory(); showToast(s.no+' save ho gaya — history me '+invHistory.length+' invoice(s)');
+  renderHistory(); showToast(s.no+' saved — '+invHistory.length+' invoice(s) in history');
 };
 $('newInvBtn').onclick=function(){
   $('invNo').value=nextInvNo();
   $('items').innerHTML=''; addItem('',1,0);
   $('discPct').value=0; $('shipping').value=0; $('paidAmt').value=0; $('invStatus').value='Draft';
   var t=new Date(); $('invDate').value=t.toISOString().slice(0,10);
-  if($('payTerms').value!==''){ applyTerms(); } else { var d=new Date(Date.now()+15*864e5); $('invDue').value=d.toISOString().slice(0,10); }
-  render(); window.scrollTo({top:0,behavior:'smooth'}); showToast('Naya invoice '+$('invNo').value+' taiyaar hai');
+  if($('payTerms').value!==''){ applyTerms(); } else { var d=new Date(Date.now()+30*864e5); $('invDue').value=d.toISOString().slice(0,10); }
+  render(); window.scrollTo({top:0,behavior:'smooth'}); showToast('New invoice '+$('invNo').value+' is ready');
 };
 $('copyBtn').onclick=function(){
   var c=calc();
   var txt='Invoice '+$('invNo').value+' · '+($('cliName').value||'Client')+' · Total: '+fmt(c.total)+' · Balance due: '+fmt(c.balance)+' · Due: '+fmtDate($('invDue').value)+' · Status: '+effStatus($('invStatus').value, $('invDue').value, c.balance);
-  if(navigator.clipboard){ navigator.clipboard.writeText(txt).then(function(){ showToast('Invoice summary copy ho gaya — WhatsApp/email par paste kar sakte ho'); }); }
+  if(navigator.clipboard){ navigator.clipboard.writeText(txt).then(function(){ showToast('Invoice summary copied — paste it into an email or message'); }); }
   else showToast(txt);
 };
 function loadPdfLib(cb){
@@ -674,9 +790,9 @@ function loadPdfLib(cb){
   document.head.appendChild(s);
 }
 $('pdfBtn').onclick=function(){
-  var btn=this; var oldLabel=btn.textContent; btn.textContent='PDF ban raha hai…'; btn.disabled=true;
+  var btn=this; var oldLabel=btn.textContent; btn.textContent='Building PDF…'; btn.disabled=true;
   loadPdfLib(function(ok){
-    if(!ok){ showToast('PDF library load nahi hui — internet check karke dobara try karo'); btn.textContent=oldLabel; btn.disabled=false; return; }
+    if(!ok){ showToast('The PDF library failed to load — check your connection and try again'); btn.textContent=oldLabel; btn.disabled=false; return; }
     // Render from a fixed A4-width clone so the PDF looks identical on phone and desktop.
     var holder=document.createElement('div');
     holder.style.cssText='position:fixed;left:-10000px;top:0;width:794px;background:#ffffff;z-index:-1';
@@ -686,8 +802,8 @@ $('pdfBtn').onclick=function(){
     holder.appendChild(clone); document.body.appendChild(holder);
     var opt={ margin:6, filename:($('invNo').value||'invoice')+'-'+(($('cliName').value||'client').replace(/\s+/g,'-'))+'.pdf', image:{type:'jpeg',quality:0.98}, html2canvas:{scale:2,useCORS:true,backgroundColor:'#ffffff',width:794,windowWidth:794}, jsPDF:{unit:'mm',format:'a4',orientation:'portrait'} };
     html2pdf().set(opt).from(clone).save()
-      .then(function(){ showToast('PDF download ho gaya ✓'); })
-      .catch(function(){ showToast('PDF nahi bana — dobara try karo'); })
+      .then(function(){ showToast('PDF downloaded ✓'); })
+      .catch(function(){ showToast('PDF could not be created — please try again'); })
       .finally(function(){ holder.remove(); btn.textContent=oldLabel; btn.disabled=false; });
   });
 };
@@ -696,10 +812,12 @@ document.addEventListener('keydown', function(e){ if((e.ctrlKey||e.metaKey) && e
 /* Init */
 (function init(){
   var t=new Date(); $('invDate').value=t.toISOString().slice(0,10);
-  var d=new Date(Date.now()+15*864e5); $('invDue').value=d.toISOString().slice(0,10);
-  addItem('Logo design + brand kit', 1, 15000);
-  addItem('Menu design & printing (100 pcs)', 100, 85);
-  addItem('Social media post pack (12 posts)', 1, 6000);
+  var d=new Date(Date.now()+30*864e5); $('invDue').value=d.toISOString().slice(0,10);
+  addItem('Logo design + brand identity kit', 1, 850);
+  addItem('Landing page design & build', 1, 1200);
+  addItem('Social media template pack (12 posts)', 1, 450);
+  buildTaxPresets('US'); $('taxPreset').value='us825';
+  syncCountryUI('US');
   renderClients(); render(); renderHistory();
 })();
 </script>
