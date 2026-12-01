@@ -10743,5 +10743,26 @@
   "category": "Developer/SEO",
   "status": "new",
   "url": "tools/h1-checker.html"
+ },
+ {
+  "slug": "invitation-maker",
+  "name": "Invitation Maker",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/invitation-maker.html"
+ },
+ {
+  "slug": "invoice-generator-pro",
+  "name": "Invoice Generator Pro",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/invoice-generator-pro.html"
+ },
+ {
+  "slug": "pdf-tools-pro",
+  "name": "PDF Tools Pro",
+  "category": "Image & PDF",
+  "status": "new",
+  "url": "tools/pdf-tools-pro.html"
  }
 ]
