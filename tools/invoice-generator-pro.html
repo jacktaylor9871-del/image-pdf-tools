@@ -6,6 +6,15 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <title>Invoice Generator Pro — Branded Invoices for Small Business</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JZN7KZRTVC');
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
@@ -165,24 +174,16 @@ table.inv-table .r{text-align:right}
 .country-note{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13.5px;margin-bottom:14px}
 .country-note b{color:var(--ink)}
 </style>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-JZN7KZRTVC');
-</script>
 </head>
 <body>
-<a href="https://jacktaylor9871-del.github.io/image-pdf-tools/" style="display:inline-block;margin:14px 16px 0;padding:9px 16px;background:#2563eb;color:#fff;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px;">&#8592; All tools</a>
 <div class="wrap">
+  <a href="https://jacktaylor9871-del.github.io/image-pdf-tools/" style="display:inline-block;margin-bottom:14px;font-weight:700;color:var(--accent);text-decoration:none">← All tools</a>
   <header class="topbar">
     <div>
       <h1>Invoice Generator <span>Pro</span></h1>
-      <p>Branded invoices for freelancers and small businesses in the US, UK, Canada &amp; Australia — fill in the details, watch the live preview, and download a polished PDF in one click. Correct local tax, currency, date and address formats for each country.</p>
+      <p>Branded invoices for freelancers and small businesses worldwide — United States, India, United Kingdom, Canada, Australia, Germany, France, UAE, Singapore, Japan, New Zealand and more. Fill in the details, watch the live preview, and download a polished PDF in one click. Correct local tax, currency, date and address formats for each country.</p>
     </div>
-    <div class="price-pill"><div><strong>100% Free</strong><small>all features unlocked</small></div><span style="font-size:22px">◆</span><div><small style="opacity:1;font-size:12px;max-width:150px">Free for now — no payment,<br>no sign-up needed.</small></div></div>
+    <div class="price-pill"><div><strong>$0</strong><small>100% free — for now</small></div><span style="font-size:22px">◆</span><div><small style="opacity:1;font-size:12px;max-width:150px">All features unlocked.<br>No payment, no sign-up.</small></div></div>
   </header>
 
   <div class="stats">
@@ -202,9 +203,16 @@ gtag('config', 'G-JZN7KZRTVC');
             <label for="bizCountry">Country</label>
             <select id="bizCountry">
               <option value="US" selected>United States — USD ($)</option>
+              <option value="IN">India — INR (₹)</option>
               <option value="UK">United Kingdom — GBP (£)</option>
               <option value="CA">Canada — CAD (C$)</option>
               <option value="AU">Australia — AUD (A$)</option>
+              <option value="DE">Germany — EUR (€)</option>
+              <option value="FR">France — EUR (€)</option>
+              <option value="AE">UAE — AED (د.إ)</option>
+              <option value="SG">Singapore — SGD (S$)</option>
+              <option value="JP">Japan — JPY (¥)</option>
+              <option value="NZ">New Zealand — NZD (NZ$)</option>
             </select>
           </div>
           <div class="country-note" id="countryNote">🇺🇸 <b>United States:</b> USD, Sales Tax, dates as MM/DD/YYYY, addresses as City, ST ZIP.</div>
@@ -280,7 +288,7 @@ United States</textarea><p class="hint" id="cliAddrHint">Format: Street address,
           </div>
           <div class="grid3">
             <div class="field"><label>Due date</label><input id="invDue" type="date"></div>
-            <div class="field"><label>Currency</label><select id="invCurrency"><option value="USD" selected>USD — $</option><option value="GBP">GBP — £</option><option value="CAD">CAD — C$</option><option value="AUD">AUD — A$</option><option value="EUR">EUR — €</option></select></div>
+            <div class="field"><label>Currency</label><select id="invCurrency"><option value="USD" selected>USD — $</option><option value="INR">INR — ₹</option><option value="GBP">GBP — £</option><option value="CAD">CAD — C$</option><option value="AUD">AUD — A$</option><option value="EUR">EUR — €</option><option value="AED">AED — د.إ</option><option value="SGD">SGD — S$</option><option value="JPY">JPY — ¥</option><option value="NZD">NZD — NZ$</option></select></div>
             <div class="field"><label>Status</label><select id="invStatus"><option value="Draft">Draft</option><option value="Sent" selected>Sent</option><option value="Paid">Paid</option></select></div>
           </div>
           <p class="hint" style="margin:-2px 0 12px">Once the due date passes, an unpaid invoice automatically shows as <b>Overdue</b> — no manual status change needed. Pressing “New invoice” also moves the invoice number to the next one automatically. Currency follows the country selected above; you can override it here if you bill a foreign client.</p>
@@ -355,6 +363,7 @@ Thank you for your business!</textarea></div>
           <div><span>Subtotal</span><b id="pSub">$0</b></div>
           <div id="pDiscRow"><span>Discount</span><b id="pDisc">− $0</b></div>
           <div id="pTaxRow"><span id="pTaxLabel">Sales Tax (8.25%)</span><b id="pTax">$0</b></div>
+          <div id="pTaxRowB" style="display:none"><span id="pTaxLabelB">SGST (9%)</span><b id="pTaxB">$0</b></div>
           <div id="pShipRow"><span>Shipping</span><b id="pShip">$0</b></div>
           <div class="grand"><span>Total</span><span id="pTotal">$0</span></div>
           <div><span>Paid</span><b id="pPaid">$0</b></div>
@@ -371,22 +380,19 @@ Thank you for your business!</textarea></div>
         <div class="panel-body" id="historyBody"></div>
       </section>
 
-      <div class="pro">
+      <div class="pro" style="background:var(--accent);color:#fff">
         <div>
-          <h3>100% free — for now</h3>
-          <p style="margin:0;opacity:.85">This tool is completely free for now — all 5 templates, PDF download, auto invoice numbers, country tax presets (US Sales Tax, UK VAT, Canada GST/HST, Australia GST) and the client book, with no payment. Paid plans may return once views start coming in.</p>
-          <ul>
-            <li><b>Free:</b> All 5 templates, PDF download, auto invoice numbers, country tax presets, client book</li>
-            <li><b>Note:</b> The client book and invoice history are for this session only — they reset when the page is closed. Permanent records need a server version later.</li>
-          </ul>
+          <h3 style="color:#fff">100% free — for now</h3>
+          <p style="margin:0;opacity:.9">Every feature on this page is free while the hub grows: 5 templates, PDF download, auto invoice numbers, country tax presets for 11 countries (US Sales Tax, India GST with CGST/SGST, UK VAT, Canada GST/HST, Australia GST, German MwSt., French TVA, UAE VAT, Singapore GST, Japan Consumption Tax, NZ GST), unlimited clients &amp; invoices, recurring invoices, payment reminders, multi-currency reports and data export (CSV).</p>
+          <p style="font-size:13px;opacity:.85;margin-top:12px">Note: Client book &amp; invoice history are saved in this session only — closing the page resets them. No payment, no sign-up.</p>
         </div>
-        <div class="price-card">
-          <div style="font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.7">Free for now</div>
+        <div class="price-card" style="background:rgba(255,255,255,.12);color:#fff">
+          <div style="font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.8">Free · No subscription</div>
           <div class="big" style="margin:10px 0 2px">$0</div>
-          <div style="opacity:.8">All features unlocked</div>
-          <div style="margin:16px 0;height:1px;background:currentColor;opacity:.15"></div>
-          <div style="text-align:left;font-size:14px;line-height:1.9">&#10003; Unlimited invoices<br>&#10003; Unlimited clients<br>&#10003; All templates + logo<br>&#10003; PDF download included</div>
+          <div style="opacity:.9">Everything unlocked</div>
         </div>
+      </div>
+      </div>
     </div>
   </div>
 
@@ -400,19 +406,21 @@ var clients = [
   {name:'Bluebird Coffee Co.', person:'Sarah Mitchell', email:'sarah@bluebirdcoffee.com', phone:'+1 (512) 555-0193', addr:'1200 E 6th Street\nAustin, TX 78702\nUnited States'},
   {name:'Harbour & Finch Ltd', person:'James Whitfield', email:'james@harbourfinch.co.uk', phone:'+44 20 7946 0821', addr:'21 Clerkenwell Green\nLondon EC1R 0DP\nUnited Kingdom'},
   {name:'Northwind Outfitters', person:'Emily Tremblay', email:'emily@northwindoutfitters.ca', phone:'+1 (416) 555-0138', addr:'88 Queen Street West\nToronto, ON M5H 2N2\nCanada'},
-  {name:'Coastal Realty Group', person:"Liam O'Connor", email:'liam@coastalrealty.com.au', phone:'+61 2 5550 1473', addr:'14 Martin Place\nSydney NSW 2000\nAustralia'}
+  {name:'Coastal Realty Group', person:"Liam O'Connor", email:'liam@coastalrealty.com.au', phone:'+61 2 5550 1473', addr:'14 Martin Place\nSydney NSW 2000\nAustralia'},
+  {name:'Sharma Textiles Pvt Ltd', person:'Priya Sharma', email:'priya@sharmatextiles.in', phone:'+91 98200 12345', addr:'42 Linking Road, Bandra West\nMumbai, Maharashtra 400050\nIndia'},
+  {name:'Bergmann Media GmbH', person:'Jonas Weber', email:'jonas@bergmannmedia.de', phone:'+49 30 5550 2214', addr:'Torstraße 101\n10119 Berlin\nGermany'}
 ];
 var invHistory = [];
 
 function $(id){ return document.getElementById(id); }
 function num(id){ var v = parseFloat($(id).value); return isNaN(v)?0:v; }
-var LOCALES={USD:'en-US',GBP:'en-GB',CAD:'en-CA',AUD:'en-AU',EUR:'en-IE'};
+var LOCALES={USD:'en-US',INR:'en-IN',GBP:'en-GB',CAD:'en-CA',AUD:'en-AU',EUR:'en-IE',AED:'en-AE',SGD:'en-SG',JPY:'en-JP',NZD:'en-NZ'};
 function fmtCur(n, cur){
   try{ return new Intl.NumberFormat(LOCALES[cur]||'en-US',{style:'currency',currency:cur,maximumFractionDigits:2}).format(n); }
   catch(e){ return cur+' '+n.toFixed(2); }
 }
 function fmt(n){ return fmtCur(n, $('invCurrency').value); }
-/* Tier 1 date formats: US = MM/DD/YYYY · UK & Australia = DD/MM/YYYY · Canada = YYYY-MM-DD */
+/* Date formats per country: US = MM/DD/YYYY · Canada = YYYY-MM-DD · Germany = DD.MM.YYYY · Japan = YYYY/MM/DD · India, UK, Australia, France, UAE, Singapore & NZ = DD/MM/YYYY */
 function fmtDate(v){
   if(!v) return '—';
   var p=v.split('-'); if(p.length!==3) return v;
@@ -420,7 +428,9 @@ function fmtDate(v){
   var c=$('bizCountry') ? $('bizCountry').value : 'US';
   if(c==='US') return m+'/'+d+'/'+y;
   if(c==='CA') return y+'-'+m+'-'+d;
-  return d+'/'+m+'/'+y; /* UK, AU */
+  if(c==='DE') return d+'.'+m+'.'+y;
+  if(c==='JP') return y+'/'+m+'/'+d;
+  return d+'/'+m+'/'+y; /* IN, UK, AU, FR, AE, SG, NZ */
 }
 function showToast(msg){ var t=$('toast'); t.textContent=msg; t.classList.add('show'); setTimeout(function(){t.classList.remove('show')},3400); }
 function esc(s){ return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
@@ -436,12 +446,33 @@ function inWordsWest(n){
   if(m) parts.push(three(m)+' Million'); if(th) parts.push(three(th)+' Thousand'); if(rest) parts.push(three(rest));
   return parts.join(' ');
 }
+/* Number to words (Indian system — lakh / crore, used for INR) */
+function inWordsIndian(n){
+  var ones=['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen'];
+  var tens=['','','Twenty','Thirty','Forty','Fifty','Sixty','Seventy','Eighty','Ninety'];
+  function two(x){ return x<20?ones[x]:tens[Math.floor(x/10)]+(x%10?' '+ones[x%10]:''); }
+  function three(x){ var h=Math.floor(x/100), r=x%100; return (h?ones[h]+' Hundred'+(r?' ':''):'')+(r?two(r):''); }
+  n=Math.round(n); if(n===0) return 'Zero';
+  var parts=[];
+  var cr=Math.floor(n/10000000); n%=10000000;
+  var lk=Math.floor(n/100000); n%=100000;
+  var th=Math.floor(n/1000); var rest=n%1000;
+  if(cr) parts.push(three(cr)+' Crore'); if(lk) parts.push(two(lk)+' Lakh'); if(th) parts.push(two(th)+' Thousand'); if(rest) parts.push(three(rest));
+  return parts.join(' ');
+}
 function wordsFor(n){
   var cur=$('invCurrency').value;
-  var units={USD:'US Dollars',GBP:'Pounds Sterling',CAD:'Canadian Dollars',AUD:'Australian Dollars',EUR:'Euros'};
+  var units={USD:'US Dollars',INR:'Indian Rupees',GBP:'Pounds Sterling',CAD:'Canadian Dollars',AUD:'Australian Dollars',EUR:'Euros',AED:'UAE Dirhams',SGD:'Singapore Dollars',JPY:'Japanese Yen',NZD:'New Zealand Dollars'};
+  if(cur==='INR') return inWordsIndian(n)+' '+(units[cur]||cur);
   return inWordsWest(n)+' '+(units[cur]||cur);
 }
-/* Overdue + auto-number helpers */
+/* Returns the split components (e.g. CGST + SGST) when the chosen preset splits the tax and the rate still matches it */
+function activeSplit(){
+  var v=$('taxPreset').value; if(!v || v==='custom') return null;
+  var p=findPreset($('bizCountry').value, v);
+  if(p && p.split && Math.abs(num('taxRate')-p.rate)<0.001) return p.split;
+  return null;
+}
 function effStatus(status, due, balance){
   if(status==='Paid') return 'Paid';
   if(due && balance>0){
@@ -472,6 +503,13 @@ var COUNTRY_PROFILES={
     taxHint:'United States: Sales Tax varies by state and city (0%–10.25%). The 8.25% default is a common combined rate — set the exact rate that applies to your sale.',
     defaultPreset:'us825',
     notes:'Payment by ACH transfer, wire or card.\nBank: First National Bank · Routing 111000025 · Account ••••4821\nThank you for your business!' },
+  IN:{ name:'India', flag:'🇮🇳', currency:'INR',
+    taxIdLabel:'GSTIN', taxIdPlaceholder:'e.g. 27AAKCS1234F1Z5',
+    addrFormat:'Street address, City, State PIN Code',
+    note:'INR (₹), GST 18% split as CGST 9% + SGST 9% for intra-state sales (IGST for inter-state), dates as DD/MM/YYYY, GSTIN shown on the invoice.',
+    taxHint:'India: GST slabs are 0%, 5%, 12%, 18% and 28%. For sales within the same state, GST splits into CGST + SGST (half each). For sales to another state, charge IGST at the full rate instead.',
+    defaultPreset:'gst18split',
+    notes:'Payment by UPI, NEFT or IMPS.\nUPI ID: summitstudio@okhdfcbank\nBank: HDFC Bank · IFSC: HDFC0001234 · Account ••••6789\nThank you for your business!' },
   UK:{ name:'United Kingdom', flag:'🇬🇧', currency:'GBP',
     taxIdLabel:'VAT Number', taxIdPlaceholder:'e.g. GB 842 1157 90',
     addrFormat:'Street address, Town/City, Postcode',
@@ -492,7 +530,49 @@ var COUNTRY_PROFILES={
     note:'AUD, GST at a flat 10%, dates as DD/MM/YYYY, addresses as City, State Postcode.',
     taxHint:'Australia: GST is a flat 10% on most goods and services. Some supplies are GST-free (0%), such as basic food, health and education.',
     defaultPreset:'gst10',
-    notes:'Payment by bank transfer or PayID.\nBSB: 062-184 · Account ••••5510\nPlease use the invoice number as your payment reference. Thank you!' }
+    notes:'Payment by bank transfer or PayID.\nBSB: 062-184 · Account ••••5510\nPlease use the invoice number as your payment reference. Thank you!' },
+  DE:{ name:'Germany', flag:'🇩🇪', currency:'EUR',
+    taxIdLabel:'VAT ID (USt-IdNr.)', taxIdPlaceholder:'e.g. DE 123456789',
+    addrFormat:'Street + house no., Postal Code City',
+    note:'EUR, VAT (MwSt.) at the standard 19% rate, dates as DD.MM.YYYY, addresses as Street, PLZ City.',
+    taxHint:'Germany: VAT (Mehrwertsteuer) standard rate is 19%. A reduced 7% rate applies to items such as books, food and public transport.',
+    defaultPreset:'vat19',
+    notes:'Payment by SEPA bank transfer.\nIBAN: DE89 3704 0044 0532 0130 00 · BIC: COBADEHDXXX\nPlease quote the invoice number as the payment reference. Thank you!' },
+  FR:{ name:'France', flag:'🇫🇷', currency:'EUR',
+    taxIdLabel:'SIRET / TVA Number', taxIdPlaceholder:'e.g. FR 12 34567890123',
+    addrFormat:'Street address, Postal Code City',
+    note:'EUR, VAT (TVA) at the standard 20% rate, dates as DD/MM/YYYY, addresses as Street, Code Postal Ville.',
+    taxHint:'France: TVA standard rate is 20%. Reduced rates of 10% and 5.5% apply to items such as restaurant meals, books and some renovation work.',
+    defaultPreset:'tva20',
+    notes:'Payment by SEPA bank transfer (virement).\nIBAN: FR76 3000 4000 3200 0100 1234 5678 943 · BIC: BNPAFRPP\nPlease quote the invoice number as the payment reference. Merci !' },
+  AE:{ name:'United Arab Emirates', flag:'🇦🇪', currency:'AED',
+    taxIdLabel:'TRN (Tax Registration No.)', taxIdPlaceholder:'e.g. 100200300400003',
+    addrFormat:'Building/Street, Area, Emirate',
+    note:'AED, VAT at the standard 5% rate, dates as DD/MM/YYYY, TRN shown on tax invoices.',
+    taxHint:'UAE: VAT is a flat 5% on most goods and services. Some supplies are zero-rated (0%), such as exports and international transport.',
+    defaultPreset:'vat5ae',
+    notes:'Payment by bank transfer.\nIBAN: AE07 0331 2345 6789 0123 456 · Bank: Emirates NBD\nPlease quote the invoice number as your payment reference. Thank you!' },
+  SG:{ name:'Singapore', flag:'🇸🇬', currency:'SGD',
+    taxIdLabel:'UEN / GST Reg. No.', taxIdPlaceholder:'e.g. 201912345K',
+    addrFormat:'Block/Street, Unit, Singapore Postal Code',
+    note:'SGD, GST at 9%, dates as DD/MM/YYYY, UEN / GST registration number shown on the invoice.',
+    taxHint:'Singapore: GST is 9% (since 1 January 2024). GST-registered businesses charge 9% on local sales; exports are zero-rated (0%).',
+    defaultPreset:'gst9sg',
+    notes:'Payment by PayNow or bank transfer.\nPayNow UEN: 201912345K · Bank: DBS Bank · Account ••••2210\nPlease quote the invoice number as your payment reference. Thank you!' },
+  JP:{ name:'Japan', flag:'🇯🇵', currency:'JPY',
+    taxIdLabel:'Registration No. (T-number)', taxIdPlaceholder:'e.g. T1234567890123',
+    addrFormat:'Postal Code, Prefecture, City, Street',
+    note:'JPY (¥, no decimals), Consumption Tax at 10%, dates as YYYY/MM/DD, qualified invoice registration number (T-number) shown.',
+    taxHint:'Japan: Consumption Tax standard rate is 10%. A reduced 8% rate applies to food, beverages and newspaper subscriptions.',
+    defaultPreset:'ct10',
+    notes:'Payment by bank transfer (furikomi).\nBank: MUFG Bank · Branch: Shinjuku · Account ••••3456\nTransfer fees are borne by the payer. Thank you!' },
+  NZ:{ name:'New Zealand', flag:'🇳🇿', currency:'NZD',
+    taxIdLabel:'GST Number', taxIdPlaceholder:'e.g. 12-345-678',
+    addrFormat:'Street address, Suburb, City Postcode',
+    note:'NZD, GST at a flat 15%, dates as DD/MM/YYYY, GST number shown on tax invoices.',
+    taxHint:'New Zealand: GST is a flat 15% on most goods and services. Exports and some financial services are zero-rated (0%).',
+    defaultPreset:'gst15nz',
+    notes:'Payment by bank transfer.\nBank: ANZ · Account: 01-0123-0045678-00\nPlease use the invoice number as your payment reference. Thank you!' }
 };
 var TAX_PRESETS_BY_COUNTRY={
   US:[
@@ -518,6 +598,46 @@ var TAX_PRESETS_BY_COUNTRY={
   AU:[
     {v:'gst10', label:'GST — 10%', rate:10, name:'GST'},
     {v:'gst0', label:'GST-free — 0%', rate:0, name:'GST'},
+    {v:'none', label:'No tax — 0%', rate:0, name:'GST'}
+  ],
+  IN:[
+    {v:'gst18split', label:'GST 18% — CGST 9% + SGST 9% (intra-state)', rate:18, name:'GST', split:[{name:'CGST',rate:9},{name:'SGST',rate:9}]},
+    {v:'igst18', label:'IGST — 18% (inter-state)', rate:18, name:'IGST'},
+    {v:'gst12split', label:'GST 12% — CGST 6% + SGST 6% (intra-state)', rate:12, name:'GST', split:[{name:'CGST',rate:6},{name:'SGST',rate:6}]},
+    {v:'igst12', label:'IGST — 12% (inter-state)', rate:12, name:'IGST'},
+    {v:'gst5split', label:'GST 5% — CGST 2.5% + SGST 2.5% (intra-state)', rate:5, name:'GST', split:[{name:'CGST',rate:2.5},{name:'SGST',rate:2.5}]},
+    {v:'gst28split', label:'GST 28% — CGST 14% + SGST 14% (intra-state)', rate:28, name:'GST', split:[{name:'CGST',rate:14},{name:'SGST',rate:14}]},
+    {v:'gst0in', label:'GST — 0% (exempt / nil-rated)', rate:0, name:'GST'}
+  ],
+  DE:[
+    {v:'vat19', label:'VAT (MwSt.) — 19% (standard)', rate:19, name:'VAT (MwSt.)'},
+    {v:'vat7', label:'VAT (MwSt.) — 7% (reduced)', rate:7, name:'VAT (MwSt.)'},
+    {v:'none', label:'No tax — 0%', rate:0, name:'VAT (MwSt.)'}
+  ],
+  FR:[
+    {v:'tva20', label:'TVA — 20% (standard)', rate:20, name:'TVA'},
+    {v:'tva10', label:'TVA — 10% (reduced)', rate:10, name:'TVA'},
+    {v:'tva55', label:'TVA — 5.5% (reduced)', rate:5.5, name:'TVA'},
+    {v:'none', label:'No tax — 0%', rate:0, name:'TVA'}
+  ],
+  AE:[
+    {v:'vat5ae', label:'VAT — 5% (standard)', rate:5, name:'VAT'},
+    {v:'vat0ae', label:'VAT — 0% (zero-rated)', rate:0, name:'VAT'},
+    {v:'none', label:'No tax — 0%', rate:0, name:'VAT'}
+  ],
+  SG:[
+    {v:'gst9sg', label:'GST — 9%', rate:9, name:'GST'},
+    {v:'gst0sg', label:'GST — 0% (zero-rated exports)', rate:0, name:'GST'},
+    {v:'none', label:'No tax — 0%', rate:0, name:'GST'}
+  ],
+  JP:[
+    {v:'ct10', label:'Consumption Tax — 10% (standard)', rate:10, name:'Consumption Tax'},
+    {v:'ct8', label:'Consumption Tax — 8% (reduced)', rate:8, name:'Consumption Tax'},
+    {v:'none', label:'No tax — 0%', rate:0, name:'Consumption Tax'}
+  ],
+  NZ:[
+    {v:'gst15nz', label:'GST — 15%', rate:15, name:'GST'},
+    {v:'gst0nz', label:'GST — 0% (zero-rated)', rate:0, name:'GST'},
     {v:'none', label:'No tax — 0%', rate:0, name:'GST'}
   ]
 };
@@ -707,7 +827,18 @@ function render(){
   $('pDiscRow').style.display=c.disc>0?'flex':'none'; $('pDisc').textContent='− '+fmt(c.disc);
   var tName=($('taxName').value||'Tax').trim()||'Tax'; var tRate=num('taxRate');
   $('pTaxRow').style.display='flex';
-  $('pTaxLabel').textContent=tName+' ('+tRate+'%)'; $('pTax').textContent=fmt(c.tax);
+  var split=activeSplit();
+  if(split && split.length===2){
+    var taxBase=c.sub-c.disc;
+    $('pTaxLabel').textContent=split[0].name+' ('+split[0].rate+'%)';
+    $('pTax').textContent=fmt(taxBase*(split[0].rate/100));
+    $('pTaxRowB').style.display='flex';
+    $('pTaxLabelB').textContent=split[1].name+' ('+split[1].rate+'%)';
+    $('pTaxB').textContent=fmt(taxBase*(split[1].rate/100));
+  } else {
+    $('pTaxLabel').textContent=tName+' ('+tRate+'%)'; $('pTax').textContent=fmt(c.tax);
+    $('pTaxRowB').style.display='none';
+  }
   $('pShipRow').style.display=c.ship>0?'flex':'none'; $('pShip').textContent=fmt(c.ship);
   $('pTotal').textContent=fmt(c.total); $('pPaid').textContent=fmt(c.paid); $('pBalance').textContent=fmt(c.balance);
   $('pWords').textContent=c.total>0?('Amount in words: '+wordsFor(c.total)+' only'):'';
