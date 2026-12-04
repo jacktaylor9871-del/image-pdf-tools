@@ -10745,6 +10745,41 @@
   "url": "tools/h1-checker.html"
  },
  {
+  "slug": "chinese-zodiac-compatibility-calculator",
+  "name": "Chinese Zodiac Compatibility Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/chinese-zodiac-compatibility-calculator.html"
+ },
+ {
+  "slug": "chinese-zodiac-element-calculator",
+  "name": "Chinese Zodiac Element Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/chinese-zodiac-element-calculator.html"
+ },
+ {
+  "slug": "chinese-zodiac-lucky-numbers-calculator",
+  "name": "Chinese Zodiac Lucky Numbers Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/chinese-zodiac-lucky-numbers-calculator.html"
+ },
+ {
+  "slug": "chinese-zodiac-profile-calculator",
+  "name": "Chinese Zodiac Profile Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/chinese-zodiac-profile-calculator.html"
+ },
+ {
+  "slug": "chinese-new-year-date-calculator",
+  "name": "Chinese New Year Date Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/chinese-new-year-date-calculator.html"
+ },
+ {
   "slug": "invitation-maker",
   "name": "Invitation Maker",
   "category": "Daily Life/Date-Time",
