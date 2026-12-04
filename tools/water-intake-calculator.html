@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="1plmQOYTd2_A3vv_8wCdJy8VOgf5n9KKLGQjeG1G_TY">
+<!-- Google tag (gtag.js) — GA4, preserved from ImagePDF Tools. Never remove. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JZN7KZRTVC');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="fth-base" content="../">
+<title>Water Intake Calculator — Free Online Water Intake Calculator | Free Tools Hub</title>
+<meta name="description" content="Work out how much water you should drink a day from your weight, activity, exercise and climate — free, in your browser.">
+<meta name="keywords" content="water intake calculator, how much water per day, daily water intake calculator, hydration calculator">
+<link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/water-intake-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Water Intake Calculator — Free Online Water Intake Calculator | Free Tools Hub">
+<meta property="og:description" content="Work out how much water you should drink a day from your weight, activity, exercise and climate — free, in your browser.">
+<meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/water-intake-calculator.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Water Intake Calculator — Free Online Water Intake Calculator | Free Tools Hub">
+<meta name="twitter:description" content="Work out how much water you should drink a day from your weight, activity, exercise and climate — free, in your browser.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Water Intake Calculator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Work out how much water you should drink a day from your weight, activity, exercise and climate — free, in your browser."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{"@type": "Question", "name": "Is 8 glasses of water a day right for everyone?", "acceptedAnswer": {"@type": "Answer", "text": "No. The 8-glass rule is a rough average. A small, inactive person on a cool day may need less, and a larger, active person in hot weather may need much more — which is why this calculator uses your weight, activity, exercise and climate instead of one fixed number."}}, {"@type": "Question", "name": "Can you drink too much water?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, though it is uncommon. Drinking very large amounts very fast — for example, several litres in an hour — can dilute sodium in the blood and become dangerous. Follow a steady pace through the day and drink to thirst during long exercise instead of forcing water."}}]
+}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="../index.html">Free <span>Tools Hub</span></a>
+    <div class="search-wrap">
+      <div class="searchbox"><span aria-hidden="true">🔍</span>
+        <input id="tool-search" type="text" placeholder="Search 1,550+ free tools… e.g. mortgage, BMI, age" autocomplete="off" aria-label="Search tools">
+      </div>
+      <ul class="suggestions" id="search-suggestions"></ul>
+    </div>
+    <div id="geo-switcher"></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <a class="back-btn" href="../index.html">← All tools</a>
+    <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Health</a> &gt; Water Intake Calculator</p>
+    <h1>Water Intake Calculator</h1>
+    <p class="lede">Work out how much water you should drink a day from your weight, activity, exercise and climate — free, in your browser.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. Amounts are shown in your selected currency.</p>
+
+    <section class="card" aria-label="Water Intake Calculator calculator">
+      <h2>Calculate</h2>
+      <div><label for="units">Units</label><select id="units" data-field><option value="Metric" selected>Metric (kg)</option><option value="Imperial">Imperial (lb)</option></select></div>
+      <div id="grp-metric">
+<div><label for="weight_kg">Weight (kg)</label><input id="weight_kg" data-field type="number" value="70" step="0.1"></div>
+      </div>
+      <div id="grp-imperial" style="display:none">
+<div><label for="weight_lb">Weight (lb)</label><input id="weight_lb" data-field type="number" value="154" step="0.1"></div>
+      </div>
+      <div class="grid2"><div><label for="activity">Activity level</label><select id="activity" data-field><option value="0" selected>Sedentary — mostly sitting</option><option value="250">Light — on your feet, light work</option><option value="500">Moderate — active job or regular training</option><option value="750">Active — physical job or hard training</option><option value="1000">Athlete — very hard training</option></select></div><div><label for="exercise_min">Exercise today (minutes)</label><input id="exercise_min" data-field type="number" value="0" step="5"></div></div>
+      <div><label for="climate">Climate</label><select id="climate" data-field><option value="Normal" selected>Normal</option><option value="Hot">Hot — adds 500 ml</option></select></div>
+      <button class="btn" type="button" onclick="runTool()">Calculate</button>
+      <div class="result" id="result" role="status">
+        <div class="big" id="result-main"></div>
+        <div class="detail" id="result-detail"></div>
+      </div>
+      <p class="note" id="result-note"></p>
+    </section>
+
+    <section class="card">
+      <h2>How to use</h2>
+      <p>Enter your weight, pick your activity level and climate, add any exercise minutes, then press Calculate. Your personal daily water target appears instantly.</p>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>Is 8 glasses of water a day right for everyone?</summary><p>No. The 8-glass rule is a rough average. A small, inactive person on a cool day may need less, and a larger, active person in hot weather may need much more — which is why this calculator uses your weight, activity, exercise and climate instead of one fixed number.</p></details>
+<details><summary>Can you drink too much water?</summary><p>Yes, though it is uncommon. Drinking very large amounts very fast — for example, several litres in an hour — can dilute sodium in the blood and become dangerous. Follow a steady pace through the day and drink to thirst during long exercise instead of forcing water.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>Related tools</h2>
+      <div class="related"><a href="../tools/bmi-calculator.html">BMI Calculator</a> <a href="../tools/calorie-calculator.html">Calorie Calculator</a> <a href="../tools/bmr-tdee-calculator.html">BMR &amp; TDEE Calculator</a> <a href="../tools/body-fat-calculator.html">Body Fat Calculator</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Free Tools Hub</strong> — 1,550+ free online tools. No sign-up, no login. Tools run in your browser.</p>
+    <p><a href="../index.html">All tools</a> · <a href="../index.html#categories">Categories</a> · <a href="../MASTER-LIST.md">Master list (1,550)</a></p>
+  </div>
+</footer>
+<script src="../geo.js"></script>
+<script src="../search.js"></script>
+<script>
+/* Tool logic: pure function for verification. inp = {fieldId: value}. */
+/*__CALC_START__*/
+function calcTool(inp){
+  var kg = inp.units === "Imperial" ? inp.weight_lb / 2.20462 : inp.weight_kg;
+  if(!(kg > 0)) return null;
+  var ckg = Math.min(200, Math.max(20, kg));
+  var extra = parseFloat(inp.activity) || 0;
+  var mins = inp.exercise_min || 0;
+  if(mins < 0) mins = 0;
+  var hot = inp.climate === "Hot" ? 500 : 0;
+  var baseMl = ckg * 35;
+  var exMl = (mins / 30) * 350;
+  var total = Math.round((baseMl + extra + exMl + hot) / 10) * 10;
+  var litres = total / 1000;
+  var glasses = Math.round(total / 236.588);
+  function r10(x){ return Math.round(x / 10) * 10; }
+  return {value: Math.round(litres * 100) / 100,
+    main: "Drink about " + litres.toFixed(2) + " litres (" + total.toLocaleString("en-US") + " ml) a day",
+    detail: "Base " + r10(baseMl) + " ml from your weight (35 ml per kg) + " + extra + " ml activity + " + r10(exMl) + " ml exercise" + (hot ? " + 500 ml hot climate" : "") + ". That is about " + glasses + " glasses (8 oz) a day.",
+    note: "A starting point, not medical advice. Needs rise with heat, exercise, illness, pregnancy and breastfeeding — drink to thirst as well."};
+}
+/*__CALC_END__*/
+function runTool(){
+  var inp = {};
+  document.querySelectorAll('[data-field]').forEach(function(el){
+    inp[el.id] = el.type === 'number' ? parseFloat(el.value) : el.value;
+  });
+  var out = calcTool(inp);
+  if(!out){ return; }
+  document.getElementById('result-main').textContent = out.main || '';
+  document.getElementById('result-detail').textContent = out.detail || '';
+  document.getElementById('result').classList.add('show');
+  var note = document.getElementById('result-note');
+  if(note && out.note) note.textContent = out.note;
+}
+</script>
+<script>
+(function(){
+  var u = document.getElementById('units');
+  if(!u) return;
+  function t(){
+    var imp = u.value === 'Imperial';
+    var m = document.getElementById('grp-metric'), i = document.getElementById('grp-imperial');
+    if(m) m.style.display = imp ? 'none' : '';
+    if(i) i.style.display = imp ? '' : 'none';
+  }
+  u.addEventListener('change', t); t();
+})();
+</script>
+</body>
+</html>

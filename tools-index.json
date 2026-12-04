@@ -56,6 +56,41 @@
   "url": "https://hourly-to-salary-converter.netlify.app/"
  },
  {
+  "slug": "bmi-calculator",
+  "name": "BMI Calculator",
+  "category": "Health",
+  "status": "existing",
+  "url": "tools/bmi-calculator.html"
+ },
+ {
+  "slug": "calorie-calculator",
+  "name": "Calorie Calculator",
+  "category": "Health",
+  "status": "existing",
+  "url": "tools/calorie-calculator.html"
+ },
+ {
+  "slug": "bmr-tdee-calculator",
+  "name": "BMR & TDEE Calculator",
+  "category": "Health",
+  "status": "existing",
+  "url": "tools/bmr-tdee-calculator.html"
+ },
+ {
+  "slug": "body-fat-calculator",
+  "name": "Body Fat Calculator",
+  "category": "Health",
+  "status": "existing",
+  "url": "tools/body-fat-calculator.html"
+ },
+ {
+  "slug": "water-intake-calculator",
+  "name": "Water Intake Calculator",
+  "category": "Health",
+  "status": "existing",
+  "url": "tools/water-intake-calculator.html"
+ },
+ {
   "slug": "image-compressor-resizer",
   "name": "Image Compressor / Resizer",
   "category": "Image & PDF",
@@ -10813,5 +10848,117 @@
   "category": "Converters",
   "status": "new",
   "url": "tools/tire-size-comparison-calculator.html"
+ },
+ {
+  "slug": "angel-number-000-meaning",
+  "name": "Angel Number 000 Meaning",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/angel-number-000-meaning.html"
+ },
+ {
+  "slug": "angel-number-111-meaning",
+  "name": "Angel Number 111 Meaning",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/angel-number-111-meaning.html"
+ },
+ {
+  "slug": "angel-number-222-meaning",
+  "name": "Angel Number 222 Meaning",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/angel-number-222-meaning.html"
+ },
+ {
+  "slug": "angel-number-333-meaning",
+  "name": "Angel Number 333 Meaning",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/angel-number-333-meaning.html"
+ },
+ {
+  "slug": "angel-number-444-meaning",
+  "name": "Angel Number 444 Meaning",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/angel-number-444-meaning.html"
+ },
+ {
+  "slug": "angel-number-555-meaning",
+  "name": "Angel Number 555 Meaning",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/angel-number-555-meaning.html"
+ },
+ {
+  "slug": "angel-number-666-meaning",
+  "name": "Angel Number 666 Meaning",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/angel-number-666-meaning.html"
+ },
+ {
+  "slug": "angel-number-777-meaning",
+  "name": "Angel Number 777 Meaning",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/angel-number-777-meaning.html"
+ },
+ {
+  "slug": "angel-number-888-meaning",
+  "name": "Angel Number 888 Meaning",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/angel-number-888-meaning.html"
+ },
+ {
+  "slug": "angel-number-999-meaning",
+  "name": "Angel Number 999 Meaning",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/angel-number-999-meaning.html"
+ },
+ {
+  "slug": "angel-number-1111-meaning",
+  "name": "Angel Number 1111 Meaning",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/angel-number-1111-meaning.html"
+ },
+ {
+  "slug": "angel-number-1212-meaning",
+  "name": "Angel Number 1212 Meaning",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/angel-number-1212-meaning.html"
+ },
+ {
+  "slug": "image-rotator",
+  "name": "Rotate Image Online",
+  "category": "Image & PDF",
+  "status": "new",
+  "url": "tools/image-rotator.html"
+ },
+ {
+  "slug": "add-watermark-to-image",
+  "name": "Add Watermark to Image",
+  "category": "Image & PDF",
+  "status": "new",
+  "url": "tools/add-watermark-to-image.html"
+ },
+ {
+  "slug": "rotate-pdf-online",
+  "name": "Rotate PDF Online",
+  "category": "Image & PDF",
+  "status": "new",
+  "url": "tools/rotate-pdf-online.html"
+ },
+ {
+  "slug": "add-watermark-to-pdf",
+  "name": "Add Watermark to PDF",
+  "category": "Image & PDF",
+  "status": "new",
+  "url": "tools/add-watermark-to-pdf.html"
  }
 ]

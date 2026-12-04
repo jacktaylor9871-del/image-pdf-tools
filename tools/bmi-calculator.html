@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="1plmQOYTd2_A3vv_8wCdJy8VOgf5n9KKLGQjeG1G_TY">
+<!-- Google tag (gtag.js) — GA4, preserved from ImagePDF Tools. Never remove. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JZN7KZRTVC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JZN7KZRTVC');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="fth-base" content="../">
+<title>BMI Calculator — Free Online BMI Calculator | Free Tools Hub</title>
+<meta name="description" content="Work out your Body Mass Index (BMI) from your weight and height — free, in your browser, metric or imperial.">
+<meta name="keywords" content="bmi calculator, body mass index calculator, calculate bmi, healthy weight range">
+<link rel="canonical" href="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/bmi-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BMI Calculator — Free Online BMI Calculator | Free Tools Hub">
+<meta property="og:description" content="Work out your Body Mass Index (BMI) from your weight and height — free, in your browser, metric or imperial.">
+<meta property="og:url" content="https://jacktaylor9871-del.github.io/image-pdf-tools/tools/bmi-calculator.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="BMI Calculator — Free Online BMI Calculator | Free Tools Hub">
+<meta name="twitter:description" content="Work out your Body Mass Index (BMI) from your weight and height — free, in your browser, metric or imperial.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "BMI Calculator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Work out your Body Mass Index (BMI) from your weight and height — free, in your browser, metric or imperial."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{"@type": "Question", "name": "What is a healthy BMI?", "acceptedAnswer": {"@type": "Answer", "text": "For most adults, a BMI of 18.5 to 24.9 is classed as the healthy range. Below 18.5 is underweight, 25 to 29.9 is overweight, and 30 or more is obese."}}, {"@type": "Question", "name": "Does BMI work for everyone?", "acceptedAnswer": {"@type": "Answer", "text": "Not quite. BMI does not separate muscle from fat, so very muscular people can score high while being lean, and it is less reliable for older adults and children. Treat it as a screening guide, not a diagnosis."}}]
+}
+</script>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="../index.html">Free <span>Tools Hub</span></a>
+    <div class="search-wrap">
+      <div class="searchbox"><span aria-hidden="true">🔍</span>
+        <input id="tool-search" type="text" placeholder="Search 1,550+ free tools… e.g. mortgage, BMI, age" autocomplete="off" aria-label="Search tools">
+      </div>
+      <ul class="suggestions" id="search-suggestions"></ul>
+    </div>
+    <div id="geo-switcher"></div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <a class="back-btn" href="../index.html">← All tools</a>
+    <p class="breadcrumb"><a href="../index.html">Home</a> &gt; <a href="../index.html#categories">Health</a> &gt; BMI Calculator</p>
+    <h1>BMI Calculator</h1>
+    <p class="lede">Work out your Body Mass Index (BMI) from your weight and height — free, in your browser, metric or imperial.</p>
+    <p class="note">Free · No sign-up · Works in your browser. Showing prices in <span data-geo-currency>USD</span> for <span data-geo-country>United States</span> — change it in the menu above. Amounts are shown in your selected currency.</p>
+
+    <section class="card" aria-label="BMI Calculator calculator">
+      <h2>Calculate</h2>
+      <div><label for="units">Units</label><select id="units" data-field><option value="Metric" selected>Metric (kg, cm)</option><option value="Imperial">Imperial (lb, ft/in)</option></select></div>
+      <div id="grp-metric">
+<div class="grid2"><div><label for="weight_kg">Weight (kg)</label><input id="weight_kg" data-field type="number" value="70" step="0.1"></div><div><label for="height_cm">Height (cm)</label><input id="height_cm" data-field type="number" value="175" step="0.1"></div></div>
+      </div>
+      <div id="grp-imperial" style="display:none">
+<div class="grid2"><div><label for="weight_lb">Weight (lb)</label><input id="weight_lb" data-field type="number" value="154" step="0.1"></div><div><label for="height_ft">Height (ft)</label><input id="height_ft" data-field type="number" value="5" step="1"></div></div>
+<div><label for="height_in">Height (in)</label><input id="height_in" data-field type="number" value="9" step="0.1"></div>
+      </div>
+      <button class="btn" type="button" onclick="runTool()">Calculate</button>
+      <div class="result" id="result" role="status">
+        <div class="big" id="result-main"></div>
+        <div class="detail" id="result-detail"></div>
+      </div>
+      <p class="note" id="result-note"></p>
+    </section>
+
+    <section class="card">
+      <h2>How to use</h2>
+      <p>Pick metric or imperial, enter your weight and height, then press Calculate. Your BMI and healthy weight range appear instantly.</p>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently asked questions</h2>
+      <details><summary>What is a healthy BMI?</summary><p>For most adults, a BMI of 18.5 to 24.9 is classed as the healthy range. Below 18.5 is underweight, 25 to 29.9 is overweight, and 30 or more is obese.</p></details>
+<details><summary>Does BMI work for everyone?</summary><p>Not quite. BMI does not separate muscle from fat, so very muscular people can score high while being lean, and it is less reliable for older adults and children. Treat it as a screening guide, not a diagnosis.</p></details>
+    </section>
+
+    <section class="card">
+      <h2>Related tools</h2>
+      <div class="related"><a href="../tools/body-fat-calculator.html">Body Fat Calculator</a> <a href="../tools/calorie-calculator.html">Calorie Calculator</a> <a href="../tools/ideal-weight-calculator.html">Ideal Weight Calculator</a> <a href="../tools/child-bmi-calculator.html">Child BMI Calculator</a></div>
+    </section>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p><strong>Free Tools Hub</strong> — 1,550+ free online tools. No sign-up, no login. Tools run in your browser.</p>
+    <p><a href="../index.html">All tools</a> · <a href="../index.html#categories">Categories</a> · <a href="../MASTER-LIST.md">Master list (1,550)</a></p>
+  </div>
+</footer>
+<script src="../geo.js"></script>
+<script src="../search.js"></script>
+<script>
+/* Tool logic: pure function for verification. inp = {fieldId: value}. */
+/*__CALC_START__*/
+function calcTool(inp){
+  var kg, m;
+  if(inp.units === "Imperial"){
+    var lb = inp.weight_lb, ft = inp.height_ft, inch = inp.height_in || 0;
+    if(!(lb > 0) || !((ft > 0) || (inch > 0))) return null;
+    kg = lb / 2.2046226218;
+    m = (((ft || 0) * 12) + (inch || 0)) * 2.54 / 100;
+  } else {
+    kg = inp.weight_kg; m = inp.height_cm / 100;
+    if(!(kg > 0) || !(m > 0)) return null;
+  }
+  var bmi = kg / (m * m);
+  var r = Math.round(bmi * 10) / 10;
+  var cat = bmi < 18.5 ? "Underweight" : bmi < 25 ? "Normal weight" : bmi < 30 ? "Overweight" : "Obese";
+  var lowKg = 18.5 * m * m, highKg = 24.9 * m * m;
+  var range = inp.units === "Imperial"
+    ? (Math.round(lowKg * 2.2046226218 * 10) / 10) + " – " + (Math.round(highKg * 2.2046226218 * 10) / 10) + " lb"
+    : (Math.round(lowKg * 10) / 10) + " – " + (Math.round(highKg * 10) / 10) + " kg";
+  return {value: r,
+    main: "Your BMI is " + r.toFixed(1) + " — " + cat,
+    detail: "Healthy weight for your height (BMI 18.5–24.9): " + range + ". BMI = weight ÷ height².",
+    note: "BMI is a screening guide for adults. It does not separate muscle from fat, so very muscular people, older adults and children need a different check."};
+}
+/*__CALC_END__*/
+function runTool(){
+  var inp = {};
+  document.querySelectorAll('[data-field]').forEach(function(el){
+    inp[el.id] = el.type === 'number' ? parseFloat(el.value) : el.value;
+  });
+  var out = calcTool(inp);
+  if(!out){ return; }
+  document.getElementById('result-main').textContent = out.main || '';
+  document.getElementById('result-detail').textContent = out.detail || '';
+  document.getElementById('result').classList.add('show');
+  var note = document.getElementById('result-note');
+  if(note && out.note) note.textContent = out.note;
+}
+</script>
+<script>
+(function(){
+  var u = document.getElementById('units');
+  if(!u) return;
+  function t(){
+    var imp = u.value === 'Imperial';
+    var m = document.getElementById('grp-metric'), i = document.getElementById('grp-imperial');
+    if(m) m.style.display = imp ? 'none' : '';
+    if(i) i.style.display = imp ? '' : 'none';
+  }
+  u.addEventListener('change', t); t();
+})();
+</script>
+</body>
+</html>
