@@ -10960,5 +10960,3043 @@
   "category": "Image & PDF",
   "status": "new",
   "url": "tools/add-watermark-to-pdf.html"
+ },
+ {
+  "slug": "401k-catch-up-contribution-calculator",
+  "name": "401(k) Catch-Up Contribution Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/401k-catch-up-contribution-calculator.html"
+ },
+ {
+  "slug": "401k-vs-roth-401k-calculator",
+  "name": "401(k) vs Roth 401(k) Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/401k-vs-roth-401k-calculator.html"
+ },
+ {
+  "slug": "401k-rollover-calculator",
+  "name": "401(k) Rollover Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/401k-rollover-calculator.html"
+ },
+ {
+  "slug": "traditional-vs-roth-ira-calculator",
+  "name": "Traditional vs Roth IRA Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/traditional-vs-roth-ira-calculator.html"
+ },
+ {
+  "slug": "sep-ira-calculator",
+  "name": "SEP IRA Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/sep-ira-calculator.html"
+ },
+ {
+  "slug": "simple-ira-calculator",
+  "name": "SIMPLE IRA Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/simple-ira-calculator.html"
+ },
+ {
+  "slug": "hsa-calculator",
+  "name": "HSA Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/hsa-calculator.html"
+ },
+ {
+  "slug": "fsa-calculator",
+  "name": "FSA Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/fsa-calculator.html"
+ },
+ {
+  "slug": "bond-yield-to-maturity-calculator",
+  "name": "Bond Yield to Maturity Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/bond-yield-to-maturity-calculator.html"
+ },
+ {
+  "slug": "bond-yield-to-call-calculator",
+  "name": "Bond Yield to Call Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/bond-yield-to-call-calculator.html"
+ },
+ {
+  "slug": "bond-current-yield-calculator",
+  "name": "Bond Current Yield Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/bond-current-yield-calculator.html"
+ },
+ {
+  "slug": "bond-price-calculator",
+  "name": "Bond Price Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/bond-price-calculator.html"
+ },
+ {
+  "slug": "treasury-bill-calculator",
+  "name": "Treasury Bill Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/treasury-bill-calculator.html"
+ },
+ {
+  "slug": "zero-coupon-bond-calculator",
+  "name": "Zero-Coupon Bond Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/zero-coupon-bond-calculator.html"
+ },
+ {
+  "slug": "crypto-staking-rewards-calculator",
+  "name": "Crypto Staking Rewards Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/crypto-staking-rewards-calculator.html"
+ },
+ {
+  "slug": "crypto-mining-profitability-calculator",
+  "name": "Crypto Mining Profitability Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/crypto-mining-profitability-calculator.html"
+ },
+ {
+  "slug": "crypto-dollar-cost-averaging-calculator",
+  "name": "Crypto Dollar-Cost Averaging Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/crypto-dollar-cost-averaging-calculator.html"
+ },
+ {
+  "slug": "dividend-yield-calculator",
+  "name": "Dividend Yield Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/dividend-yield-calculator.html"
+ },
+ {
+  "slug": "dividend-reinvestment-calculator",
+  "name": "Dividend Reinvestment Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/dividend-reinvestment-calculator.html"
+ },
+ {
+  "slug": "stock-split-calculator",
+  "name": "Stock Split Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/stock-split-calculator.html"
+ },
+ {
+  "slug": "options-profit-calculator",
+  "name": "Options Profit Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/options-profit-calculator.html"
+ },
+ {
+  "slug": "options-breakeven-calculator",
+  "name": "Options Breakeven Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/options-breakeven-calculator.html"
+ },
+ {
+  "slug": "margin-trading-calculator",
+  "name": "Margin Trading Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/margin-trading-calculator.html"
+ },
+ {
+  "slug": "short-selling-calculator",
+  "name": "Short Selling Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/short-selling-calculator.html"
+ },
+ {
+  "slug": "portfolio-allocation-calculator",
+  "name": "Portfolio Allocation Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/portfolio-allocation-calculator.html"
+ },
+ {
+  "slug": "portfolio-rebalancing-calculator",
+  "name": "Portfolio Rebalancing Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/portfolio-rebalancing-calculator.html"
+ },
+ {
+  "slug": "sharpe-ratio-calculator",
+  "name": "Sharpe Ratio Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/sharpe-ratio-calculator.html"
+ },
+ {
+  "slug": "rule-of-72-calculator",
+  "name": "Rule of 72 Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/rule-of-72-calculator.html"
+ },
+ {
+  "slug": "inflation-adjusted-return-calculator",
+  "name": "Inflation-Adjusted Return Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/inflation-adjusted-return-calculator.html"
+ },
+ {
+  "slug": "required-minimum-distribution-calculator",
+  "name": "Required Minimum Distribution Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/required-minimum-distribution-calculator.html"
+ },
+ {
+  "slug": "annuity-present-value-calculator",
+  "name": "Annuity Present Value Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/annuity-present-value-calculator.html"
+ },
+ {
+  "slug": "annuity-future-value-calculator",
+  "name": "Annuity Future Value Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/annuity-future-value-calculator.html"
+ },
+ {
+  "slug": "perpetuity-calculator",
+  "name": "Perpetuity Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/perpetuity-calculator.html"
+ },
+ {
+  "slug": "sinking-fund-calculator",
+  "name": "Sinking Fund Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/sinking-fund-calculator.html"
+ },
+ {
+  "slug": "loan-amortization-calculator",
+  "name": "Loan Amortization Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/loan-amortization-calculator.html"
+ },
+ {
+  "slug": "home-equity-percentage-calculator",
+  "name": "Home Equity Percentage Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/home-equity-percentage-calculator.html"
+ },
+ {
+  "slug": "mortgage-insurance-calculator",
+  "name": "Mortgage Insurance Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/mortgage-insurance-calculator.html"
+ },
+ {
+  "slug": "mortgage-points-calculator",
+  "name": "Mortgage Points Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/mortgage-points-calculator.html"
+ },
+ {
+  "slug": "refinance-breakeven-calculator",
+  "name": "Refinance Breakeven Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/refinance-breakeven-calculator.html"
+ },
+ {
+  "slug": "cash-out-refinance-calculator",
+  "name": "Cash-Out Refinance Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/cash-out-refinance-calculator.html"
+ },
+ {
+  "slug": "reverse-mortgage-calculator",
+  "name": "Reverse Mortgage Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/reverse-mortgage-calculator.html"
+ },
+ {
+  "slug": "housing-cost-calculator",
+  "name": "Housing Cost Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/housing-cost-calculator.html"
+ },
+ {
+  "slug": "income-needed-to-rent-calculator",
+  "name": "Income Needed to Rent Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/income-needed-to-rent-calculator.html"
+ },
+ {
+  "slug": "car-lease-calculator",
+  "name": "Car Lease Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/car-lease-calculator.html"
+ },
+ {
+  "slug": "loan-to-value-ratio-calculator",
+  "name": "Loan-to-Value Ratio Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/loan-to-value-ratio-calculator.html"
+ },
+ {
+  "slug": "debt-service-coverage-ratio-calculator",
+  "name": "Debt Service Coverage Ratio Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/debt-service-coverage-ratio-calculator.html"
+ },
+ {
+  "slug": "current-ratio-calculator",
+  "name": "Current Ratio Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/current-ratio-calculator.html"
+ },
+ {
+  "slug": "quick-ratio-calculator",
+  "name": "Quick Ratio Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/quick-ratio-calculator.html"
+ },
+ {
+  "slug": "return-on-equity-calculator",
+  "name": "Return on Equity Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/return-on-equity-calculator.html"
+ },
+ {
+  "slug": "return-on-assets-calculator",
+  "name": "Return on Assets Calculator",
+  "category": "Finance",
+  "status": "new",
+  "url": "tools/return-on-assets-calculator.html"
+ },
+ {
+  "slug": "freelance-retainer-calculator",
+  "name": "Freelance Retainer Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/freelance-retainer-calculator.html"
+ },
+ {
+  "slug": "agency-margin-calculator",
+  "name": "Agency Margin Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/agency-margin-calculator.html"
+ },
+ {
+  "slug": "contractor-vs-employee-cost-calculator",
+  "name": "Contractor vs Employee Cost Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/contractor-vs-employee-cost-calculator.html"
+ },
+ {
+  "slug": "freelance-profit-calculator",
+  "name": "Freelance Profit Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/freelance-profit-calculator.html"
+ },
+ {
+  "slug": "freelance-annual-income-calculator",
+  "name": "Freelance Annual Income Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/freelance-annual-income-calculator.html"
+ },
+ {
+  "slug": "freelance-billable-rate-calculator",
+  "name": "Freelance Billable Rate Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/freelance-billable-rate-calculator.html"
+ },
+ {
+  "slug": "freelance-vacation-fund-calculator",
+  "name": "Freelance Vacation Fund Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/freelance-vacation-fund-calculator.html"
+ },
+ {
+  "slug": "freelance-tax-reserve-calculator",
+  "name": "Freelance Tax Reserve Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/freelance-tax-reserve-calculator.html"
+ },
+ {
+  "slug": "freelance-late-fee-calculator",
+  "name": "Freelance Late Fee Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/freelance-late-fee-calculator.html"
+ },
+ {
+  "slug": "freelance-deposit-calculator",
+  "name": "Freelance Deposit Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/freelance-deposit-calculator.html"
+ },
+ {
+  "slug": "freelance-discount-calculator",
+  "name": "Freelance Discount Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/freelance-discount-calculator.html"
+ },
+ {
+  "slug": "freelance-rush-fee-calculator",
+  "name": "Freelance Rush Fee Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/freelance-rush-fee-calculator.html"
+ },
+ {
+  "slug": "agency-hourly-rate-calculator",
+  "name": "Agency Hourly Rate Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/agency-hourly-rate-calculator.html"
+ },
+ {
+  "slug": "agency-utilization-calculator",
+  "name": "Agency Utilization Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/agency-utilization-calculator.html"
+ },
+ {
+  "slug": "agency-capacity-calculator",
+  "name": "Agency Capacity Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/agency-capacity-calculator.html"
+ },
+ {
+  "slug": "consulting-rate-calculator",
+  "name": "Consulting Rate Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/consulting-rate-calculator.html"
+ },
+ {
+  "slug": "speaker-fee-calculator",
+  "name": "Speaker Fee Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/speaker-fee-calculator.html"
+ },
+ {
+  "slug": "workshop-pricing-calculator",
+  "name": "Workshop Pricing Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/workshop-pricing-calculator.html"
+ },
+ {
+  "slug": "course-pricing-calculator",
+  "name": "Course Pricing Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/course-pricing-calculator.html"
+ },
+ {
+  "slug": "coaching-rate-calculator",
+  "name": "Coaching Rate Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/coaching-rate-calculator.html"
+ },
+ {
+  "slug": "photography-pricing-calculator",
+  "name": "Photography Pricing Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/photography-pricing-calculator.html"
+ },
+ {
+  "slug": "writing-rate-calculator",
+  "name": "Writing Rate Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/writing-rate-calculator.html"
+ },
+ {
+  "slug": "translation-rate-calculator",
+  "name": "Translation Rate Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/translation-rate-calculator.html"
+ },
+ {
+  "slug": "virtual-assistant-rate-calculator",
+  "name": "Virtual Assistant Rate Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/virtual-assistant-rate-calculator.html"
+ },
+ {
+  "slug": "social-media-management-pricing-calculator",
+  "name": "Social Media Management Pricing Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/social-media-management-pricing-calculator.html"
+ },
+ {
+  "slug": "web-design-pricing-calculator",
+  "name": "Web Design Pricing Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/web-design-pricing-calculator.html"
+ },
+ {
+  "slug": "logo-design-pricing-calculator",
+  "name": "Logo Design Pricing Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/logo-design-pricing-calculator.html"
+ },
+ {
+  "slug": "video-production-cost-calculator",
+  "name": "Video Production Cost Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/video-production-cost-calculator.html"
+ },
+ {
+  "slug": "podcast-production-cost-calculator",
+  "name": "Podcast Production Cost Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/podcast-production-cost-calculator.html"
+ },
+ {
+  "slug": "event-planning-cost-calculator",
+  "name": "Event Planning Cost Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/event-planning-cost-calculator.html"
+ },
+ {
+  "slug": "cleaning-service-pricing-calculator",
+  "name": "Cleaning Service Pricing Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/cleaning-service-pricing-calculator.html"
+ },
+ {
+  "slug": "tutoring-rate-calculator",
+  "name": "Tutoring Rate Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/tutoring-rate-calculator.html"
+ },
+ {
+  "slug": "personal-trainer-rate-calculator",
+  "name": "Personal Trainer Rate Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/personal-trainer-rate-calculator.html"
+ },
+ {
+  "slug": "dog-walking-rate-calculator",
+  "name": "Dog Walking Rate Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/dog-walking-rate-calculator.html"
+ },
+ {
+  "slug": "pet-sitting-rate-calculator",
+  "name": "Pet Sitting Rate Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/pet-sitting-rate-calculator.html"
+ },
+ {
+  "slug": "delivery-fee-calculator",
+  "name": "Delivery Fee Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/delivery-fee-calculator.html"
+ },
+ {
+  "slug": "mileage-reimbursement-calculator",
+  "name": "Mileage Reimbursement Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/mileage-reimbursement-calculator.html"
+ },
+ {
+  "slug": "per-diem-calculator",
+  "name": "Per Diem Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/per-diem-calculator.html"
+ },
+ {
+  "slug": "home-office-setup-cost-calculator",
+  "name": "Home Office Setup Cost Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/home-office-setup-cost-calculator.html"
+ },
+ {
+  "slug": "equity-split-calculator",
+  "name": "Equity Split Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/equity-split-calculator.html"
+ },
+ {
+  "slug": "salary-vs-equity-calculator",
+  "name": "Salary vs Equity Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/salary-vs-equity-calculator.html"
+ },
+ {
+  "slug": "dilution-calculator",
+  "name": "Dilution Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/dilution-calculator.html"
+ },
+ {
+  "slug": "revenue-share-calculator",
+  "name": "Revenue Share Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/revenue-share-calculator.html"
+ },
+ {
+  "slug": "royalty-calculator",
+  "name": "Royalty Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/royalty-calculator.html"
+ },
+ {
+  "slug": "franchise-cost-calculator",
+  "name": "Franchise Cost Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/franchise-cost-calculator.html"
+ },
+ {
+  "slug": "mrr-calculator",
+  "name": "MRR Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/mrr-calculator.html"
+ },
+ {
+  "slug": "arr-calculator",
+  "name": "ARR Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/arr-calculator.html"
+ },
+ {
+  "slug": "saas-valuation-calculator",
+  "name": "SaaS Valuation Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/saas-valuation-calculator.html"
+ },
+ {
+  "slug": "ltv-to-cac-ratio-calculator",
+  "name": "LTV to CAC Ratio Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/ltv-to-cac-ratio-calculator.html"
+ },
+ {
+  "slug": "net-revenue-retention-calculator",
+  "name": "Net Revenue Retention Calculator",
+  "category": "Business/Freelancer",
+  "status": "new",
+  "url": "tools/net-revenue-retention-calculator.html"
+ },
+ {
+  "slug": "sleep-quality-calculator",
+  "name": "Sleep Quality Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/sleep-quality-calculator.html"
+ },
+ {
+  "slug": "sleep-efficiency-calculator",
+  "name": "Sleep Efficiency Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/sleep-efficiency-calculator.html"
+ },
+ {
+  "slug": "bedtime-calculator",
+  "name": "Bedtime Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/bedtime-calculator.html"
+ },
+ {
+  "slug": "caffeine-half-life-calculator",
+  "name": "Caffeine Half-Life Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/caffeine-half-life-calculator.html"
+ },
+ {
+  "slug": "caffeine-intake-limit-calculator",
+  "name": "Caffeine Intake Limit Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/caffeine-intake-limit-calculator.html"
+ },
+ {
+  "slug": "step-goal-calculator",
+  "name": "Step Goal Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/step-goal-calculator.html"
+ },
+ {
+  "slug": "hiking-calorie-calculator",
+  "name": "Hiking Calorie Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/hiking-calorie-calculator.html"
+ },
+ {
+  "slug": "yoga-calorie-calculator",
+  "name": "Yoga Calorie Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/yoga-calorie-calculator.html"
+ },
+ {
+  "slug": "burpee-calculator",
+  "name": "Burpee Calorie Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/burpee-calculator.html"
+ },
+ {
+  "slug": "body-water-percentage-calculator",
+  "name": "Body Water Percentage Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/body-water-percentage-calculator.html"
+ },
+ {
+  "slug": "body-frame-size-calculator",
+  "name": "Body Frame Size Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/body-frame-size-calculator.html"
+ },
+ {
+  "slug": "adjusted-body-weight-calculator",
+  "name": "Adjusted Body Weight Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/adjusted-body-weight-calculator.html"
+ },
+ {
+  "slug": "protein-per-meal-calculator",
+  "name": "Protein Per Meal Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/protein-per-meal-calculator.html"
+ },
+ {
+  "slug": "carb-cycling-calculator",
+  "name": "Carb Cycling Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/carb-cycling-calculator.html"
+ },
+ {
+  "slug": "keto-macro-calculator",
+  "name": "Keto Macro Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/keto-macro-calculator.html"
+ },
+ {
+  "slug": "intermittent-fasting-calculator",
+  "name": "Intermittent Fasting Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/intermittent-fasting-calculator.html"
+ },
+ {
+  "slug": "meal-calorie-calculator",
+  "name": "Meal Calorie Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/meal-calorie-calculator.html"
+ },
+ {
+  "slug": "vitamin-c-intake-calculator",
+  "name": "Vitamin C Intake Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/vitamin-c-intake-calculator.html"
+ },
+ {
+  "slug": "calcium-intake-calculator",
+  "name": "Calcium Intake Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/calcium-intake-calculator.html"
+ },
+ {
+  "slug": "magnesium-intake-calculator",
+  "name": "Magnesium Intake Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/magnesium-intake-calculator.html"
+ },
+ {
+  "slug": "zinc-intake-calculator",
+  "name": "Zinc Intake Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/zinc-intake-calculator.html"
+ },
+ {
+  "slug": "omega-3-calculator",
+  "name": "Omega-3 Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/omega-3-calculator.html"
+ },
+ {
+  "slug": "potassium-intake-calculator",
+  "name": "Potassium Intake Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/potassium-intake-calculator.html"
+ },
+ {
+  "slug": "vitamin-b12-calculator",
+  "name": "Vitamin B12 Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/vitamin-b12-calculator.html"
+ },
+ {
+  "slug": "sweat-loss-calculator",
+  "name": "Sweat Loss Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/sweat-loss-calculator.html"
+ },
+ {
+  "slug": "electrolyte-replacement-calculator",
+  "name": "Electrolyte Replacement Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/electrolyte-replacement-calculator.html"
+ },
+ {
+  "slug": "sun-exposure-vitamin-d-calculator",
+  "name": "Sun Exposure Vitamin D Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/sun-exposure-vitamin-d-calculator.html"
+ },
+ {
+  "slug": "sunscreen-amount-calculator",
+  "name": "Sunscreen Amount Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/sunscreen-amount-calculator.html"
+ },
+ {
+  "slug": "skin-type-calculator",
+  "name": "Skin Type Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/skin-type-calculator.html"
+ },
+ {
+  "slug": "medication-adherence-calculator",
+  "name": "Medication Adherence Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/medication-adherence-calculator.html"
+ },
+ {
+  "slug": "medication-dosage-calculator",
+  "name": "Medication Dosage Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/medication-dosage-calculator.html"
+ },
+ {
+  "slug": "prescription-refill-calculator",
+  "name": "Prescription Refill Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/prescription-refill-calculator.html"
+ },
+ {
+  "slug": "hrv-score-calculator",
+  "name": "HRV Score Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/hrv-score-calculator.html"
+ },
+ {
+  "slug": "recovery-heart-rate-calculator",
+  "name": "Recovery Heart Rate Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/recovery-heart-rate-calculator.html"
+ },
+ {
+  "slug": "rockport-walk-test-calculator",
+  "name": "Rockport Walk Test Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/rockport-walk-test-calculator.html"
+ },
+ {
+  "slug": "grip-strength-calculator",
+  "name": "Grip Strength Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/grip-strength-calculator.html"
+ },
+ {
+  "slug": "jump-height-calculator",
+  "name": "Jump Height Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/jump-height-calculator.html"
+ },
+ {
+  "slug": "sprint-speed-calculator",
+  "name": "Sprint Speed Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/sprint-speed-calculator.html"
+ },
+ {
+  "slug": "running-cadence-calculator",
+  "name": "Running Cadence Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/running-cadence-calculator.html"
+ },
+ {
+  "slug": "training-load-calculator",
+  "name": "Training Load Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/training-load-calculator.html"
+ },
+ {
+  "slug": "workout-volume-calculator",
+  "name": "Workout Volume Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/workout-volume-calculator.html"
+ },
+ {
+  "slug": "calorie-deficit-calculator",
+  "name": "Calorie Deficit Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/calorie-deficit-calculator.html"
+ },
+ {
+  "slug": "weight-maintenance-calculator",
+  "name": "Weight Maintenance Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/weight-maintenance-calculator.html"
+ },
+ {
+  "slug": "diabetes-risk-calculator",
+  "name": "Diabetes Risk Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/diabetes-risk-calculator.html"
+ },
+ {
+  "slug": "heart-disease-risk-calculator",
+  "name": "Heart Disease Risk Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/heart-disease-risk-calculator.html"
+ },
+ {
+  "slug": "kidney-function-calculator",
+  "name": "Kidney Function Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/kidney-function-calculator.html"
+ },
+ {
+  "slug": "blood-type-calculator",
+  "name": "Blood Type Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/blood-type-calculator.html"
+ },
+ {
+  "slug": "child-height-predictor-calculator",
+  "name": "Child Height Predictor Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/child-height-predictor-calculator.html"
+ },
+ {
+  "slug": "blood-volume-calculator",
+  "name": "Blood Volume Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/blood-volume-calculator.html"
+ },
+ {
+  "slug": "blood-donation-calculator",
+  "name": "Blood Donation Calculator",
+  "category": "Health",
+  "status": "new",
+  "url": "tools/blood-donation-calculator.html"
+ },
+ {
+  "slug": "gpa-needed-calculator",
+  "name": "GPA Needed Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/gpa-needed-calculator.html"
+ },
+ {
+  "slug": "gpa-predictor-calculator",
+  "name": "GPA Predictor Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/gpa-predictor-calculator.html"
+ },
+ {
+  "slug": "grade-curve-calculator",
+  "name": "Grade Curve Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/grade-curve-calculator.html"
+ },
+ {
+  "slug": "grade-improvement-calculator",
+  "name": "Grade Improvement Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/grade-improvement-calculator.html"
+ },
+ {
+  "slug": "class-rank-calculator",
+  "name": "Class Rank Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/class-rank-calculator.html"
+ },
+ {
+  "slug": "honor-roll-calculator",
+  "name": "Honor Roll Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/honor-roll-calculator.html"
+ },
+ {
+  "slug": "deans-list-calculator",
+  "name": "Deans List Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/deans-list-calculator.html"
+ },
+ {
+  "slug": "latin-honors-calculator",
+  "name": "Latin Honors Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/latin-honors-calculator.html"
+ },
+ {
+  "slug": "ap-score-calculator",
+  "name": "AP Score Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/ap-score-calculator.html"
+ },
+ {
+  "slug": "ib-score-calculator",
+  "name": "IB Score Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/ib-score-calculator.html"
+ },
+ {
+  "slug": "a-level-grade-calculator",
+  "name": "A-Level Grade Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/a-level-grade-calculator.html"
+ },
+ {
+  "slug": "ucas-points-calculator",
+  "name": "UCAS Points Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/ucas-points-calculator.html"
+ },
+ {
+  "slug": "midterm-grade-calculator",
+  "name": "Midterm Grade Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/midterm-grade-calculator.html"
+ },
+ {
+  "slug": "assignment-grade-calculator",
+  "name": "Assignment Grade Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/assignment-grade-calculator.html"
+ },
+ {
+  "slug": "quiz-grade-calculator",
+  "name": "Quiz Grade Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/quiz-grade-calculator.html"
+ },
+ {
+  "slug": "science-gpa-calculator",
+  "name": "Science GPA Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/science-gpa-calculator.html"
+ },
+ {
+  "slug": "attendance-percentage-calculator",
+  "name": "Attendance Percentage Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/attendance-percentage-calculator.html"
+ },
+ {
+  "slug": "absence-calculator",
+  "name": "Absence Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/absence-calculator.html"
+ },
+ {
+  "slug": "exam-preparation-calculator",
+  "name": "Exam Preparation Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/exam-preparation-calculator.html"
+ },
+ {
+  "slug": "study-plan-calculator",
+  "name": "Study Plan Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/study-plan-calculator.html"
+ },
+ {
+  "slug": "flashcard-review-calculator",
+  "name": "Flashcard Review Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/flashcard-review-calculator.html"
+ },
+ {
+  "slug": "memory-retention-calculator",
+  "name": "Memory Retention Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/memory-retention-calculator.html"
+ },
+ {
+  "slug": "reading-level-calculator",
+  "name": "Reading Level Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/reading-level-calculator.html"
+ },
+ {
+  "slug": "research-paper-calculator",
+  "name": "Research Paper Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/research-paper-calculator.html"
+ },
+ {
+  "slug": "dissertation-planner-calculator",
+  "name": "Dissertation Planner Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/dissertation-planner-calculator.html"
+ },
+ {
+  "slug": "presentation-time-calculator",
+  "name": "Presentation Time Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/presentation-time-calculator.html"
+ },
+ {
+  "slug": "speech-time-calculator",
+  "name": "Speech Time Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/speech-time-calculator.html"
+ },
+ {
+  "slug": "typing-speed-calculator",
+  "name": "Typing Speed Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/typing-speed-calculator.html"
+ },
+ {
+  "slug": "student-loan-payoff-calculator",
+  "name": "Student Loan Payoff Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/student-loan-payoff-calculator.html"
+ },
+ {
+  "slug": "student-loan-total-interest-calculator",
+  "name": "Student Loan Total Interest Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/student-loan-total-interest-calculator.html"
+ },
+ {
+  "slug": "student-loan-refinance-calculator",
+  "name": "Student Loan Refinance Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/student-loan-refinance-calculator.html"
+ },
+ {
+  "slug": "education-savings-calculator",
+  "name": "Education Savings Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/education-savings-calculator.html"
+ },
+ {
+  "slug": "part-time-job-calculator",
+  "name": "Part-Time Job Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/part-time-job-calculator.html"
+ },
+ {
+  "slug": "textbook-rental-calculator",
+  "name": "Textbook Rental Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/textbook-rental-calculator.html"
+ },
+ {
+  "slug": "textbook-resale-calculator",
+  "name": "Textbook Resale Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/textbook-resale-calculator.html"
+ },
+ {
+  "slug": "application-fee-calculator",
+  "name": "Application Fee Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/application-fee-calculator.html"
+ },
+ {
+  "slug": "college-admission-chance-calculator",
+  "name": "College Admission Chance Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/college-admission-chance-calculator.html"
+ },
+ {
+  "slug": "scholarship-eligibility-calculator",
+  "name": "Scholarship Eligibility Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/scholarship-eligibility-calculator.html"
+ },
+ {
+  "slug": "fafsa-estimator-calculator",
+  "name": "FAFSA Estimator Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/fafsa-estimator-calculator.html"
+ },
+ {
+  "slug": "work-study-calculator",
+  "name": "Work-Study Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/work-study-calculator.html"
+ },
+ {
+  "slug": "internship-pay-calculator",
+  "name": "Internship Pay Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/internship-pay-calculator.html"
+ },
+ {
+  "slug": "graduate-salary-calculator",
+  "name": "Graduate Salary Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/graduate-salary-calculator.html"
+ },
+ {
+  "slug": "degree-roi-calculator",
+  "name": "Degree ROI Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/degree-roi-calculator.html"
+ },
+ {
+  "slug": "student-debt-to-income-calculator",
+  "name": "Student Debt-to-Income Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/student-debt-to-income-calculator.html"
+ },
+ {
+  "slug": "loan-forgiveness-calculator",
+  "name": "Loan Forgiveness Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/loan-forgiveness-calculator.html"
+ },
+ {
+  "slug": "study-abroad-cost-calculator",
+  "name": "Study Abroad Cost Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/study-abroad-cost-calculator.html"
+ },
+ {
+  "slug": "transfer-credit-calculator",
+  "name": "Transfer Credit Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/transfer-credit-calculator.html"
+ },
+ {
+  "slug": "credit-hours-calculator",
+  "name": "Credit Hours Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/credit-hours-calculator.html"
+ },
+ {
+  "slug": "degree-progress-calculator",
+  "name": "Degree Progress Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/degree-progress-calculator.html"
+ },
+ {
+  "slug": "credits-to-graduate-calculator",
+  "name": "Credits to Graduate Calculator",
+  "category": "Student/Education",
+  "status": "new",
+  "url": "tools/credits-to-graduate-calculator.html"
+ },
+ {
+  "slug": "centimeters-to-meters-converter",
+  "name": "Centimeters to Meters Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/centimeters-to-meters-converter.html"
+ },
+ {
+  "slug": "millimeters-to-centimeters-converter",
+  "name": "Millimeters to Centimeters Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/millimeters-to-centimeters-converter.html"
+ },
+ {
+  "slug": "feet-to-centimeters-converter",
+  "name": "Feet to Centimeters Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/feet-to-centimeters-converter.html"
+ },
+ {
+  "slug": "inches-to-feet-converter",
+  "name": "Inches to Feet Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/inches-to-feet-converter.html"
+ },
+ {
+  "slug": "yards-to-inches-converter",
+  "name": "Yards to Inches Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/yards-to-inches-converter.html"
+ },
+ {
+  "slug": "miles-to-yards-converter",
+  "name": "Miles to Yards Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/miles-to-yards-converter.html"
+ },
+ {
+  "slug": "kilometers-to-centimeters-converter",
+  "name": "Kilometers to Centimeters Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/kilometers-to-centimeters-converter.html"
+ },
+ {
+  "slug": "nautical-miles-to-miles-converter",
+  "name": "Nautical Miles to Miles Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/nautical-miles-to-miles-converter.html"
+ },
+ {
+  "slug": "light-years-to-kilometers-converter",
+  "name": "Light Years to Kilometers Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/light-years-to-kilometers-converter.html"
+ },
+ {
+  "slug": "astronomical-units-to-kilometers-converter",
+  "name": "Astronomical Units to Kilometers Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/astronomical-units-to-kilometers-converter.html"
+ },
+ {
+  "slug": "milligrams-to-kilograms-converter",
+  "name": "Milligrams to Kilograms Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/milligrams-to-kilograms-converter.html"
+ },
+ {
+  "slug": "micrograms-to-milligrams-converter",
+  "name": "Micrograms to Milligrams Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/micrograms-to-milligrams-converter.html"
+ },
+ {
+  "slug": "metric-tons-to-pounds-converter",
+  "name": "Metric Tons to Pounds Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/metric-tons-to-pounds-converter.html"
+ },
+ {
+  "slug": "tons-to-pounds-converter",
+  "name": "Tons to Pounds Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/tons-to-pounds-converter.html"
+ },
+ {
+  "slug": "carats-to-ounces-converter",
+  "name": "Carats to Ounces Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/carats-to-ounces-converter.html"
+ },
+ {
+  "slug": "troy-ounces-to-grams-converter",
+  "name": "Troy Ounces to Grams Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/troy-ounces-to-grams-converter.html"
+ },
+ {
+  "slug": "teaspoons-to-tablespoons-converter",
+  "name": "Teaspoons to Tablespoons Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/teaspoons-to-tablespoons-converter.html"
+ },
+ {
+  "slug": "cups-to-liters-converter",
+  "name": "Cups to Liters Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/cups-to-liters-converter.html"
+ },
+ {
+  "slug": "quarts-to-gallons-converter",
+  "name": "Quarts to Gallons Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/quarts-to-gallons-converter.html"
+ },
+ {
+  "slug": "pints-to-cups-converter",
+  "name": "Pints to Cups Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/pints-to-cups-converter.html"
+ },
+ {
+  "slug": "fluid-ounces-to-cups-converter",
+  "name": "Fluid Ounces to Cups Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/fluid-ounces-to-cups-converter.html"
+ },
+ {
+  "slug": "milliliters-to-teaspoons-converter",
+  "name": "Milliliters to Teaspoons Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/milliliters-to-teaspoons-converter.html"
+ },
+ {
+  "slug": "cubic-feet-to-cubic-meters-converter",
+  "name": "Cubic Feet to Cubic Meters Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/cubic-feet-to-cubic-meters-converter.html"
+ },
+ {
+  "slug": "barrels-to-gallons-converter",
+  "name": "Barrels to Gallons Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/barrels-to-gallons-converter.html"
+ },
+ {
+  "slug": "kelvin-to-rankine-converter",
+  "name": "Kelvin to Rankine Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/kelvin-to-rankine-converter.html"
+ },
+ {
+  "slug": "rankine-to-kelvin-converter",
+  "name": "Rankine to Kelvin Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/rankine-to-kelvin-converter.html"
+ },
+ {
+  "slug": "knots-to-miles-per-hour-converter",
+  "name": "Knots to Miles per Hour Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/knots-to-miles-per-hour-converter.html"
+ },
+ {
+  "slug": "miles-per-hour-to-knots-converter",
+  "name": "Miles per Hour to Knots Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/miles-per-hour-to-knots-converter.html"
+ },
+ {
+  "slug": "feet-per-second-to-meters-per-second-converter",
+  "name": "Feet per Second to Meters per Second Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/feet-per-second-to-meters-per-second-converter.html"
+ },
+ {
+  "slug": "mach-to-kilometers-per-hour-converter",
+  "name": "Mach to Kilometers per Hour Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/mach-to-kilometers-per-hour-converter.html"
+ },
+ {
+  "slug": "petabytes-to-terabytes-converter",
+  "name": "Petabytes to Terabytes Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/petabytes-to-terabytes-converter.html"
+ },
+ {
+  "slug": "terabytes-to-petabytes-converter",
+  "name": "Terabytes to Petabytes Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/terabytes-to-petabytes-converter.html"
+ },
+ {
+  "slug": "megabits-to-megabytes-converter",
+  "name": "Megabits to Megabytes Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/megabits-to-megabytes-converter.html"
+ },
+ {
+  "slug": "megabytes-to-megabits-converter",
+  "name": "Megabytes to Megabits Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/megabytes-to-megabits-converter.html"
+ },
+ {
+  "slug": "kilobits-to-kilobytes-converter",
+  "name": "Kilobits to Kilobytes Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/kilobits-to-kilobytes-converter.html"
+ },
+ {
+  "slug": "kilojoules-to-calories-converter",
+  "name": "Kilojoules to Calories Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/kilojoules-to-calories-converter.html"
+ },
+ {
+  "slug": "calories-to-btu-converter",
+  "name": "Calories to BTU Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/calories-to-btu-converter.html"
+ },
+ {
+  "slug": "therms-to-btu-converter",
+  "name": "Therms to BTU Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/therms-to-btu-converter.html"
+ },
+ {
+  "slug": "kilowatt-hours-to-btu-converter",
+  "name": "Kilowatt Hours to BTU Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/kilowatt-hours-to-btu-converter.html"
+ },
+ {
+  "slug": "psi-to-atmospheres-converter",
+  "name": "PSI to Atmospheres Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/psi-to-atmospheres-converter.html"
+ },
+ {
+  "slug": "atmospheres-to-psi-converter",
+  "name": "Atmospheres to PSI Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/atmospheres-to-psi-converter.html"
+ },
+ {
+  "slug": "kilopascals-to-psi-converter",
+  "name": "Kilopascals to PSI Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/kilopascals-to-psi-converter.html"
+ },
+ {
+  "slug": "degrees-to-radians-converter",
+  "name": "Degrees to Radians Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/degrees-to-radians-converter.html"
+ },
+ {
+  "slug": "radians-to-degrees-converter",
+  "name": "Radians to Degrees Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/radians-to-degrees-converter.html"
+ },
+ {
+  "slug": "hertz-to-kilohertz-converter",
+  "name": "Hertz to Kilohertz Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/hertz-to-kilohertz-converter.html"
+ },
+ {
+  "slug": "rpm-to-hertz-converter",
+  "name": "RPM to Hertz Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/rpm-to-hertz-converter.html"
+ },
+ {
+  "slug": "rankine-to-celsius-converter",
+  "name": "Rankine to Celsius Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/rankine-to-celsius-converter.html"
+ },
+ {
+  "slug": "rankine-to-fahrenheit-converter",
+  "name": "Rankine to Fahrenheit Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/rankine-to-fahrenheit-converter.html"
+ },
+ {
+  "slug": "grams-to-cups-converter",
+  "name": "Grams to Cups Converter",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/grams-to-cups-converter.html"
+ },
+ {
+  "slug": "download-time-calculator",
+  "name": "Download Time Calculator",
+  "category": "Converters",
+  "status": "new",
+  "url": "tools/download-time-calculator.html"
+ },
+ {
+  "slug": "json-key-counter",
+  "name": "JSON Key Counter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/json-key-counter.html"
+ },
+ {
+  "slug": "json-depth-calculator",
+  "name": "JSON Depth Calculator",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/json-depth-calculator.html"
+ },
+ {
+  "slug": "json-size-calculator",
+  "name": "JSON Size Calculator",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/json-size-calculator.html"
+ },
+ {
+  "slug": "css-specificity-calculator",
+  "name": "CSS Specificity Calculator",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/css-specificity-calculator.html"
+ },
+ {
+  "slug": "color-luminance-calculator",
+  "name": "Color Luminance Calculator",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/color-luminance-calculator.html"
+ },
+ {
+  "slug": "hex-to-hsl-converter",
+  "name": "HEX to HSL Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/hex-to-hsl-converter.html"
+ },
+ {
+  "slug": "rgb-to-cmyk-converter",
+  "name": "RGB to CMYK Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/rgb-to-cmyk-converter.html"
+ },
+ {
+  "slug": "px-to-rem-converter",
+  "name": "PX to REM Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/px-to-rem-converter.html"
+ },
+ {
+  "slug": "rem-to-px-converter",
+  "name": "REM to PX Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/rem-to-px-converter.html"
+ },
+ {
+  "slug": "em-to-px-converter",
+  "name": "EM to PX Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/em-to-px-converter.html"
+ },
+ {
+  "slug": "px-to-pt-converter",
+  "name": "PX to PT Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/px-to-pt-converter.html"
+ },
+ {
+  "slug": "pt-to-px-converter",
+  "name": "PT to PX Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/pt-to-px-converter.html"
+ },
+ {
+  "slug": "decimal-to-octal-converter",
+  "name": "Decimal to Octal Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/decimal-to-octal-converter.html"
+ },
+ {
+  "slug": "octal-to-decimal-converter",
+  "name": "Octal to Decimal Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/octal-to-decimal-converter.html"
+ },
+ {
+  "slug": "ascii-to-hex-converter",
+  "name": "ASCII to HEX Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/ascii-to-hex-converter.html"
+ },
+ {
+  "slug": "hex-to-ascii-converter",
+  "name": "HEX to ASCII Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/hex-to-ascii-converter.html"
+ },
+ {
+  "slug": "binary-to-octal-converter",
+  "name": "Binary to Octal Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/binary-to-octal-converter.html"
+ },
+ {
+  "slug": "seo-friendly-slug-generator",
+  "name": "SEO Friendly Slug Generator",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/seo-friendly-slug-generator.html"
+ },
+ {
+  "slug": "kebab-case-converter",
+  "name": "Kebab Case Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/kebab-case-converter.html"
+ },
+ {
+  "slug": "camel-case-converter",
+  "name": "Camel Case Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/camel-case-converter.html"
+ },
+ {
+  "slug": "snake-case-converter",
+  "name": "Snake Case Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/snake-case-converter.html"
+ },
+ {
+  "slug": "pascal-case-converter",
+  "name": "Pascal Case Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/pascal-case-converter.html"
+ },
+ {
+  "slug": "string-reverser",
+  "name": "String Reverser",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/string-reverser.html"
+ },
+ {
+  "slug": "palindrome-checker-developer-seo",
+  "name": "Palindrome Checker — Developer Tools",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/palindrome-checker-developer-seo.html"
+ },
+ {
+  "slug": "anagram-checker",
+  "name": "Anagram Checker",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/anagram-checker.html"
+ },
+ {
+  "slug": "levenshtein-distance-calculator",
+  "name": "Levenshtein Distance Calculator",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/levenshtein-distance-calculator.html"
+ },
+ {
+  "slug": "jaccard-similarity-calculator",
+  "name": "Jaccard Similarity Calculator",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/jaccard-similarity-calculator.html"
+ },
+ {
+  "slug": "uuid-version-checker",
+  "name": "UUID Version Checker",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/uuid-version-checker.html"
+ },
+ {
+  "slug": "semver-compare-helper",
+  "name": "SemVer Compare Helper",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/semver-compare-helper.html"
+ },
+ {
+  "slug": "cron-expression-validator",
+  "name": "Cron Expression Validator",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/cron-expression-validator.html"
+ },
+ {
+  "slug": "ip-to-integer-converter",
+  "name": "IP to Integer Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/ip-to-integer-converter.html"
+ },
+ {
+  "slug": "integer-to-ip-converter",
+  "name": "Integer to IP Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/integer-to-ip-converter.html"
+ },
+ {
+  "slug": "subnet-host-calculator",
+  "name": "Subnet Host Calculator",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/subnet-host-calculator.html"
+ },
+ {
+  "slug": "cidr-to-subnet-mask-converter",
+  "name": "CIDR to Subnet Mask Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/cidr-to-subnet-mask-converter.html"
+ },
+ {
+  "slug": "mac-address-formatter",
+  "name": "MAC Address Formatter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/mac-address-formatter.html"
+ },
+ {
+  "slug": "base64-to-hex-converter",
+  "name": "Base64 to HEX Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/base64-to-hex-converter.html"
+ },
+ {
+  "slug": "hex-to-base64-converter",
+  "name": "HEX to Base64 Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/hex-to-base64-converter.html"
+ },
+ {
+  "slug": "jwt-expiry-checker",
+  "name": "JWT Expiry Checker",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/jwt-expiry-checker.html"
+ },
+ {
+  "slug": "password-strength-meter",
+  "name": "Password Strength Meter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/password-strength-meter.html"
+ },
+ {
+  "slug": "sitemap-url-counter",
+  "name": "Sitemap URL Counter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/sitemap-url-counter.html"
+ },
+ {
+  "slug": "robots-txt-disallow-counter",
+  "name": "Robots.txt Disallow Counter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/robots-txt-disallow-counter.html"
+ },
+ {
+  "slug": "title-tag-length-checker",
+  "name": "Title Tag Length Checker",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/title-tag-length-checker.html"
+ },
+ {
+  "slug": "heading-structure-checker",
+  "name": "Heading Structure Checker",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/heading-structure-checker.html"
+ },
+ {
+  "slug": "open-graph-tag-checker",
+  "name": "Open Graph Tag Checker",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/open-graph-tag-checker.html"
+ },
+ {
+  "slug": "canonical-tag-checker",
+  "name": "Canonical Tag Checker",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/canonical-tag-checker.html"
+ },
+ {
+  "slug": "alt-text-coverage-checker",
+  "name": "Alt Text Coverage Checker",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/alt-text-coverage-checker.html"
+ },
+ {
+  "slug": "link-counter",
+  "name": "Link Counter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/link-counter.html"
+ },
+ {
+  "slug": "image-count-checker",
+  "name": "Image Count Checker",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/image-count-checker.html"
+ },
+ {
+  "slug": "keyword-frequency-counter",
+  "name": "Keyword Frequency Counter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/keyword-frequency-counter.html"
+ },
+ {
+  "slug": "hsl-to-hex-converter",
+  "name": "HSL to HEX Converter",
+  "category": "Developer/SEO",
+  "status": "new",
+  "url": "tools/hsl-to-hex-converter.html"
+ },
+ {
+  "slug": "flesch-kincaid-grade-calculator",
+  "name": "Flesch-Kincaid Grade Calculator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/flesch-kincaid-grade-calculator.html"
+ },
+ {
+  "slug": "gunning-fog-index-calculator",
+  "name": "Gunning Fog Index Calculator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/gunning-fog-index-calculator.html"
+ },
+ {
+  "slug": "smog-index-calculator",
+  "name": "SMOG Index Calculator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/smog-index-calculator.html"
+ },
+ {
+  "slug": "coleman-liau-index-calculator",
+  "name": "Coleman-Liau Index Calculator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/coleman-liau-index-calculator.html"
+ },
+ {
+  "slug": "automated-readability-index-calculator",
+  "name": "Automated Readability Index Calculator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/automated-readability-index-calculator.html"
+ },
+ {
+  "slug": "linsear-write-calculator",
+  "name": "Linsear Write Calculator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/linsear-write-calculator.html"
+ },
+ {
+  "slug": "reading-age-calculator",
+  "name": "Reading Age Calculator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/reading-age-calculator.html"
+ },
+ {
+  "slug": "lexical-diversity-calculator",
+  "name": "Lexical Diversity Calculator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/lexical-diversity-calculator.html"
+ },
+ {
+  "slug": "unique-word-counter",
+  "name": "Unique Word Counter",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/unique-word-counter.html"
+ },
+ {
+  "slug": "hapax-legomena-counter",
+  "name": "Hapax Legomena Counter",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/hapax-legomena-counter.html"
+ },
+ {
+  "slug": "average-word-length-calculator",
+  "name": "Average Word Length Calculator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/average-word-length-calculator.html"
+ },
+ {
+  "slug": "longest-word-finder",
+  "name": "Longest Word Finder",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/longest-word-finder.html"
+ },
+ {
+  "slug": "sentence-variety-calculator",
+  "name": "Sentence Variety Calculator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/sentence-variety-calculator.html"
+ },
+ {
+  "slug": "passive-voice-percentage-calculator",
+  "name": "Passive Voice Percentage Calculator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/passive-voice-percentage-calculator.html"
+ },
+ {
+  "slug": "dialogue-percentage-calculator",
+  "name": "Dialogue Percentage Calculator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/dialogue-percentage-calculator.html"
+ },
+ {
+  "slug": "adverb-counter",
+  "name": "Adverb Counter",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/adverb-counter.html"
+ },
+ {
+  "slug": "crutch-word-counter",
+  "name": "Crutch Word Counter",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/crutch-word-counter.html"
+ },
+ {
+  "slug": "repeated-word-finder",
+  "name": "Repeated Word Finder",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/repeated-word-finder.html"
+ },
+ {
+  "slug": "palindrome-checker",
+  "name": "Palindrome Checker",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/palindrome-checker.html"
+ },
+ {
+  "slug": "pangram-checker",
+  "name": "Pangram Checker",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/pangram-checker.html"
+ },
+ {
+  "slug": "isogram-checker",
+  "name": "Isogram Checker",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/isogram-checker.html"
+ },
+ {
+  "slug": "lipogram-checker",
+  "name": "Lipogram Checker",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/lipogram-checker.html"
+ },
+ {
+  "slug": "tautogram-checker",
+  "name": "Tautogram Checker",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/tautogram-checker.html"
+ },
+ {
+  "slug": "homophone-checker",
+  "name": "Homophone Checker",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/homophone-checker.html"
+ },
+ {
+  "slug": "pig-latin-translator",
+  "name": "Pig Latin Translator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/pig-latin-translator.html"
+ },
+ {
+  "slug": "rot13-encoder",
+  "name": "ROT13 Encoder",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/rot13-encoder.html"
+ },
+ {
+  "slug": "caesar-cipher-encoder",
+  "name": "Caesar Cipher Encoder",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/caesar-cipher-encoder.html"
+ },
+ {
+  "slug": "atbash-cipher-encoder",
+  "name": "Atbash Cipher Encoder",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/atbash-cipher-encoder.html"
+ },
+ {
+  "slug": "vigenere-cipher-encoder",
+  "name": "Vigenere Cipher Encoder",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/vigenere-cipher-encoder.html"
+ },
+ {
+  "slug": "a1z26-cipher-converter",
+  "name": "A1Z26 Cipher Converter",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/a1z26-cipher-converter.html"
+ },
+ {
+  "slug": "leet-speak-translator",
+  "name": "Leet Speak Translator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/leet-speak-translator.html"
+ },
+ {
+  "slug": "nato-phonetic-translator",
+  "name": "NATO Phonetic Translator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/nato-phonetic-translator.html"
+ },
+ {
+  "slug": "braille-translator",
+  "name": "Braille Translator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/braille-translator.html"
+ },
+ {
+  "slug": "text-to-ascii-converter",
+  "name": "Text to ASCII Converter",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/text-to-ascii-converter.html"
+ },
+ {
+  "slug": "ascii-to-text-converter",
+  "name": "ASCII to Text Converter",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/ascii-to-text-converter.html"
+ },
+ {
+  "slug": "text-to-hex-converter",
+  "name": "Text to Hex Converter",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/text-to-hex-converter.html"
+ },
+ {
+  "slug": "hex-to-text-converter",
+  "name": "Hex to Text Converter",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/hex-to-text-converter.html"
+ },
+ {
+  "slug": "strikethrough-text-generator",
+  "name": "Strikethrough Text Generator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/strikethrough-text-generator.html"
+ },
+ {
+  "slug": "bold-text-generator",
+  "name": "Bold Text Generator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/bold-text-generator.html"
+ },
+ {
+  "slug": "italic-text-generator",
+  "name": "Italic Text Generator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/italic-text-generator.html"
+ },
+ {
+  "slug": "small-caps-generator",
+  "name": "Small Caps Generator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/small-caps-generator.html"
+ },
+ {
+  "slug": "upside-down-text-generator",
+  "name": "Upside Down Text Generator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/upside-down-text-generator.html"
+ },
+ {
+  "slug": "bubble-text-generator",
+  "name": "Bubble Text Generator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/bubble-text-generator.html"
+ },
+ {
+  "slug": "vaporwave-text-generator",
+  "name": "Vaporwave Text Generator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/vaporwave-text-generator.html"
+ },
+ {
+  "slug": "acrostic-generator",
+  "name": "Acrostic Generator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/acrostic-generator.html"
+ },
+ {
+  "slug": "anagram-counter",
+  "name": "Anagram Counter",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/anagram-counter.html"
+ },
+ {
+  "slug": "spoonerism-generator",
+  "name": "Spoonerism Generator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/spoonerism-generator.html"
+ },
+ {
+  "slug": "alliteration-generator",
+  "name": "Alliteration Generator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/alliteration-generator.html"
+ },
+ {
+  "slug": "simile-generator",
+  "name": "Simile Generator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/simile-generator.html"
+ },
+ {
+  "slug": "portmanteau-generator",
+  "name": "Portmanteau Generator",
+  "category": "Text & Writing",
+  "status": "new",
+  "url": "tools/portmanteau-generator.html"
+ },
+ {
+  "slug": "poshmark-fee-calculator",
+  "name": "Poshmark Fee Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/poshmark-fee-calculator.html"
+ },
+ {
+  "slug": "depop-fee-calculator",
+  "name": "Depop Fee Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/depop-fee-calculator.html"
+ },
+ {
+  "slug": "facebook-marketplace-fee-calculator",
+  "name": "Facebook Marketplace Fee Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/facebook-marketplace-fee-calculator.html"
+ },
+ {
+  "slug": "reverb-fee-calculator",
+  "name": "Reverb Fee Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/reverb-fee-calculator.html"
+ },
+ {
+  "slug": "gumroad-fee-calculator",
+  "name": "Gumroad Fee Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/gumroad-fee-calculator.html"
+ },
+ {
+  "slug": "walmart-marketplace-fee-calculator",
+  "name": "Walmart Marketplace Fee Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/walmart-marketplace-fee-calculator.html"
+ },
+ {
+  "slug": "amazon-fbm-profit-calculator",
+  "name": "Amazon FBM Profit Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/amazon-fbm-profit-calculator.html"
+ },
+ {
+  "slug": "ebay-promoted-listing-calculator",
+  "name": "eBay Promoted Listing Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/ebay-promoted-listing-calculator.html"
+ },
+ {
+  "slug": "shopify-plan-comparison-calculator",
+  "name": "Shopify Plan Comparison Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/shopify-plan-comparison-calculator.html"
+ },
+ {
+  "slug": "shopify-pos-fee-calculator",
+  "name": "Shopify POS Fee Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/shopify-pos-fee-calculator.html"
+ },
+ {
+  "slug": "squarespace-commerce-fee-calculator",
+  "name": "Squarespace Commerce Fee Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/squarespace-commerce-fee-calculator.html"
+ },
+ {
+  "slug": "bigcommerce-fee-calculator",
+  "name": "BigCommerce Fee Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/bigcommerce-fee-calculator.html"
+ },
+ {
+  "slug": "etsy-offsite-ads-calculator",
+  "name": "Etsy Offsite Ads Fee Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/etsy-offsite-ads-calculator.html"
+ },
+ {
+  "slug": "landed-cost-calculator",
+  "name": "Landed Cost Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/landed-cost-calculator.html"
+ },
+ {
+  "slug": "freight-per-unit-calculator",
+  "name": "Freight Per Unit Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/freight-per-unit-calculator.html"
+ },
+ {
+  "slug": "moq-total-cost-calculator",
+  "name": "MOQ Total Cost Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/moq-total-cost-calculator.html"
+ },
+ {
+  "slug": "private-label-cost-calculator",
+  "name": "Private Label Cost Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/private-label-cost-calculator.html"
+ },
+ {
+  "slug": "print-on-demand-profit-calculator",
+  "name": "Print on Demand Profit Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/print-on-demand-profit-calculator.html"
+ },
+ {
+  "slug": "dropshipping-product-cost-calculator",
+  "name": "Dropshipping Product Cost Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/dropshipping-product-cost-calculator.html"
+ },
+ {
+  "slug": "3pl-cost-calculator",
+  "name": "3PL Cost Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/3pl-cost-calculator.html"
+ },
+ {
+  "slug": "return-rate-cost-calculator",
+  "name": "Return Rate Cost Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/return-rate-cost-calculator.html"
+ },
+ {
+  "slug": "return-shipping-cost-calculator",
+  "name": "Return Shipping Cost Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/return-shipping-cost-calculator.html"
+ },
+ {
+  "slug": "restocking-fee-calculator",
+  "name": "Restocking Fee Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/restocking-fee-calculator.html"
+ },
+ {
+  "slug": "damaged-goods-cost-calculator",
+  "name": "Damaged Goods Cost Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/damaged-goods-cost-calculator.html"
+ },
+ {
+  "slug": "shrinkage-cost-calculator",
+  "name": "Shrinkage Cost Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/shrinkage-cost-calculator.html"
+ },
+ {
+  "slug": "dead-stock-calculator",
+  "name": "Dead Stock Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/dead-stock-calculator.html"
+ },
+ {
+  "slug": "stockout-cost-calculator",
+  "name": "Stockout Cost Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/stockout-cost-calculator.html"
+ },
+ {
+  "slug": "sell-through-rate-calculator",
+  "name": "Sell-Through Rate Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/sell-through-rate-calculator.html"
+ },
+ {
+  "slug": "weeks-of-supply-calculator",
+  "name": "Weeks of Supply Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/weeks-of-supply-calculator.html"
+ },
+ {
+  "slug": "gmroi-calculator",
+  "name": "GMROI Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/gmroi-calculator.html"
+ },
+ {
+  "slug": "inventory-carrying-cost-calculator",
+  "name": "Inventory Carrying Cost Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/inventory-carrying-cost-calculator.html"
+ },
+ {
+  "slug": "economic-order-quantity-calculator",
+  "name": "Economic Order Quantity Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/economic-order-quantity-calculator.html"
+ },
+ {
+  "slug": "lead-time-demand-calculator",
+  "name": "Lead Time Demand Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/lead-time-demand-calculator.html"
+ },
+ {
+  "slug": "storage-cost-per-unit-calculator",
+  "name": "Storage Cost Per Unit Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/storage-cost-per-unit-calculator.html"
+ },
+ {
+  "slug": "break-even-units-calculator",
+  "name": "Break-Even Units Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/break-even-units-calculator.html"
+ },
+ {
+  "slug": "break-even-price-calculator",
+  "name": "Break-Even Price Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/break-even-price-calculator.html"
+ },
+ {
+  "slug": "target-profit-price-calculator",
+  "name": "Target Profit Price Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/target-profit-price-calculator.html"
+ },
+ {
+  "slug": "price-elasticity-calculator",
+  "name": "Price Elasticity Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/price-elasticity-calculator.html"
+ },
+ {
+  "slug": "psychological-pricing-calculator",
+  "name": "Psychological Pricing Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/psychological-pricing-calculator.html"
+ },
+ {
+  "slug": "bundle-discount-profit-calculator",
+  "name": "Bundle Discount Profit Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/bundle-discount-profit-calculator.html"
+ },
+ {
+  "slug": "volume-discount-calculator",
+  "name": "Volume Discount Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/volume-discount-calculator.html"
+ },
+ {
+  "slug": "abandoned-cart-recovery-calculator",
+  "name": "Abandoned Cart Recovery Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/abandoned-cart-recovery-calculator.html"
+ },
+ {
+  "slug": "upsell-revenue-calculator",
+  "name": "Upsell Revenue Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/upsell-revenue-calculator.html"
+ },
+ {
+  "slug": "affiliate-commission-calculator",
+  "name": "Affiliate Commission Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/affiliate-commission-calculator.html"
+ },
+ {
+  "slug": "influencer-roi-calculator",
+  "name": "Influencer ROI Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/influencer-roi-calculator.html"
+ },
+ {
+  "slug": "email-campaign-roi-calculator",
+  "name": "Email Campaign ROI Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/email-campaign-roi-calculator.html"
+ },
+ {
+  "slug": "coupon-redemption-rate-calculator",
+  "name": "Coupon Redemption Rate Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/coupon-redemption-rate-calculator.html"
+ },
+ {
+  "slug": "trial-conversion-calculator",
+  "name": "Trial Conversion Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/trial-conversion-calculator.html"
+ },
+ {
+  "slug": "cac-payback-calculator",
+  "name": "CAC Payback Calculator",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/cac-payback-calculator.html"
+ },
+ {
+  "slug": "ltv-to-cac-ratio-calculator-ecommerce",
+  "name": "LTV to CAC Ratio Calculator for E-commerce",
+  "category": "E-commerce",
+  "status": "new",
+  "url": "tools/ltv-to-cac-ratio-calculator-ecommerce.html"
+ },
+ {
+  "slug": "moon-phase-calculator",
+  "name": "Moon Phase Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/moon-phase-calculator.html"
+ },
+ {
+  "slug": "daylight-hours-calculator",
+  "name": "Daylight Hours Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/daylight-hours-calculator.html"
+ },
+ {
+  "slug": "sunrise-sunset-calculator",
+  "name": "Sunrise and Sunset Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/sunrise-sunset-calculator.html"
+ },
+ {
+  "slug": "easter-date-calculator",
+  "name": "Easter Date Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/easter-date-calculator.html"
+ },
+ {
+  "slug": "days-until-easter-calculator",
+  "name": "Days Until Easter Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-until-easter-calculator.html"
+ },
+ {
+  "slug": "days-until-halloween-calculator",
+  "name": "Days Until Halloween Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-until-halloween-calculator.html"
+ },
+ {
+  "slug": "days-until-valentines-day-calculator",
+  "name": "Days Until Valentine's Day Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-until-valentines-day-calculator.html"
+ },
+ {
+  "slug": "days-until-thanksgiving-calculator",
+  "name": "Days Until Thanksgiving Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-until-thanksgiving-calculator.html"
+ },
+ {
+  "slug": "days-until-mothers-day-calculator",
+  "name": "Days Until Mother's Day Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-until-mothers-day-calculator.html"
+ },
+ {
+  "slug": "days-until-fathers-day-calculator",
+  "name": "Days Until Father's Day Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-until-fathers-day-calculator.html"
+ },
+ {
+  "slug": "days-until-summer-solstice-calculator",
+  "name": "Days Until Summer Solstice Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-until-summer-solstice-calculator.html"
+ },
+ {
+  "slug": "days-until-winter-solstice-calculator",
+  "name": "Days Until Winter Solstice Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-until-winter-solstice-calculator.html"
+ },
+ {
+  "slug": "days-until-spring-equinox-calculator",
+  "name": "Days Until Spring Equinox Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-until-spring-equinox-calculator.html"
+ },
+ {
+  "slug": "days-until-autumn-equinox-calculator",
+  "name": "Days Until Autumn Equinox Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-until-autumn-equinox-calculator.html"
+ },
+ {
+  "slug": "week-number-calculator",
+  "name": "Week Number Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/week-number-calculator.html"
+ },
+ {
+  "slug": "day-of-week-calculator",
+  "name": "Day of Week Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/day-of-week-calculator.html"
+ },
+ {
+  "slug": "days-in-month-calculator",
+  "name": "Days in Month Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-in-month-calculator.html"
+ },
+ {
+  "slug": "leap-year-calculator",
+  "name": "Leap Year Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/leap-year-calculator.html"
+ },
+ {
+  "slug": "age-at-date-calculator",
+  "name": "Age at Date Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/age-at-date-calculator.html"
+ },
+ {
+  "slug": "add-business-days-calculator",
+  "name": "Add Business Days Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/add-business-days-calculator.html"
+ },
+ {
+  "slug": "years-of-service-calculator",
+  "name": "Years of Service Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/years-of-service-calculator.html"
+ },
+ {
+  "slug": "zodiac-compatibility-calculator",
+  "name": "Zodiac Compatibility Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/zodiac-compatibility-calculator.html"
+ },
+ {
+  "slug": "personal-year-number-calculator",
+  "name": "Personal Year Number Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/personal-year-number-calculator.html"
+ },
+ {
+  "slug": "age-in-seconds-calculator",
+  "name": "Age in Seconds Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/age-in-seconds-calculator.html"
+ },
+ {
+  "slug": "age-on-other-planets-calculator",
+  "name": "Age on Other Planets Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/age-on-other-planets-calculator.html"
+ },
+ {
+  "slug": "10000-days-old-calculator",
+  "name": "10000 Days Old Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/10000-days-old-calculator.html"
+ },
+ {
+  "slug": "calendar-quarter-calculator",
+  "name": "Calendar Quarter Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/calendar-quarter-calculator.html"
+ },
+ {
+  "slug": "days-left-in-year-calculator",
+  "name": "Days Left in Year Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-left-in-year-calculator.html"
+ },
+ {
+  "slug": "day-of-year-calculator",
+  "name": "Day of Year Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/day-of-year-calculator.html"
+ },
+ {
+  "slug": "days-until-weekend-calculator",
+  "name": "Days Until Weekend Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-until-weekend-calculator.html"
+ },
+ {
+  "slug": "days-until-payday-calculator",
+  "name": "Days Until Payday Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/days-until-payday-calculator.html"
+ },
+ {
+  "slug": "jet-lag-recovery-calculator",
+  "name": "Jet Lag Recovery Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/jet-lag-recovery-calculator.html"
+ },
+ {
+  "slug": "daylight-saving-time-calculator",
+  "name": "Daylight Saving Time Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/daylight-saving-time-calculator.html"
+ },
+ {
+  "slug": "time-until-midnight-calculator",
+  "name": "Time Until Midnight Calculator",
+  "category": "Daily Life/Date-Time",
+  "status": "new",
+  "url": "tools/time-until-midnight-calculator.html"
  }
 ]
