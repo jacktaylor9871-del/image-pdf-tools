@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jacktaylor9871-del.github.io/image-pdf-tools/sitemap.xml
